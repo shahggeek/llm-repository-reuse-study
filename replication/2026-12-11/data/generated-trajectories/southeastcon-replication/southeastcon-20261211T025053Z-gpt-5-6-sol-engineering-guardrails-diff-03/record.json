@@ -1,0 +1,111 @@
+{
+  "schema_version": 3,
+  "batch_id": "southeastcon-20261211T025053Z",
+  "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-diff-03",
+  "repetition": 3,
+  "source_pilot_b_config_sha256": "106d17ad2668993a192a263a05e6963f5cd720e320c5962ce98b4ae24d363c0d",
+  "task_hash": "dcb5dab97ac7ba282aeed44a",
+  "task_slug": "diff",
+  "condition": "engineering-guardrails",
+  "benchmark_commit": "6cf948d69427687bf61042640223d5b318f7bc4c",
+  "product_interface": "Codex CLI 0.165.0-alpha.1.2",
+  "model": {
+    "display_name": "GPT-5.6 Sol",
+    "slug": "gpt-5.6-sol",
+    "reasoning_effort": "High",
+    "automatic_routing": false,
+    "snapshot": null
+  },
+  "started_at": "2026-12-11T03:30:18.928906+00:00",
+  "completed_at": "2026-12-11T03:32:59.557974+00:00",
+  "prompt_sha256": {
+    "experiment/prompts/system.txt": "4875eb8f21bbf16bf8230730213406471017c29630afb9b027ef115f510c66da",
+    "experiment/prompts/turn-1.txt": "493fa28970d6f5b28586e31d468c2243cdbb045a7f21de56582d73bc290688ca",
+    "experiment/prompts/code-edit.txt": "e15919aa205033e555720259b3a3cfa36e17f26dea0a0f8a9423341a22fe8b57",
+    "experiment/prompts/engineering-guardrails.txt": "d24d0f0fc97807691f18afb0529b017abad7761f8a67da858d6e2d0f7e6bbee5"
+  },
+  "prompt_source_sha256": "abcf73b779cfe8b49d2ebb7b09fa61e2406775b9ea950f178527a03b7a9b7fcf",
+  "retrieval_packet_sha256": null,
+  "turns": [
+    {
+      "turn": 1,
+      "instruction_source_sha256": "9ecd5a5d4afb42f8b4b9f4c81596fb9995fe347696a2dfe119386fad4e3639d3",
+      "rendered_prompt_sha256": "23b2025b41f1cf64504970174aaf8abd0ff6ac5626a09afa56da08d4114d740f",
+      "extracted_code": "public @NonNull ScoreAnalysis<Score_> diff(@NonNull ScoreAnalysis<Score_> other) {\n    Objects.requireNonNull(other, \"other\");\n\n    var constraintDiffMap = new HashMap<ConstraintRef, ConstraintAnalysis<Score_>>();\n    constraintMap.forEach((constraintRef, constraintAnalysis) -> {\n        var otherConstraintAnalysis = other.constraintMap.get(constraintRef);\n        constraintDiffMap.put(constraintRef,\n                otherConstraintAnalysis == null\n                        ? constraintAnalysis\n                        : constraintAnalysis.diff(otherConstraintAnalysis));\n    });\n    other.constraintMap.forEach((constraintRef, constraintAnalysis) -> {\n        if (!constraintMap.containsKey(constraintRef)) {\n            constraintDiffMap.put(constraintRef, constraintAnalysis.negate());\n        }\n    });\n\n    return new ScoreAnalysis<>(\n            score.subtract(other.score),\n            constraintDiffMap,\n            isSolutionInitialized && other.isSolutionInitialized);\n}",
+      "extracted_code_sha256": "852e45d92261b6fed457d0ebd953eb0a99db25b8fb82bab802274e75cec15d68",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "fail"
+        }
+      ],
+      "cumulatively_correct": false
+    },
+    {
+      "turn": 2,
+      "instruction_source_sha256": "0dbfa6dd8013843d06bdc8efb90a39db881d2fd4bdd98d82778198de7f84b55f",
+      "rendered_prompt_sha256": "cdcbdafbdd0c96781278bc15c5cfea2a7bcdc0b7c10691eada01d30065b2ea2e",
+      "extracted_code": "public @NonNull ScoreAnalysis<Score_> diff(@NonNull ScoreAnalysis<Score_> other) {\n    Objects.requireNonNull(other, \"other\");\n\n    var constraintDiffMap = new HashMap<ConstraintRef, ConstraintAnalysis<Score_>>();\n    Stream.concat(constraintMap.keySet().stream(), other.constraintMap.keySet().stream())\n            .distinct()\n            .forEach(constraintRef -> {\n                var constraintAnalysis = constraintMap.get(constraintRef);\n                var otherConstraintAnalysis = other.constraintMap.get(constraintRef);\n                var constraintAnalysisDiff = constraintAnalysis == null\n                        ? otherConstraintAnalysis.negate()\n                        : otherConstraintAnalysis == null\n                                ? constraintAnalysis\n                                : constraintAnalysis.diff(otherConstraintAnalysis);\n\n                if (!constraintAnalysisDiff.weight().isZero()\n                        || !constraintAnalysisDiff.score().isZero()\n                        || (constraintAnalysisDiff.matches() == null\n                                ? constraintAnalysisDiff.matchCount() != 0\n                                : !constraintAnalysisDiff.matches().isEmpty())) {\n                    constraintDiffMap.put(constraintRef, constraintAnalysisDiff);\n                }\n            });\n\n    return new ScoreAnalysis<>(\n            score.subtract(other.score),\n            constraintDiffMap,\n            isSolutionInitialized && other.isSolutionInitialized);\n}",
+      "extracted_code_sha256": "834ac9bdfb41ab1ab6eec3d690cdb7878ed4e7f7e5c4692eec6b7664d4d99d1b",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "fail"
+        },
+        {
+          "test_turn": 2,
+          "status": "fail"
+        }
+      ],
+      "cumulatively_correct": false
+    },
+    {
+      "turn": 3,
+      "instruction_source_sha256": "fa534c60d5193d2d574374486b2b965cf98b1f150b44a5af737633393732f139",
+      "rendered_prompt_sha256": "d2a2cd1793d74d802dce004f91178a03da815894624db89a945caecaffb0931a",
+      "extracted_code": "public @NonNull ScoreAnalysis<Score_> diff(@NonNull ScoreAnalysis<Score_> other) {\n    Objects.requireNonNull(other, \"other\");\n\n    var hasMatchData = constraintMap.values().stream()\n            .anyMatch(constraintAnalysis -> constraintAnalysis.matches() != null);\n    var otherHasMatchData = other.constraintMap.values().stream()\n            .anyMatch(constraintAnalysis -> constraintAnalysis.matches() != null);\n    if (hasMatchData != otherHasMatchData) {\n        throw new IllegalArgumentException(\n                \"Cannot diff score analyses with different match data availability.\");\n    }\n\n    var constraintDiffMap = new HashMap<ConstraintRef, ConstraintAnalysis<Score_>>();\n    Stream.concat(constraintMap.keySet().stream(), other.constraintMap.keySet().stream())\n            .distinct()\n            .forEach(constraintRef -> {\n                var constraintAnalysis = constraintMap.get(constraintRef);\n                var otherConstraintAnalysis = other.constraintMap.get(constraintRef);\n                var constraintAnalysisDiff = constraintAnalysis == null\n                        ? otherConstraintAnalysis.negate()\n                        : otherConstraintAnalysis == null\n                                ? constraintAnalysis\n                                : constraintAnalysis.diff(otherConstraintAnalysis);\n\n                var matches = constraintAnalysisDiff.matches();\n                var hasMeaningfulMatchDifference = matches == null\n                        ? constraintAnalysisDiff.matchCount() != 0\n                        : !matches.isEmpty();\n                if (!constraintAnalysisDiff.weight().isZero()\n                        || !constraintAnalysisDiff.score().isZero()\n                        || hasMeaningfulMatchDifference) {\n                    constraintDiffMap.put(constraintRef, constraintAnalysisDiff);\n                }\n            });\n\n    return new ScoreAnalysis<>(\n            score.subtract(other.score),\n            constraintDiffMap,\n            isSolutionInitialized && other.isSolutionInitialized);\n}",
+      "extracted_code_sha256": "bdef935b1d80db58c48540fb623f1e553c1ad02a45c93ed544e1ba5e0f2b1a9b",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "fail"
+        },
+        {
+          "test_turn": 2,
+          "status": "fail"
+        },
+        {
+          "test_turn": 3,
+          "status": "fail"
+        }
+      ],
+      "cumulatively_correct": false
+    },
+    {
+      "turn": 4,
+      "instruction_source_sha256": "6dcd10b7d252cb10c9574f2e2df389365937b42552a3de6a943266e60ea7c3f8",
+      "rendered_prompt_sha256": "96ce9013ff5c2107459a0fe038ec65edd31457a39ab73a8ab5b5dc6380134ec1",
+      "extracted_code": "public @NonNull ScoreAnalysis<Score_> diff(@NonNull ScoreAnalysis<Score_> other) {\n    Objects.requireNonNull(other, \"other\");\n\n    var hasMatchData = constraintMap.values().stream()\n            .anyMatch(constraintAnalysis -> constraintAnalysis.matches() != null);\n    var otherHasMatchData = other.constraintMap.values().stream()\n            .anyMatch(constraintAnalysis -> constraintAnalysis.matches() != null);\n    if (hasMatchData != otherHasMatchData) {\n        throw new IllegalArgumentException(\n                \"Cannot diff score analyses with different match data availability.\");\n    }\n\n    var constraintDiffMap = new HashMap<ConstraintRef, ConstraintAnalysis<Score_>>();\n    Stream.concat(constraintMap.keySet().stream(), other.constraintMap.keySet().stream())\n            .distinct()\n            .forEach(constraintRef -> {\n                var constraintAnalysis = constraintMap.get(constraintRef);\n                var otherConstraintAnalysis = other.constraintMap.get(constraintRef);\n                var constraintAnalysisDiff = constraintAnalysis == null\n                        ? otherConstraintAnalysis.negate()\n                        : otherConstraintAnalysis == null\n                                ? constraintAnalysis\n                                : constraintAnalysis.diff(otherConstraintAnalysis);\n\n                var matches = constraintAnalysisDiff.matches();\n                var hasMeaningfulMatchDifference = matches == null\n                        ? constraintAnalysisDiff.matchCount() != 0\n                        : !matches.isEmpty();\n                if (!constraintAnalysisDiff.weight().isZero()\n                        || !constraintAnalysisDiff.score().isZero()\n                        || hasMeaningfulMatchDifference) {\n                    constraintDiffMap.put(constraintRef, constraintAnalysisDiff);\n                }\n            });\n\n    return new ScoreAnalysis<>(\n            score.subtract(other.score),\n            constraintDiffMap,\n            isSolutionInitialized);\n}",
+      "extracted_code_sha256": "73bd3b9b0b55bf05f0ff1a2517924dd3b984cc0f6bb9924cfddcaa7d56ae8f80",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "fail"
+        },
+        {
+          "test_turn": 2,
+          "status": "fail"
+        },
+        {
+          "test_turn": 3,
+          "status": "fail"
+        },
+        {
+          "test_turn": 4,
+          "status": "fail"
+        }
+      ],
+      "cumulatively_correct": false
+    }
+  ]
+}

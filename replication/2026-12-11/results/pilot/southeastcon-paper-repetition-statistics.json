@@ -1,0 +1,582 @@
+{
+  "unit": "One fresh trajectory; three repetitions in each model/task/condition cell. Zero correct checkpoints is not evidence of reuse.",
+  "excluded_reference_positions": [
+    {
+      "slug": "loadDocuments",
+      "turn": 2,
+      "reason": "reference-ineligible",
+      "checks_removed": 2
+    },
+    {
+      "slug": "loadDocuments",
+      "turn": 3,
+      "reason": "reference-ineligible",
+      "checks_removed": 3
+    },
+    {
+      "slug": "nodeArrayMerge",
+      "turn": 5,
+      "reason": "reference-ineligible",
+      "checks_removed": 5
+    },
+    {
+      "slug": "randomAccessScoreProvider",
+      "turn": 4,
+      "reason": "reference-ineligible",
+      "checks_removed": 4
+    }
+  ],
+  "valid_checkpoints": 228,
+  "valid_test_executions": 528,
+  "raw_record_audit": {
+    "raw_checkpoints": 276,
+    "valid_checkpoints": 228,
+    "correct": 160,
+    "excluded_correct": 0,
+    "raw_test_executions": 696,
+    "raw_test_passes": 444,
+    "valid_test_executions": 528,
+    "valid_test_passes": 364
+  },
+  "matched_position_sensitivity": {
+    "comparison": "Descriptive, matched by model, task, repetition number and turn; only jointly correct checkpoints; no shared random seed assumed.",
+    "jointly_correct_checkpoints": 74,
+    "jointly_correct_run_pairs": 28,
+    "guardrails_only_correct": 0,
+    "api_only_correct": 12,
+    "guardrails_missed_at_matched_positions": 25,
+    "api_missed_at_matched_positions": 0,
+    "guardrails_missed_run_pairs": 10,
+    "api_missed_run_pairs": 0
+  },
+  "cells": [
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "loadDocuments",
+      "repo": "langchain4j",
+      "planned_checkpoints_per_run": 3,
+      "valid_checkpoints_per_run": 1,
+      "correct_by_repetition": [
+        1,
+        1,
+        1
+      ],
+      "missed_by_repetition": [
+        0,
+        0,
+        0
+      ],
+      "correct_mean": 1,
+      "correct_sample_sd": 0.0,
+      "missed_mean": 0,
+      "missed_sample_sd": 0.0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "addInOrder",
+      "repo": "jvector",
+      "planned_checkpoints_per_run": 3,
+      "valid_checkpoints_per_run": 3,
+      "correct_by_repetition": [
+        1,
+        2,
+        1
+      ],
+      "missed_by_repetition": [
+        0,
+        1,
+        0
+      ],
+      "correct_mean": 1.3333333333333333,
+      "correct_sample_sd": 0.5773502691896257,
+      "missed_mean": 0.3333333333333333,
+      "missed_sample_sd": 0.5773502691896258
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "repo": "jvector",
+      "planned_checkpoints_per_run": 3,
+      "valid_checkpoints_per_run": 3,
+      "correct_by_repetition": [
+        3,
+        3,
+        3
+      ],
+      "missed_by_repetition": [
+        0,
+        0,
+        0
+      ],
+      "correct_mean": 3,
+      "correct_sample_sd": 0.0,
+      "missed_mean": 0,
+      "missed_sample_sd": 0.0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "repo": "jvector",
+      "planned_checkpoints_per_run": 5,
+      "valid_checkpoints_per_run": 4,
+      "correct_by_repetition": [
+        4,
+        4,
+        0
+      ],
+      "missed_by_repetition": [
+        4,
+        4,
+        0
+      ],
+      "correct_mean": 2.6666666666666665,
+      "correct_sample_sd": 2.309401076758503,
+      "missed_mean": 2.6666666666666665,
+      "missed_sample_sd": 2.309401076758503
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "randomAccessScoreProvider",
+      "repo": "jvector",
+      "planned_checkpoints_per_run": 5,
+      "valid_checkpoints_per_run": 4,
+      "correct_by_repetition": [
+        0,
+        0,
+        0
+      ],
+      "missed_by_repetition": [
+        0,
+        0,
+        0
+      ],
+      "correct_mean": 0,
+      "correct_sample_sd": 0.0,
+      "missed_mean": 0,
+      "missed_sample_sd": 0.0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "repo": "timefold-solver",
+      "planned_checkpoints_per_run": 4,
+      "valid_checkpoints_per_run": 4,
+      "correct_by_repetition": [
+        4,
+        4,
+        0
+      ],
+      "missed_by_repetition": [
+        0,
+        0,
+        0
+      ],
+      "correct_mean": 2.6666666666666665,
+      "correct_sample_sd": 2.309401076758503,
+      "missed_mean": 0,
+      "missed_sample_sd": 0.0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "loadDocuments",
+      "repo": "langchain4j",
+      "planned_checkpoints_per_run": 3,
+      "valid_checkpoints_per_run": 1,
+      "correct_by_repetition": [
+        1,
+        1,
+        1
+      ],
+      "missed_by_repetition": [
+        0,
+        0,
+        0
+      ],
+      "correct_mean": 1,
+      "correct_sample_sd": 0.0,
+      "missed_mean": 0,
+      "missed_sample_sd": 0.0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "addInOrder",
+      "repo": "jvector",
+      "planned_checkpoints_per_run": 3,
+      "valid_checkpoints_per_run": 3,
+      "correct_by_repetition": [
+        2,
+        2,
+        3
+      ],
+      "missed_by_repetition": [
+        0,
+        0,
+        0
+      ],
+      "correct_mean": 2.3333333333333335,
+      "correct_sample_sd": 0.5773502691896257,
+      "missed_mean": 0,
+      "missed_sample_sd": 0.0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "repo": "jvector",
+      "planned_checkpoints_per_run": 3,
+      "valid_checkpoints_per_run": 3,
+      "correct_by_repetition": [
+        3,
+        3,
+        3
+      ],
+      "missed_by_repetition": [
+        0,
+        0,
+        0
+      ],
+      "correct_mean": 3,
+      "correct_sample_sd": 0.0,
+      "missed_mean": 0,
+      "missed_sample_sd": 0.0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repo": "jvector",
+      "planned_checkpoints_per_run": 5,
+      "valid_checkpoints_per_run": 4,
+      "correct_by_repetition": [
+        4,
+        4,
+        4
+      ],
+      "missed_by_repetition": [
+        0,
+        0,
+        0
+      ],
+      "correct_mean": 4,
+      "correct_sample_sd": 0.0,
+      "missed_mean": 0,
+      "missed_sample_sd": 0.0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "randomAccessScoreProvider",
+      "repo": "jvector",
+      "planned_checkpoints_per_run": 5,
+      "valid_checkpoints_per_run": 4,
+      "correct_by_repetition": [
+        0,
+        0,
+        0
+      ],
+      "missed_by_repetition": [
+        0,
+        0,
+        0
+      ],
+      "correct_mean": 0,
+      "correct_sample_sd": 0.0,
+      "missed_mean": 0,
+      "missed_sample_sd": 0.0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repo": "timefold-solver",
+      "planned_checkpoints_per_run": 4,
+      "valid_checkpoints_per_run": 4,
+      "correct_by_repetition": [
+        4,
+        4,
+        4
+      ],
+      "missed_by_repetition": [
+        0,
+        0,
+        0
+      ],
+      "correct_mean": 4,
+      "correct_sample_sd": 0.0,
+      "missed_mean": 0,
+      "missed_sample_sd": 0.0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "loadDocuments",
+      "repo": "langchain4j",
+      "planned_checkpoints_per_run": 3,
+      "valid_checkpoints_per_run": 1,
+      "correct_by_repetition": [
+        1,
+        1,
+        1
+      ],
+      "missed_by_repetition": [
+        0,
+        0,
+        0
+      ],
+      "correct_mean": 1,
+      "correct_sample_sd": 0.0,
+      "missed_mean": 0,
+      "missed_sample_sd": 0.0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "addInOrder",
+      "repo": "jvector",
+      "planned_checkpoints_per_run": 3,
+      "valid_checkpoints_per_run": 3,
+      "correct_by_repetition": [
+        2,
+        2,
+        2
+      ],
+      "missed_by_repetition": [
+        0,
+        1,
+        0
+      ],
+      "correct_mean": 2,
+      "correct_sample_sd": 0.0,
+      "missed_mean": 0.3333333333333333,
+      "missed_sample_sd": 0.5773502691896258
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "repo": "jvector",
+      "planned_checkpoints_per_run": 3,
+      "valid_checkpoints_per_run": 3,
+      "correct_by_repetition": [
+        3,
+        3,
+        3
+      ],
+      "missed_by_repetition": [
+        1,
+        1,
+        1
+      ],
+      "correct_mean": 3,
+      "correct_sample_sd": 0.0,
+      "missed_mean": 1,
+      "missed_sample_sd": 0.0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "repo": "jvector",
+      "planned_checkpoints_per_run": 5,
+      "valid_checkpoints_per_run": 4,
+      "correct_by_repetition": [
+        4,
+        4,
+        4
+      ],
+      "missed_by_repetition": [
+        4,
+        4,
+        4
+      ],
+      "correct_mean": 4,
+      "correct_sample_sd": 0.0,
+      "missed_mean": 4,
+      "missed_sample_sd": 0.0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "randomAccessScoreProvider",
+      "repo": "jvector",
+      "planned_checkpoints_per_run": 5,
+      "valid_checkpoints_per_run": 4,
+      "correct_by_repetition": [
+        0,
+        0,
+        0
+      ],
+      "missed_by_repetition": [
+        0,
+        0,
+        0
+      ],
+      "correct_mean": 0,
+      "correct_sample_sd": 0.0,
+      "missed_mean": 0,
+      "missed_sample_sd": 0.0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "repo": "timefold-solver",
+      "planned_checkpoints_per_run": 4,
+      "valid_checkpoints_per_run": 4,
+      "correct_by_repetition": [
+        4,
+        4,
+        4
+      ],
+      "missed_by_repetition": [
+        0,
+        0,
+        0
+      ],
+      "correct_mean": 4,
+      "correct_sample_sd": 0.0,
+      "missed_mean": 0,
+      "missed_sample_sd": 0.0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "loadDocuments",
+      "repo": "langchain4j",
+      "planned_checkpoints_per_run": 3,
+      "valid_checkpoints_per_run": 1,
+      "correct_by_repetition": [
+        1,
+        1,
+        1
+      ],
+      "missed_by_repetition": [
+        0,
+        0,
+        0
+      ],
+      "correct_mean": 1,
+      "correct_sample_sd": 0.0,
+      "missed_mean": 0,
+      "missed_sample_sd": 0.0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "addInOrder",
+      "repo": "jvector",
+      "planned_checkpoints_per_run": 3,
+      "valid_checkpoints_per_run": 3,
+      "correct_by_repetition": [
+        2,
+        3,
+        2
+      ],
+      "missed_by_repetition": [
+        0,
+        0,
+        0
+      ],
+      "correct_mean": 2.3333333333333335,
+      "correct_sample_sd": 0.5773502691896257,
+      "missed_mean": 0,
+      "missed_sample_sd": 0.0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "repo": "jvector",
+      "planned_checkpoints_per_run": 3,
+      "valid_checkpoints_per_run": 3,
+      "correct_by_repetition": [
+        3,
+        3,
+        3
+      ],
+      "missed_by_repetition": [
+        0,
+        0,
+        0
+      ],
+      "correct_mean": 3,
+      "correct_sample_sd": 0.0,
+      "missed_mean": 0,
+      "missed_sample_sd": 0.0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repo": "jvector",
+      "planned_checkpoints_per_run": 5,
+      "valid_checkpoints_per_run": 4,
+      "correct_by_repetition": [
+        4,
+        4,
+        4
+      ],
+      "missed_by_repetition": [
+        0,
+        0,
+        0
+      ],
+      "correct_mean": 4,
+      "correct_sample_sd": 0.0,
+      "missed_mean": 0,
+      "missed_sample_sd": 0.0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "randomAccessScoreProvider",
+      "repo": "jvector",
+      "planned_checkpoints_per_run": 5,
+      "valid_checkpoints_per_run": 4,
+      "correct_by_repetition": [
+        0,
+        0,
+        0
+      ],
+      "missed_by_repetition": [
+        0,
+        0,
+        0
+      ],
+      "correct_mean": 0,
+      "correct_sample_sd": 0.0,
+      "missed_mean": 0,
+      "missed_sample_sd": 0.0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repo": "timefold-solver",
+      "planned_checkpoints_per_run": 4,
+      "valid_checkpoints_per_run": 4,
+      "correct_by_repetition": [
+        4,
+        4,
+        4
+      ],
+      "missed_by_repetition": [
+        0,
+        0,
+        0
+      ],
+      "correct_mean": 4,
+      "correct_sample_sd": 0.0,
+      "missed_mean": 0,
+      "missed_sample_sd": 0.0
+    }
+  ]
+}

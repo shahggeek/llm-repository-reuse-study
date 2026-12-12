@@ -1,0 +1,31 @@
+{
+  "primary_eligibility": {
+    "rule": "Apply the frozen Pilot A reference-eligibility exclusions identically to all three conditions.",
+    "excluded_checkpoints": [
+      {
+        "slug": "loadDocuments",
+        "turn": 2,
+        "reason": "reference-ineligible",
+        "checks_removed": 2
+      },
+      {
+        "slug": "loadDocuments",
+        "turn": 3,
+        "reason": "reference-ineligible",
+        "checks_removed": 3
+      },
+      {
+        "slug": "nodeArrayMerge",
+        "turn": 5,
+        "reason": "reference-ineligible",
+        "checks_removed": 5
+      },
+      {
+        "slug": "randomAccessScoreProvider",
+        "turn": 4,
+        "reason": "reference-ineligible",
+        "checks_removed": 4
+      }
+    ]
+  }
+}

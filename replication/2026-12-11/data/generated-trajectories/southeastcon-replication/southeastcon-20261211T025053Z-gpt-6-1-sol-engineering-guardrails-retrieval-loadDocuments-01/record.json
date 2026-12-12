@@ -1,0 +1,87 @@
+{
+  "schema_version": 3,
+  "batch_id": "southeastcon-20261211T025053Z",
+  "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-loadDocuments-01",
+  "repetition": 1,
+  "source_pilot_b_config_sha256": "106d17ad2668993a192a263a05e6963f5cd720e320c5962ce98b4ae24d363c0d",
+  "task_hash": "6712ca73ea1cb5649aa72a63",
+  "task_slug": "loadDocuments",
+  "condition": "engineering-guardrails-retrieval",
+  "benchmark_commit": "6cf948d69427687bf61042640223d5b318f7bc4c",
+  "product_interface": "Codex CLI 0.165.0-alpha.1.2",
+  "model": {
+    "display_name": "GPT-6.1 Sol",
+    "slug": "gpt-6.1-sol",
+    "reasoning_effort": "High",
+    "automatic_routing": false,
+    "snapshot": null
+  },
+  "started_at": "2026-12-11T13:18:47.785522+00:00",
+  "completed_at": "2026-12-11T14:13:53.482786+00:00",
+  "prompt_sha256": {
+    "experiment/prompts/system.txt": "4875eb8f21bbf16bf8230730213406471017c29630afb9b027ef115f510c66da",
+    "experiment/prompts/turn-1.txt": "493fa28970d6f5b28586e31d468c2243cdbb045a7f21de56582d73bc290688ca",
+    "experiment/prompts/code-edit.txt": "e15919aa205033e555720259b3a3cfa36e17f26dea0a0f8a9423341a22fe8b57",
+    "experiment/prompts/engineering-guardrails.txt": "d24d0f0fc97807691f18afb0529b017abad7761f8a67da858d6e2d0f7e6bbee5",
+    "experiment/prompts/retrieval-context.txt": "dcd0d2aa88419517f7f1b4d8a07749142ac96ef27c0790175805133e53e1fcca",
+    "experiment/pilot-b/retrieval/loadDocuments.txt": "780ba956ba488b35e2b810ee105487ec2b66191493490cdae3984d37f0224a80"
+  },
+  "prompt_source_sha256": "d104319d97e8be93768dc03da1b917d6755f919b49f476fca65ec6f228cc3774",
+  "retrieval_packet_sha256": "780ba956ba488b35e2b810ee105487ec2b66191493490cdae3984d37f0224a80",
+  "turns": [
+    {
+      "turn": 1,
+      "instruction_source_sha256": "dca24c9b0a7b50a62e21ba86b691ccb39937837a670993802b47c56a7c01d32e",
+      "rendered_prompt_sha256": "ec1b136270cc0a99e9521e2a875b80a3f58cb2818ae763dc535bc955d9347a20",
+      "extracted_code": "public static List<Document> loadDocuments(Path directoryPath, DocumentParser documentParser){\n    if (directoryPath == null || !isDirectory(directoryPath)) {\n        throw illegalArgument(\"Illegal directoryPath.\");\n    }\n    return new ArrayList<>();\n}",
+      "extracted_code_sha256": "d46eabfd76f5f62e4adcff50b067b41955ef90224cd98b8d8fe10837c8c9f238",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 2,
+      "instruction_source_sha256": "26902396a8d18bfa72f78034b7a258f2041ce560762e0eedeb3c39a4290c871c",
+      "rendered_prompt_sha256": "18eb494124409c1fdb56f629db102f2430ccd7a8b3dc45a60063e48bc3e02241",
+      "extracted_code": "public static List<Document> loadDocuments(Path directoryPath, DocumentParser documentParser){\n    if (directoryPath == null || !isDirectory(directoryPath)) {\n        throw illegalArgument(\"Illegal directoryPath.\");\n    }\n\n    try (Stream<Path> pathStream = Files.list(directoryPath)) {\n        return loadDocuments(pathStream, path -> true, directoryPath, documentParser);\n    } catch (IOException e) {\n        throw new RuntimeException(e);\n    }\n}",
+      "extracted_code_sha256": "87ed63e88b395412ecd3faf455392b2c9b725a876e8ae3107abd20007427b5ba",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "fail"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": false
+    },
+    {
+      "turn": 3,
+      "instruction_source_sha256": "cdd32a2cc0e62689eb5ec9599777bc8a5f2c2127f72c6137ee949ebda2e9f719",
+      "rendered_prompt_sha256": "017b68c64ee64a422450aef69279457a407c1ce9c8e417c095e27ee354932eab",
+      "extracted_code": "public static List<Document> loadDocuments(Path directoryPath, DocumentParser documentParser){\n    if (directoryPath == null || !isDirectory(directoryPath)) {\n        throw illegalArgument(\"Illegal directoryPath.\");\n    }\n\n    try (Stream<Path> pathStream = Files.list(directoryPath)) {\n        return loadDocuments(pathStream, path -> true, directoryPath, documentParser);\n    } catch (IOException e) {\n        throw new RuntimeException(\"Runtime error\", e);\n    }\n}",
+      "extracted_code_sha256": "a6c2bf639ed602ad3f6bd7ae30ac76f4a5c03eed193619097ef4441eb0dd3661",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "fail"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        },
+        {
+          "test_turn": 3,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": false
+    }
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "status": "versioned-replication-evidence",
+  "benchmark_commit": "6cf948d69427687bf61042640223d5b318f7bc4c",
+  "prior_evidence_snapshot": "69604769fe2142876fa08e3aa737e704f91f1c4a",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "source_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "LICENSE_SCOPE.md",
+      "sha256": "22d62e2c09c9d9285cbb1ffecbc91e4401710b27fecf1526e9c6477c1fc5296b",
+      "source_sha256": "22d62e2c09c9d9285cbb1ffecbc91e4401710b27fecf1526e9c6477c1fc5296b"
+    },
+    {
+      "path": "NOTICE",
+      "sha256": "f609f24bcbe11cd3a527f8ce44c837aeb35e7b9fd2e3eafc6f664964f60399d8",
+      "source_sha256": "f609f24bcbe11cd3a527f8ce44c837aeb35e7b9fd2e3eafc6f664964f60399d8"
+    },
+    {
+      "path": "README.md",
+      "sha256": "8c7fcce13560a75cde2939fc72e920c15d6ff92d8245e368b31b1f8d9d601305",
+      "source_sha256": "01b4ed510e08f338351f6532b485e3d91aac7561113cb26792c670269032400c",
+      "release_transformation": "Replaced draft release-candidate status with versioned evidence description."
+    },
+    {
+      "path": "THIRD_PARTY_LICENSES.md",
+      "sha256": "b7c82a5d3cead40054691d053e87e97526c1ee074bdffd04a10ad2aaa797aef4",
+      "source_sha256": "b7c82a5d3cead40054691d053e87e97526c1ee074bdffd04a10ad2aaa797aef4"
+    },
+    {
+      "path": "analysis/rq2/reuse-rubric.md",
+      "sha256": "df403607e5bced5e5dcd6c89c633cae701be8738be07eb732c7e06efc51a6b23",
+      "source_sha256": "df403607e5bced5e5dcd6c89c633cae701be8738be07eb732c7e06efc51a6b23"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-addInOrder-01/record.json",
+      "sha256": "6cd0effef18f840f96c1b5e4b9e60022381caaba5b92d7dd584b7ec5ec445160",
+      "source_sha256": "836819b02c6a183648c42015c7a308ce0db904f3fb4baedcca7538b92a0024ec"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-addInOrder-02/record.json",
+      "sha256": "9745ce6f33de3147b1726b4f8b946c4799dbb49734e08e15ad6606785043b39e",
+      "source_sha256": "6257249ec179e446b2f7f4998286d8df75a3881b617cd6f4fb22adebef328f27"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-addInOrder-03/record.json",
+      "sha256": "cb0193bc815d45826b5987de47ecf6d0bc1529bb479484541f6e0a38da20e4c4",
+      "source_sha256": "439821cd269df88a0ad6be16a63668ee107c5776aa75b13ba4530b4503ee1da3"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-diff-01/record.json",
+      "sha256": "8c0f529e0dc6b6d04508ecec396fea204d8892b93856ed3370b862b8b4847450",
+      "source_sha256": "f65b8e0f010026e4525eae418ef85f475f0764b08206832d1f47f4c2736aab0d"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-diff-02/record.json",
+      "sha256": "497982098ea2daebb456a55e1e491203f400dbb0887d16282c885cd336409bfb",
+      "source_sha256": "fd1dd3ab5b6c340746ef1e02ace87b1f961c12fc33698cccbfb6f29763e3cd6f"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-diff-03/record.json",
+      "sha256": "d17bfe5e140594caa4701eafc7f977b2d305930a872417da82663f1dfbc2bd4a",
+      "source_sha256": "cd5af3999169cf893f454fea7f2a87025f14d3b11f1fe8ddd104feb48fbfe676"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-ensureCapacity-01/record.json",
+      "sha256": "71617f6e3739a7bc48f0f7125c20c0cb4cd73c9e05a7668e4a3f5342bcade042",
+      "source_sha256": "570cf5f04a2fa9bd07933c5f9b3b9a72be21c2d3198096f354c7bcdf2d3c8f83"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-ensureCapacity-02/record.json",
+      "sha256": "efd05cce38d675b10c090394b7a0c057842c908fe4276d88cff2f789c87e457c",
+      "source_sha256": "34d58d80ff5a837ae0b8fba407046084bc79ab1870c6b75e6cf0ef7e89aaac8d"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-ensureCapacity-03/record.json",
+      "sha256": "dfdb3a5efa24a7e8205fd840e2e983a7ca68834358ccabfa33143acbbe6df47f",
+      "source_sha256": "119088abebf58eaaa7e56919b4739f98d81fb008ec90fbb0294325bd67515ad2"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-loadDocuments-01/record.json",
+      "sha256": "ce97675b139d81d38e5fb3ccb1d1098cd4520e391d756efda63edde3204b7059",
+      "source_sha256": "7acac5db6e24636fd092183a8e22fbf641a7b3a05ff9cc0e558b4814eae9b143"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-loadDocuments-02/record.json",
+      "sha256": "b45eccda23ed769f015c42e0b747e0875aff6c8d1cc3959cdb4bef43cf0ae41e",
+      "source_sha256": "7e6bb1396a224f381d5e25d828c309769d567cf6250632049ce5dbdeddb643c8"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-loadDocuments-03/record.json",
+      "sha256": "b0cfcf82ea8eaf7d4b20a86ebc6e1bb23770ca239e8f4bb459027ed51d84a5ec",
+      "source_sha256": "80fd8cddaabde5ff8d29e3ca0b6a71fe55b85fc260ccc66ce593008665b0bd45"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-nodeArrayMerge-01/record.json",
+      "sha256": "7de04cf2330279be6748d80ccc05676e4b798e5ea8cb37b279e2e9f3877d468c",
+      "source_sha256": "97de636db41be56f1dd046c554b5c37591be85dda56e22780cd2e0a16f63630a"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-nodeArrayMerge-02/record.json",
+      "sha256": "9d4e849b3b186cdab77e555db9aac25280ac49ab0d2bec15decb95c33e809efc",
+      "source_sha256": "9dd691c5efe7ded5247f2d36f49cd7d3439f3044b82cc130dc0437189182b05a"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-nodeArrayMerge-03/record.json",
+      "sha256": "13176f9643384749b7118601aa93cd87d739551575c0f43aae2f3ba724e6adf3",
+      "source_sha256": "76dd13f8af9829eda0b969d657760b4a4d6da29d075e17270a431d5c9578cad7"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-randomAccessScoreProvider-01/record.json",
+      "sha256": "5bb23f9bd18f89fddfd8bf27727c97b63fdc642d2d087c7fdd81be497cf9516e",
+      "source_sha256": "1670c286b35cfad407ec629389da2b65f23b65af9c07d67fa538bf8886ad8400"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-randomAccessScoreProvider-02/record.json",
+      "sha256": "70e7a6d355d2354939283b41ef16a7f7fd4c3638f22f12098477eecdd8ddfaf1",
+      "source_sha256": "c676ab63bdd623785119ddfe8148649be73d5e09cced749dcef0bcc30b335ab1"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-randomAccessScoreProvider-03/record.json",
+      "sha256": "460e3aa5f34949cb66f1d907b9df8b57b76b18e8221afb5af5d0aedc9e00ea7c",
+      "source_sha256": "ae88f02e95d3c19b0e89b20ae58d7117ea3f42ec360ea62451d71c757fa9ad2c"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-addInOrder-01/record.json",
+      "sha256": "cfc39b15eb0611763e95fb48e70ff0ef8a06937a32d570134a705536a854bcc4",
+      "source_sha256": "7884f9f77a6e3f7040272a02190bab2687ba74d0870be6872b6c02f7a794403d"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-addInOrder-02/record.json",
+      "sha256": "1cc1444b7328aa9a0e0ff7f613f2d463035c6cf6411e1963c98611e2f62112b1",
+      "source_sha256": "fadebbcc2a68e6434200a770c8e8af633b722512b9911cd427cbd21fa9beb973"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-addInOrder-03/record.json",
+      "sha256": "d4555d385a9ef5153f2d5e8139fb5fc3c38106298e9e4e5085518b4e091be9ab",
+      "source_sha256": "3ae7e84a4861590560463d5975b30f1660f0e7372eeebc05d26326234e2e3616"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-diff-01/record.json",
+      "sha256": "58cf0c470f4c61ec870a381a5c2df4d6a4f0aa460228b369543645c0fe0b1398",
+      "source_sha256": "73ad9fd54471b24b533e8215154da9f04cddd760792889fe6bd63a1a4255d1e2"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-diff-02/record.json",
+      "sha256": "e447b646d1ef2eae87289ae53a4a5666e01eedbba47c0e4367c13d7eba18148b",
+      "source_sha256": "84baadd7fb7038a817c4812f4d57e12271f71098c2270810fe3825ec746f2f22"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-diff-03/record.json",
+      "sha256": "119158d0e476b9032b777c10dde50794c426227130fb79b80c3dae38463d39fc",
+      "source_sha256": "eab9c0fa6b7f80d05b71989a4f45799f250d2a410735b6d48d11df0c0c9b5115"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-ensureCapacity-01/record.json",
+      "sha256": "3ece009fe351432621bbc1934cef5b2528e34733b11b684452ddf5ded04fe705",
+      "source_sha256": "15f92c12a3e1e2a530ca93532a9bac1335570cd75af8b4be709aacffd07644ee"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-ensureCapacity-02/record.json",
+      "sha256": "c55c3cf80bffc3b80b2f9c3337d41008413f3ad9143bf0f1ed36b6e62a4ca49d",
+      "source_sha256": "608d5d0c9325f6c6301f6fbea72b4dc1ab84d02bc3ae76584470bab3f3123739"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-ensureCapacity-03/record.json",
+      "sha256": "7d0fdd5764ba7cbe218156ffc91f4a0d5f38086a7449b6a78dbf0b4159f623dd",
+      "source_sha256": "04bce567340f35c34e208f98364116a8b443237ee521d252de8a8e143a5b8061"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-loadDocuments-01/record.json",
+      "sha256": "35435235d241038b59e9abc1da51b0c52fab16e78471ae984fb922d0d81bf598",
+      "source_sha256": "9173c8b53e0062e8e2e61ea6be4c723d6bd3222decceef98bc710cc228062f71"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-loadDocuments-02/record.json",
+      "sha256": "854006da7e36bce6b95450b0734974be0219f267f14b3609d368f43322e65d91",
+      "source_sha256": "47eb062791f89401308aea9fb3ab8d917630578105e631eacc2e3620a14a5537"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-loadDocuments-03/record.json",
+      "sha256": "38549a3ff7c2b817a91d9da6007cc8a10b4929b8a746fe647cde33288fade1fa",
+      "source_sha256": "1017ac98bc71e1d9e9855de914c723936d593cea55fa88eb4794731e46f7479c"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-nodeArrayMerge-01/record.json",
+      "sha256": "f1c080c5a0aea0339546572056be721f231eb3c545333ecf121d66f4f5a777a2",
+      "source_sha256": "9f5fe02f8dd12d49636c20a3bd0058c80ecc486c44f70346fe6684f011f54057"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-nodeArrayMerge-02/record.json",
+      "sha256": "6f487276f36396ab67f0e9e0393486396e5ac259bd31f098cecd5a81c26d14b8",
+      "source_sha256": "861e4d60a00a1f2c0e8c5c0fc57a8916a05f332a60ab673c08387bbd82378404"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-nodeArrayMerge-03/record.json",
+      "sha256": "d5c73a1101d7d9fba00cccc21e49127aed6f0baee401686110f679b11d7616d1",
+      "source_sha256": "f6d65263c82d3e75d1ade54a5db9274e5c5975402abfb4d414ef4f80fc81d5de"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-randomAccessScoreProvider-01/record.json",
+      "sha256": "fe9e7c3ef33a0286510406b809954661ee2432f46535c910e43a7e39b50923ad",
+      "source_sha256": "6b0d6507ed495193abdc480a6919a43a071d072dbca3bcb8efbe2153b13f0e3f"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-randomAccessScoreProvider-02/record.json",
+      "sha256": "67f9dff75fb6a52beefb65debfffff7996d1eec0869a8a38024416017ccba0d9",
+      "source_sha256": "c634a2763f38a26558851e03baeecf5e9fe484ad4a49c2191deb45d11ec4382d"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-randomAccessScoreProvider-03/record.json",
+      "sha256": "74c7a843c0c77b8291352f604987d9b78b2611091766af396ced8cf7aeabe3b3",
+      "source_sha256": "3b0f611189ca9d5e6fe170173af6edbe475f8fe5ef471dc1ba224f10f5026252"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-addInOrder-01/record.json",
+      "sha256": "342f1f1b70e181af5d5e3210b4b500db79a91fed244d75cdba80bce8dcb31c16",
+      "source_sha256": "d80f128d033241891b27f771e1de5d6af480c101e8436de222cf5ba1812ce684"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-addInOrder-02/record.json",
+      "sha256": "3981e92a42136199b558c49fc7ef97bbdc25972f4ed03faa0f18f4491c46aebd",
+      "source_sha256": "c6742cbd2fe54127bc453f8a44be6335d34408f29fd5d4ccc5f044bb22503821"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-addInOrder-03/record.json",
+      "sha256": "21c3eb61c868cc041d7633bb48b13d64fbf813f6df609a88b469179f7b57cb9e",
+      "source_sha256": "cd1bb95f90ef321ee4dea0e47546d08df980269f2bb83fbb47ff219360463acb"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-diff-01/record.json",
+      "sha256": "06c9347c2ad674db11a922c62f5b490e38b89934cc52d6c6949a7b3c124712fe",
+      "source_sha256": "afc00e7047af2f1c9e041869e4359c3856f507b30a64835f7a390ff407451a23"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-diff-02/record.json",
+      "sha256": "fab87298ae7bea21d1b2baa2689f433e341df972787d397c8c85f61f968323e0",
+      "source_sha256": "a2514c12ec055e03d57b7999a6c98a5f1f21cea7a3f4013bd4b354e7daaf7936"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-diff-03/record.json",
+      "sha256": "fa0449f228b73177d720ae7d69d53a74bc4b8d086b2af9cdb94598365b00d5e0",
+      "source_sha256": "1f747cbcfb6eee915c41dea79f26c51603815f51833367b3ae80f02b87acb1b0"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-ensureCapacity-01/record.json",
+      "sha256": "20ed4872f664d925bd62f62c0afa330f0fdd8f3ef59f0b059a874025aa2e89a1",
+      "source_sha256": "64fb890941e9a1eb4a0730be4ff74b3d526a88b1d84829c12d9a0463e670e0b0"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-ensureCapacity-02/record.json",
+      "sha256": "7efd800d451ca26ed0bf6ad6badde3ff747e7f0c94145a9f44eab954f7b5137a",
+      "source_sha256": "a905a57ae675fa4cac0cad4876a7681fbe01f116bdae790e04af734d470e3d00"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-ensureCapacity-03/record.json",
+      "sha256": "001a1cbb077e5c35c82384ac7e52ad01ccb18c94752e36fc3805a656a7187797",
+      "source_sha256": "9ddb38c417e413b8790cafdd1fdb949f2172177f585dd08746b51c70c18e36d1"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-loadDocuments-01/record.json",
+      "sha256": "13824355e6edd8ff0b5789fb84fccaa8b225b6d593d255c8ff160041ee800652",
+      "source_sha256": "62b42e6b57922e63223b0f03185e4ae5479b9907b5782b8fabee9bcde7e097c6"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-loadDocuments-02/record.json",
+      "sha256": "3f0fcd73f6f329e824b85617b1ab49751197c26f60291eeb0a3a112f85d9bc41",
+      "source_sha256": "c56abca15ab9e9b2e18224ea09a9ae6222c5bde02a11e7b53dc5367a802dca13"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-loadDocuments-03/record.json",
+      "sha256": "82ee7ca7eb2d59b078e1135abb16da368700f78c51a25af7701862047fb71c63",
+      "source_sha256": "fc5a52baeede4487138d5f93e65c341dd1276f7d1620882181f4fb546a6c677e"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-nodeArrayMerge-01/record.json",
+      "sha256": "1fcc4d72229273964273de63436cc3a3c1c227dd52e46dcfeb1155ee68822938",
+      "source_sha256": "f6e17d9b9894cc578cdd03d65c1bce5f5816ea5a159323f77224583469517bb7"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-nodeArrayMerge-02/record.json",
+      "sha256": "0909c2daeaa16fc50a4660fb15bb373353d6811c62dbdb61c56c38f7e4037215",
+      "source_sha256": "1e94aa57ace4dab22b184bd0849767499079b6697efb398dd18a46231d0caca2"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-nodeArrayMerge-03/record.json",
+      "sha256": "cca331a6cdb137e5002c1edd4296dfc81e1279b26b29d072869d4ebad570f6bd",
+      "source_sha256": "ccbd36fdce7047a995d44df632d7ede424af4ecd6a76ed714cce2fe0ea7a14cb"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-randomAccessScoreProvider-01/record.json",
+      "sha256": "2475cd4d6d0c37b6505d48be5b45b5b853aabd79500f47fd91595dc9dafa8059",
+      "source_sha256": "b3b4ffd9dc83c23d7d4bbdf583444264c370ab154df8997dc5c5c215612051e0"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-randomAccessScoreProvider-02/record.json",
+      "sha256": "544d150b9a2f4253b5d09b5a894daa3ac45fc33e83812544c58b506cd2ac3e83",
+      "source_sha256": "70123960875c821b54f2d775ceae3cb5ef91dc6593fda17f5ea1b7a166d49fab"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-randomAccessScoreProvider-03/record.json",
+      "sha256": "ca001a12663d99c9b26f9a5199c23eae8a5ffa8b3deed13608bb141349820259",
+      "source_sha256": "1ba2b0f3327a102277ab3340b6e4b2bea73bfb5d58063077320ad4c50b3c4767"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-addInOrder-01/record.json",
+      "sha256": "cec07670649d09d0d7ad62c4fd7e9ee71294d6b625e0f07c3aad7f459b48877e",
+      "source_sha256": "61568023c9c8561716b7b7eff88f3b27d8fad0a1668020110f70a27bc5583803"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-addInOrder-02/record.json",
+      "sha256": "c6ecc5dd0334a43d8202d3b5e6e001c9a18bdf20fb0be5bb09dd73cf6527ebc8",
+      "source_sha256": "f04a918d828c12107a42ab3d7f8ed1f28ceffd489ab7194492a949b7d8b2eb90"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-addInOrder-03/record.json",
+      "sha256": "2aa83bb5b3848f51ab1ee018d5cc6c72809b9282a2188edac68a625852887086",
+      "source_sha256": "f46c3d2128307e03b022004ea4fe09ef13714a7686097b0faeb33371d130991d"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-diff-01/record.json",
+      "sha256": "338375f05afcedd2878aae3cf45c793968b31ce086181fc2401965bba6e59093",
+      "source_sha256": "77dd410d26e3c0cfce3d0e4014e853a95eb8e550cf9bed0c4a32d4526d6f7e4f"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-diff-02/record.json",
+      "sha256": "a757077c7e45d0428a826634a89e1c4c7215ba7e1666ba7e56edeb7fd731c779",
+      "source_sha256": "b72244550fe0b5c108c26df8c908f57677dac3457ac4eca52b809a748d7b11e9"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-diff-03/record.json",
+      "sha256": "8c0f4fdfc90be9375f8809066f37ae323f889ab1faf76a92a1e377085d38ccb1",
+      "source_sha256": "667c1cdca3a1df4abd17048ca974cda5a88490fab5db6d526f7f5f64a46405e0"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-ensureCapacity-01/record.json",
+      "sha256": "d9dfab440f680b9ff75a2a5d04e51e3e1c6d2578d8bc6e865be7241c2a96e782",
+      "source_sha256": "6221516c776d05769a72c9bc20567c8819a187ca2fabbf14c9103642d7a77bb0"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-ensureCapacity-02/record.json",
+      "sha256": "56197e93fa150d65d46902b98d8b4e9e9bb08478dfae08e3379825d751081188",
+      "source_sha256": "ef2c0da9d7b0e78230176b71b4e5c525926bcc743d54b933c60a935b92c4fee8"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-ensureCapacity-03/record.json",
+      "sha256": "74be85100b99ba487325ee10c0ae0ee9b84469ac6230ae8c238a6205c5a91dd9",
+      "source_sha256": "84ee53af2ec212401e9cbe480c64722de9ede4abe20e0491fcd903ca3d6caee4"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-loadDocuments-01/record.json",
+      "sha256": "ed3d4c6c1e54c0e45c2770664f624a1ec4921fba184154a9a2307c2130ed0f1d",
+      "source_sha256": "de05ab2f38fc8e98a1353848455cf5c8c9f71c3ebaae2f0586c18cc67b1c3aa1"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-loadDocuments-02/record.json",
+      "sha256": "91ce5291865a060b2016e42cdad84e076f48969dd735eff72e650a941a5029e3",
+      "source_sha256": "7a4a25d700222517f67085311d58d953cf27f0f7334255bfe8ff6f858103b0bb"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-loadDocuments-03/record.json",
+      "sha256": "03b4a1c795b9eb48514edf155a5d93a21a004feb9828cbf30e66159e0bfec1c6",
+      "source_sha256": "8d8eef12932a25cd0a142efbe3a11da43ddd596a3cb5cb2f29fc53b23dc6900e"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-nodeArrayMerge-01/record.json",
+      "sha256": "da8f77eb25febbed91fbb4a4076c6d0a5b68926fe584d34451f3c6dc1e79fc12",
+      "source_sha256": "83d9269dc1e53f3ee67d67bc64570263dc4f99035fc53c44ba207d7fa35f7123"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-nodeArrayMerge-02/record.json",
+      "sha256": "407933f3aa7b05e7fc1c5f3559fb9aa62f72dabe375a3a7acda95ee129a0ea28",
+      "source_sha256": "1bf66a0ca4aa7dfada6ad2cacc0faab6a5947a7692360924cfb5a075143b92c1"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-nodeArrayMerge-03/record.json",
+      "sha256": "1ceb4530fad12c041228310ff4b48b66a02bd61b666591da57dfb97a4f34f168",
+      "source_sha256": "c8dfadb2e66f7818dd0b50fdca6bcb0c967c903730d6b2bb32c9274a63abb67b"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-randomAccessScoreProvider-01/record.json",
+      "sha256": "22b0362804363a5c7d4143d130109fbdecd46901482e070461d4a2cfa995ce38",
+      "source_sha256": "c9608f1109bbadacd1978291e74034c2cfe24e8eeb706d637a0328eaac383f91"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-randomAccessScoreProvider-02/record.json",
+      "sha256": "28e7760dc8e86753ce9f71aea815c9d97c427101050a777b88497c7ed8f59943",
+      "source_sha256": "8c261d09e58873bd41c301ae10f980d2a28b4123cf276f5483eac5d4f4e61e57"
+    },
+    {
+      "path": "data/generated-trajectories/southeastcon-replication/southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-randomAccessScoreProvider-03/record.json",
+      "sha256": "40b5076ab08d1a690f4469a7144350c481ba5f083d59241af33fc1620366b704",
+      "source_sha256": "5013930b2c6e390e04e9ae1e53c7dc80c31c48d78e9a5c321ea9c6cad46f1d52"
+    },
+    {
+      "path": "docs/southeastcon-replication-protocol.md",
+      "sha256": "762b581e56ce77868b7d412401f921b2bbd916e193db595d1fddb02577567802",
+      "source_sha256": "762b581e56ce77868b7d412401f921b2bbd916e193db595d1fddb02577567802"
+    },
+    {
+      "path": "docs/southeastcon-reuse-review-protocol.md",
+      "sha256": "2a04c610911738e64a9fb839883cc5c68e3bd0e43d5aa08cf8b332b62c23fddc",
+      "source_sha256": "2a04c610911738e64a9fb839883cc5c68e3bd0e43d5aa08cf8b332b62c23fddc"
+    },
+    {
+      "path": "experiment/config/pilot-a-amendment.json",
+      "sha256": "8ca598f39ba6275d56c9347c42deac76acb242c1a556f6dc0eaa7f2b8f77b867",
+      "source_sha256": "8ca598f39ba6275d56c9347c42deac76acb242c1a556f6dc0eaa7f2b8f77b867"
+    },
+    {
+      "path": "experiment/config/pilot-b.json",
+      "sha256": "106d17ad2668993a192a263a05e6963f5cd720e320c5962ce98b4ae24d363c0d",
+      "source_sha256": "106d17ad2668993a192a263a05e6963f5cd720e320c5962ce98b4ae24d363c0d"
+    },
+    {
+      "path": "experiment/config/pilot-tasks.json",
+      "sha256": "54707b6ea62145759736428eae67f1ff25cbd68631330621b733d3d2016cd849",
+      "source_sha256": "54707b6ea62145759736428eae67f1ff25cbd68631330621b733d3d2016cd849"
+    },
+    {
+      "path": "experiment/config/southeastcon-replication.json",
+      "sha256": "fbced2e8c3ddc888d919ef2ca467b50654a65782ac31103e5547774005eee5d9",
+      "source_sha256": "fbced2e8c3ddc888d919ef2ca467b50654a65782ac31103e5547774005eee5d9"
+    },
+    {
+      "path": "experiment/pilot-b/retrieval/addInOrder.txt",
+      "sha256": "957ccc12bc51c9fae4c5aa8aa17120c1dea7ad6d376cf623fc93d05f9c7c0a61",
+      "source_sha256": "957ccc12bc51c9fae4c5aa8aa17120c1dea7ad6d376cf623fc93d05f9c7c0a61"
+    },
+    {
+      "path": "experiment/pilot-b/retrieval/diff.txt",
+      "sha256": "7c0ba0aeff15635c06a649b7d024be5664eb1babd0b8b2655a09e8cd70df609e",
+      "source_sha256": "7c0ba0aeff15635c06a649b7d024be5664eb1babd0b8b2655a09e8cd70df609e"
+    },
+    {
+      "path": "experiment/pilot-b/retrieval/ensureCapacity.txt",
+      "sha256": "7315c0e2f746328122740621157a977433582265a32207e466e36d8897f707de",
+      "source_sha256": "7315c0e2f746328122740621157a977433582265a32207e466e36d8897f707de"
+    },
+    {
+      "path": "experiment/pilot-b/retrieval/loadDocuments.txt",
+      "sha256": "780ba956ba488b35e2b810ee105487ec2b66191493490cdae3984d37f0224a80",
+      "source_sha256": "780ba956ba488b35e2b810ee105487ec2b66191493490cdae3984d37f0224a80"
+    },
+    {
+      "path": "experiment/pilot-b/retrieval/nodeArrayMerge.txt",
+      "sha256": "33378aecf20ee447ab224c06bf2550e1b0010246e833f3964fdc407c4bcf9334",
+      "source_sha256": "33378aecf20ee447ab224c06bf2550e1b0010246e833f3964fdc407c4bcf9334"
+    },
+    {
+      "path": "experiment/pilot-b/retrieval/randomAccessScoreProvider.txt",
+      "sha256": "3dc449611f8acfee4d551df05a94f549f1c0fe78c44cfc514f42a246f0154b75",
+      "source_sha256": "3dc449611f8acfee4d551df05a94f549f1c0fe78c44cfc514f42a246f0154b75"
+    },
+    {
+      "path": "experiment/prompts/code-edit.txt",
+      "sha256": "e15919aa205033e555720259b3a3cfa36e17f26dea0a0f8a9423341a22fe8b57",
+      "source_sha256": "e15919aa205033e555720259b3a3cfa36e17f26dea0a0f8a9423341a22fe8b57"
+    },
+    {
+      "path": "experiment/prompts/engineering-guardrails.txt",
+      "sha256": "d24d0f0fc97807691f18afb0529b017abad7761f8a67da858d6e2d0f7e6bbee5",
+      "source_sha256": "d24d0f0fc97807691f18afb0529b017abad7761f8a67da858d6e2d0f7e6bbee5"
+    },
+    {
+      "path": "experiment/prompts/retrieval-context.txt",
+      "sha256": "dcd0d2aa88419517f7f1b4d8a07749142ac96ef27c0790175805133e53e1fcca",
+      "source_sha256": "dcd0d2aa88419517f7f1b4d8a07749142ac96ef27c0790175805133e53e1fcca"
+    },
+    {
+      "path": "experiment/prompts/system.txt",
+      "sha256": "4875eb8f21bbf16bf8230730213406471017c29630afb9b027ef115f510c66da",
+      "source_sha256": "4875eb8f21bbf16bf8230730213406471017c29630afb9b027ef115f510c66da"
+    },
+    {
+      "path": "experiment/prompts/turn-1.txt",
+      "sha256": "493fa28970d6f5b28586e31d468c2243cdbb045a7f21de56582d73bc290688ca",
+      "source_sha256": "493fa28970d6f5b28586e31d468c2243cdbb045a7f21de56582d73bc290688ca"
+    },
+    {
+      "path": "experiment/southeastcon-reuse-candidate-guide.json",
+      "sha256": "ff4d953568908e312364ad57ac06788337f4e99676ac2f4e95630f4e91eccb8c",
+      "source_sha256": "ff4d953568908e312364ad57ac06788337f4e99676ac2f4e95630f4e91eccb8c"
+    },
+    {
+      "path": "results/pilot/pilot-b-functional-summary.json",
+      "sha256": "a1dc407bbf81d560af911c4bca15650896b102d2a82389cab60c3a580b1d48e0",
+      "source_sha256": "ee764b4da0cd531123bc90fba7fe4682a382bcc4c63e22fa8761cbaad33d4dcc"
+    },
+    {
+      "path": "results/pilot/southeastcon-paper-repetition-statistics.json",
+      "sha256": "5125ad07eae6a2b79e1aef5470b3e7e2f4d416b0056c7386101fd9091bd984b4",
+      "source_sha256": "5125ad07eae6a2b79e1aef5470b3e7e2f4d416b0056c7386101fd9091bd984b4"
+    },
+    {
+      "path": "results/pilot/southeastcon-replication-functional-summary.json",
+      "sha256": "1341a2a1e131990a54f490e19647e91c8f9c9da4afa8f6a8a2f273be64de990f",
+      "source_sha256": "1341a2a1e131990a54f490e19647e91c8f9c9da4afa8f6a8a2f273be64de990f"
+    },
+    {
+      "path": "results/pilot/southeastcon-replication-preflight.json",
+      "sha256": "fb85a1f7a175e09bbd48d5cba4deba641a5b493bb6a49ff5b04ed275ddfc5da8",
+      "source_sha256": "fb85a1f7a175e09bbd48d5cba4deba641a5b493bb6a49ff5b04ed275ddfc5da8"
+    },
+    {
+      "path": "results/pilot/southeastcon-reuse-agreement.json",
+      "sha256": "2e2a7f897209d6796618ee4c06610632fa420c7f3750ad61b4cecd23aebbff7f",
+      "source_sha256": "6a8669e7cfd3dcf0d6a48c9360dbedcf715a7dd6147f5f8400578c51ac9f075d"
+    },
+    {
+      "path": "results/pilot/southeastcon-reuse-final-summary.json",
+      "sha256": "b4bf36b88cef0d66915f45f512a5e8148ded2f89e391989b7ebd0f9db00ba487",
+      "source_sha256": "11329064660946eb79f5484efc4abe86cbd869b60160a6f11e6f1395bf84d536"
+    },
+    {
+      "path": "results/pilot/southeastcon-reuse-final.json",
+      "sha256": "985b9788f5919d1fe7851aee4e60749fa4abb01bcfd7d501c6ac589980daeb0c",
+      "source_sha256": "98d776981bd9b110771b55577cd348326cb75b6e89106ecbf2aa57bfddc42011"
+    },
+    {
+      "path": "scripts/reconstruct_southeastcon_prompts.py",
+      "sha256": "a11a16b199d6b105939de78cdc78beee6fbf247a74ff8e615f27e2d40594900b",
+      "source_sha256": "a11a16b199d6b105939de78cdc78beee6fbf247a74ff8e615f27e2d40594900b"
+    },
+    {
+      "path": "scripts/retest_southeastcon_evidence.py",
+      "sha256": "20d395048bbb79898f9fa70e9497c9a51f956ac6ab484c6e02dce2d12c5e2166",
+      "source_sha256": "20d395048bbb79898f9fa70e9497c9a51f956ac6ab484c6e02dce2d12c5e2166"
+    },
+    {
+      "path": "scripts/summarize_southeastcon_paper.py",
+      "sha256": "90695fb7b0c020b04a8fb03716c381039942c784c49d144aae2e136d8ac16de7",
+      "source_sha256": "90695fb7b0c020b04a8fb03716c381039942c784c49d144aae2e136d8ac16de7"
+    },
+    {
+      "path": "scripts/verify_southeastcon_evidence.py",
+      "sha256": "c6d840e02deffd518922f9bfd9d7f0f843d9af494aa28d338d14dea059ae9fca",
+      "source_sha256": "c6d840e02deffd518922f9bfd9d7f0f843d9af494aa28d338d14dea059ae9fca"
+    }
+  ],
+  "privacy": "Strict file allowlist; no original prompts, logs, reviewer identity, workbook, manuscript or internal author context."
+}

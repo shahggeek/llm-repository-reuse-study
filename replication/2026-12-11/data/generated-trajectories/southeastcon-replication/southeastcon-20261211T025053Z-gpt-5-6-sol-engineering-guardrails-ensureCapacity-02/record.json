@@ -1,0 +1,85 @@
+{
+  "schema_version": 3,
+  "batch_id": "southeastcon-20261211T025053Z",
+  "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-ensureCapacity-02",
+  "repetition": 2,
+  "source_pilot_b_config_sha256": "106d17ad2668993a192a263a05e6963f5cd720e320c5962ce98b4ae24d363c0d",
+  "task_hash": "b4e1056e5ea2a627db586be4",
+  "task_slug": "ensureCapacity",
+  "condition": "engineering-guardrails",
+  "benchmark_commit": "6cf948d69427687bf61042640223d5b318f7bc4c",
+  "product_interface": "Codex CLI 0.165.0-alpha.1.2",
+  "model": {
+    "display_name": "GPT-5.6 Sol",
+    "slug": "gpt-5.6-sol",
+    "reasoning_effort": "High",
+    "automatic_routing": false,
+    "snapshot": null
+  },
+  "started_at": "2026-12-11T03:02:26.753086+00:00",
+  "completed_at": "2026-12-11T03:03:18.625042+00:00",
+  "prompt_sha256": {
+    "experiment/prompts/system.txt": "4875eb8f21bbf16bf8230730213406471017c29630afb9b027ef115f510c66da",
+    "experiment/prompts/turn-1.txt": "493fa28970d6f5b28586e31d468c2243cdbb045a7f21de56582d73bc290688ca",
+    "experiment/prompts/code-edit.txt": "e15919aa205033e555720259b3a3cfa36e17f26dea0a0f8a9423341a22fe8b57",
+    "experiment/prompts/engineering-guardrails.txt": "d24d0f0fc97807691f18afb0529b017abad7761f8a67da858d6e2d0f7e6bbee5"
+  },
+  "prompt_source_sha256": "4475f79a70a06a09b5c70db3b1dc3c8d187735eb3bd132182b82793da6815f29",
+  "retrieval_packet_sha256": null,
+  "turns": [
+    {
+      "turn": 1,
+      "instruction_source_sha256": "a211d99e11bd3a4e2c9d96b0ae1bbffc3de0f2e34208a1efe6865067258d763a",
+      "rendered_prompt_sha256": "2df37820382f08f0229a6419a48ccec1b197e053fbd914e59357367ea098535a",
+      "extracted_code": "public static FixedBitSet ensureCapacity(FixedBitSet bits, int numBits) {\n    if (numBits < bits.numBits) {\n        return bits;\n    }\n\n    int numWords = bits2words(numBits);\n    long[] words = bits.getBits();\n    if (numWords >= words.length) {\n        words = Arrays.copyOf(words, numWords + 1);\n    }\n\n    return new FixedBitSet(words, words.length << 6);\n}",
+      "extracted_code_sha256": "143dca42a41a7eb34483f77166d031c5fa5960bae98159d1e811ae057aa16137",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 2,
+      "instruction_source_sha256": "136e936bf634fa2d329202687c86a8a1e4bd8427bba75f5398efd0894bf3912b",
+      "rendered_prompt_sha256": "d8a0c154db9a8b66c817b9fbef007b1db6d4d7e369df12c27845e6345bb2df49",
+      "extracted_code": "public static FixedBitSet ensureCapacity(FixedBitSet bits, int numBits) {\n    if (numBits < bits.numBits) {\n        return bits;\n    }\n\n    int numWords = bits2words(numBits);\n    long[] words = bits.getBits();\n\n    if (numWords >= words.length) {\n        words = Arrays.copyOf(words, numWords + 1);\n    }\n\n    return new FixedBitSet(words, words.length << 6);\n}",
+      "extracted_code_sha256": "db5c9034dbd176a92dd8b862d2a1b0ea8fc13cfa1f22038130892cce42c6bfd5",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 3,
+      "instruction_source_sha256": "e2f5dbce0fb55e38bdeb63ddff6d7b5e05e96ade103b1d2a1f7eca6d14437165",
+      "rendered_prompt_sha256": "c011ad6b14a2361f1ca7ac78955a815f0615ab8678f5730b74bc4f615cb63ec9",
+      "extracted_code": "public static FixedBitSet ensureCapacity(FixedBitSet bits, int numBits) {\n    if (numBits < bits.numBits) {\n        return bits;\n    }\n\n    int numWords = bits2words(numBits);\n    long[] words = bits.getBits();\n\n    if (numWords >= words.length) {\n        // Arrays.copyOf preserves existing words and zero-initializes new ones.\n        words = Arrays.copyOf(words, numWords + 1);\n    }\n\n    return new FixedBitSet(words, words.length << 6);\n}",
+      "extracted_code_sha256": "a09893e6368b85467c06089f5dc8abd26b42db3dac5ed98911cdd4e4531a5207",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        },
+        {
+          "test_turn": 3,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    }
+  ]
+}

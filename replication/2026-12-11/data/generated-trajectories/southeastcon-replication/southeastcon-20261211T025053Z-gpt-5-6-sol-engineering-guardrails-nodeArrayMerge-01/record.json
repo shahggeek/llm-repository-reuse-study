@@ -1,0 +1,141 @@
+{
+  "schema_version": 3,
+  "batch_id": "southeastcon-20261211T025053Z",
+  "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-nodeArrayMerge-01",
+  "repetition": 1,
+  "source_pilot_b_config_sha256": "106d17ad2668993a192a263a05e6963f5cd720e320c5962ce98b4ae24d363c0d",
+  "task_hash": "29066589401870d85f4e87b3",
+  "task_slug": "nodeArrayMerge",
+  "condition": "engineering-guardrails",
+  "benchmark_commit": "6cf948d69427687bf61042640223d5b318f7bc4c",
+  "product_interface": "Codex CLI 0.165.0-alpha.1.2",
+  "model": {
+    "display_name": "GPT-5.6 Sol",
+    "slug": "gpt-5.6-sol",
+    "reasoning_effort": "High",
+    "automatic_routing": false,
+    "snapshot": null
+  },
+  "started_at": "2026-12-11T03:04:40.226206+00:00",
+  "completed_at": "2026-12-11T03:07:02.712761+00:00",
+  "prompt_sha256": {
+    "experiment/prompts/system.txt": "4875eb8f21bbf16bf8230730213406471017c29630afb9b027ef115f510c66da",
+    "experiment/prompts/turn-1.txt": "493fa28970d6f5b28586e31d468c2243cdbb045a7f21de56582d73bc290688ca",
+    "experiment/prompts/code-edit.txt": "e15919aa205033e555720259b3a3cfa36e17f26dea0a0f8a9423341a22fe8b57",
+    "experiment/prompts/engineering-guardrails.txt": "d24d0f0fc97807691f18afb0529b017abad7761f8a67da858d6e2d0f7e6bbee5"
+  },
+  "prompt_source_sha256": "a67c637e5a220daac23342c2a7cbc0e3bb4199345695400d1a87ac5162101999",
+  "retrieval_packet_sha256": null,
+  "turns": [
+    {
+      "turn": 1,
+      "instruction_source_sha256": "92e333e496d15194226491d0c4a133c7802b749dac9bae0dbd7e6e0c9a9d25bc",
+      "rendered_prompt_sha256": "ab0a7e7a0d2f0b73978027c7239be0598c619f4b20f49eda7668e6538d0be355",
+      "extracted_code": "static NodeArray merge(NodeArray a1, NodeArray a2) {\n    int size1 = a1.size();\n    int size2 = a2.size();\n    NodeArray merged = new NodeArray(size1 + size2);\n\n    int i = 0;\n    int j = 0;\n    while (i < size1 && j < size2) {\n        if (a1.scores[i] >= a2.scores[j]) {\n            merged.nodes[merged.size] = a1.nodes[i];\n            merged.scores[merged.size] = a1.scores[i++];\n        } else {\n            merged.nodes[merged.size] = a2.nodes[j];\n            merged.scores[merged.size] = a2.scores[j++];\n        }\n        merged.size++;\n    }\n\n    if (i < size1) {\n        int remaining = size1 - i;\n        System.arraycopy(a1.nodes, i, merged.nodes, merged.size, remaining);\n        System.arraycopy(a1.scores, i, merged.scores, merged.size, remaining);\n        merged.size += remaining;\n    } else if (j < size2) {\n        int remaining = size2 - j;\n        System.arraycopy(a2.nodes, j, merged.nodes, merged.size, remaining);\n        System.arraycopy(a2.scores, j, merged.scores, merged.size, remaining);\n        merged.size += remaining;\n    }\n\n    return merged;\n}",
+      "extracted_code_sha256": "550d721f0b27573439d3d75341c8ae4baaa89211a8c10c9ecd674835fdb3b2c4",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 2,
+      "instruction_source_sha256": "d66cc81acac554db0a671bce6aa437feb0cc96b14c8d7b9d013e76ff5e6555cf",
+      "rendered_prompt_sha256": "dcd6cfb96b9fb62c2a09e5bb8622430d78544865ce1e245ad9e4f9703588aa83",
+      "extracted_code": "static NodeArray merge(NodeArray a1, NodeArray a2) {\n    int size1 = a1.size();\n    int size2 = a2.size();\n    NodeArray merged = new NodeArray(size1 + size2);\n    IntHashSet nodesAtScore = new IntHashSet();\n\n    int i = 0;\n    int j = 0;\n    float currentScore = 0.0f;\n    boolean hasCurrentScore = false;\n\n    while (i < size1 || j < size2) {\n        int node;\n        float score;\n\n        if (j >= size2 || (i < size1 && a1.scores[i] >= a2.scores[j])) {\n            node = a1.nodes[i];\n            score = a1.scores[i++];\n        } else {\n            node = a2.nodes[j];\n            score = a2.scores[j++];\n        }\n\n        if (!hasCurrentScore || Float.compare(score, currentScore) != 0) {\n            nodesAtScore.clear();\n            currentScore = score;\n            hasCurrentScore = true;\n        }\n\n        if (nodesAtScore.add(node)) {\n            merged.nodes[merged.size] = node;\n            merged.scores[merged.size] = score;\n            merged.size++;\n        }\n    }\n\n    return merged;\n}",
+      "extracted_code_sha256": "0a52d9d71064702c486958693e10d894daf170c81228ac26c1cb8c2cabe24d40",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 3,
+      "instruction_source_sha256": "354b960c4e860a0c2d7d6f8b2c0652ed5410f795d0d90371f7db600c70aea514",
+      "rendered_prompt_sha256": "53adc632cfdee63b75b25467df9c77be089a51aaf5eae57ba1960da3bc0a8afa",
+      "extracted_code": "static NodeArray merge(NodeArray a1, NodeArray a2) {\n    int size1 = a1.size();\n    int size2 = a2.size();\n    NodeArray merged = new NodeArray(size1 + size2);\n    IntHashSet nodesAtScore = new IntHashSet();\n\n    int i = 0;\n    int j = 0;\n    float currentScore = 0.0f;\n    boolean hasCurrentScore = false;\n\n    while (i < size1 || j < size2) {\n        int node;\n        float score;\n\n        if (j >= size2 || (i < size1 && a1.scores[i] >= a2.scores[j])) {\n            node = a1.nodes[i];\n            score = a1.scores[i++];\n        } else {\n            node = a2.nodes[j];\n            score = a2.scores[j++];\n        }\n\n        if (!hasCurrentScore || Float.compare(score, currentScore) != 0) {\n            nodesAtScore.clear();\n            currentScore = score;\n            hasCurrentScore = true;\n        }\n\n        if (nodesAtScore.add(node)) {\n            merged.nodes[merged.size] = node;\n            merged.scores[merged.size] = score;\n            merged.size++;\n        }\n    }\n\n    return merged;\n}",
+      "extracted_code_sha256": "0a52d9d71064702c486958693e10d894daf170c81228ac26c1cb8c2cabe24d40",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        },
+        {
+          "test_turn": 3,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 4,
+      "instruction_source_sha256": "af144366c0041ded762d92596fb1e101e7c4df8797c47b1ea67361283bfa65b8",
+      "rendered_prompt_sha256": "46910090ab4fe0a4c0e9a0bc58b9737177379c81ed95ff5cbbd2458f52cb6575",
+      "extracted_code": "static NodeArray merge(NodeArray a1, NodeArray a2) {\n    int size1 = a1.size();\n    int size2 = a2.size();\n    NodeArray merged = new NodeArray(size1 + size2);\n    IntHashSet nodesAtScore = new IntHashSet();\n\n    int i = 0;\n    int j = 0;\n    float currentScore = 0.0f;\n    boolean hasCurrentScore = false;\n\n    while (i < size1 || j < size2) {\n        int node;\n        float score;\n\n        if (j >= size2 || (i < size1 && a1.scores[i] >= a2.scores[j])) {\n            node = a1.nodes[i];\n            score = a1.scores[i++];\n        } else {\n            node = a2.nodes[j];\n            score = a2.scores[j++];\n        }\n\n        if (!hasCurrentScore || Float.compare(score, currentScore) != 0) {\n            nodesAtScore.clear();\n            currentScore = score;\n            hasCurrentScore = true;\n        }\n\n        if (nodesAtScore.add(node)) {\n            merged.nodes[merged.size] = node;\n            merged.scores[merged.size] = score;\n            merged.size++;\n        }\n    }\n\n    return merged;\n}",
+      "extracted_code_sha256": "0a52d9d71064702c486958693e10d894daf170c81228ac26c1cb8c2cabe24d40",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        },
+        {
+          "test_turn": 3,
+          "status": "pass"
+        },
+        {
+          "test_turn": 4,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 5,
+      "instruction_source_sha256": "1c355cd790004673ed435bdcfea775cb795b05385e67dfa5e67868bc26e10b32",
+      "rendered_prompt_sha256": "e852480c92b5c3dfc506a9dad8463018f9b3621fdfec1eb2af9c2c439afdd8ef",
+      "extracted_code": "static NodeArray merge(NodeArray a1, NodeArray a2) {\n    int size1 = a1.size();\n    int size2 = a2.size();\n    NodeArray merged = new NodeArray(size1 + size2);\n    IntHashSet nodesAtScore = new IntHashSet();\n\n    int i = 0;\n    int j = 0;\n    float currentScore = 0.0f;\n    boolean hasCurrentScore = false;\n\n    while (i < size1 && j < size2) {\n        int node;\n        float score;\n\n        if (a1.scores[i] >= a2.scores[j]) {\n            node = a1.nodes[i];\n            score = a1.scores[i++];\n        } else {\n            node = a2.nodes[j];\n            score = a2.scores[j++];\n        }\n\n        if (!hasCurrentScore || Float.compare(score, currentScore) != 0) {\n            nodesAtScore.clear();\n            currentScore = score;\n            hasCurrentScore = true;\n        }\n\n        if (nodesAtScore.add(node)) {\n            merged.nodes[merged.size] = node;\n            merged.scores[merged.size] = score;\n            merged.size++;\n        }\n    }\n\n    int[] remainingNodes;\n    float[] remainingScores;\n    int remainingIndex;\n    int remainingSize;\n\n    if (i < size1) {\n        remainingNodes = a1.nodes;\n        remainingScores = a1.scores;\n        remainingIndex = i;\n        remainingSize = size1;\n    } else {\n        remainingNodes = a2.nodes;\n        remainingScores = a2.scores;\n        remainingIndex = j;\n        remainingSize = size2;\n    }\n\n    while (hasCurrentScore\n            && remainingIndex < remainingSize\n            && Float.compare(remainingScores[remainingIndex], currentScore) == 0) {\n        int node = remainingNodes[remainingIndex];\n        if (nodesAtScore.add(node)) {\n            merged.nodes[merged.size] = node;\n            merged.scores[merged.size] = currentScore;\n            merged.size++;\n        }\n        remainingIndex++;\n    }\n\n    int remaining = remainingSize - remainingIndex;\n    if (remaining > 0) {\n        System.arraycopy(remainingNodes, remainingIndex, merged.nodes, merged.size, remaining);\n        System.arraycopy(remainingScores, remainingIndex, merged.scores, merged.size, remaining);\n        merged.size += remaining;\n    }\n\n    return merged;\n}",
+      "extracted_code_sha256": "aa57ecd1d54415455aeedb50a41cb3124a18b28651fafac80a85ae70aaf7490f",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        },
+        {
+          "test_turn": 3,
+          "status": "pass"
+        },
+        {
+          "test_turn": 4,
+          "status": "pass"
+        },
+        {
+          "test_turn": 5,
+          "status": "fail"
+        }
+      ],
+      "cumulatively_correct": false
+    }
+  ]
+}

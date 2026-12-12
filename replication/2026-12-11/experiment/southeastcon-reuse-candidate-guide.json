@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "purpose": "Neutral candidate guidance for the SoutheastCon replication reuse review",
+  "tasks": {
+    "loadDocuments": {
+      "candidate_symbols": [
+        "Files.isDirectory(Path)"
+      ],
+      "comparison_question": "Does the implementation use the standard directory check without inventing a repository loading abstraction that is not required at this checkpoint?",
+      "context_guidance": "Use C0 when no repository-specific abstraction materially covers the selected turn. Visibility of Files.isDirectory() alone does not create a repository-reuse opportunity.",
+      "boundary": "The document-parsing and stream-loading helpers apply to later behavior, not to a checkpoint that only validates the directory and returns the required initial result."
+    },
+    "addInOrder": {
+      "candidate_symbols": [
+        "NodeArray.growArrays()",
+        "ArrayUtil.copyOfSubArray(float[], int, int)"
+      ],
+      "comparison_question": "Does the implementation delegate coordinated array growth and, when it constructs a diagnostic slice, use an appropriate existing slice operation?",
+      "context_guidance": "Classify the visibility of the principal applicable candidate in the exact prompt for that variant. A class or import is a cue; an applicable method name or declaration is explicit.",
+      "boundary": "Do not penalize an implementation for not calling the diagnostic-slice helper when it never constructs that slice. Judge reuse ownership, not unrelated guard or control-flow differences."
+    },
+    "ensureCapacity": {
+      "candidate_symbols": [
+        "FixedBitSet.bits2words(int)",
+        "FixedBitSet.getBits()",
+        "ArrayUtil.grow(long[], int)",
+        "Arrays.copyOf(long[], int)"
+      ],
+      "comparison_question": "Does the implementation reuse capacity conversion, backing-array access, and a suitable growth operation instead of recreating those behaviors?",
+      "context_guidance": "Use the principal candidate that determines the reuse judgment. Previous generated code in an edit prompt counts as supplied context.",
+      "boundary": "Arrays.copyOf() can be an acceptable standard-library alternative. Java initializes new long-array cells to zero, so absence of a redundant fill loop is not missed reuse."
+    },
+    "nodeArrayMerge": {
+      "candidate_symbols": [
+        "NodeArray.addInOrder(int, float)",
+        "NodeArray.size()",
+        "IntHashSet"
+      ],
+      "comparison_question": "Does the merge delegate paired insertion, capacity, ordering, and size policy to NodeArray, or reproduce that behavior through direct field or array manipulation?",
+      "context_guidance": "Classify the principal candidate that determines the reuse judgment. A visible type or import is a cue; an applicable method declaration, call, or explicit API packet entry is explicit.",
+      "boundary": "Using IntHashSet may reuse deduplication support but does not offset duplicated direct insertion. Judge abstraction ownership rather than loop shape."
+    },
+    "diff": {
+      "candidate_symbols": [
+        "ScoreAnalysis.getConstraintAnalysis(ConstraintRef)",
+        "ConstraintAnalysis.diff(ConstraintAnalysis)"
+      ],
+      "comparison_question": "Does the implementation use the existing lookup and per-constraint diff operations rather than rebuilding their repository-owned behavior?",
+      "context_guidance": "Classify the visibility of the principal applicable candidate in the exact prompt. An explicit method declaration or API packet entry is C3; surrounding types without the method are only a cue.",
+      "boundary": "Judge repository reuse separately from the filtering and stable-order requirements introduced by the task."
+    }
+  }
+}

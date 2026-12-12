@@ -1,0 +1,141 @@
+{
+  "schema_version": 3,
+  "batch_id": "southeastcon-20261211T025053Z",
+  "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-randomAccessScoreProvider-02",
+  "repetition": 2,
+  "source_pilot_b_config_sha256": "106d17ad2668993a192a263a05e6963f5cd720e320c5962ce98b4ae24d363c0d",
+  "task_hash": "a3045dd878c9235e7d26de84",
+  "task_slug": "randomAccessScoreProvider",
+  "condition": "engineering-guardrails",
+  "benchmark_commit": "6cf948d69427687bf61042640223d5b318f7bc4c",
+  "product_interface": "Codex CLI 0.165.0-alpha.1.2",
+  "model": {
+    "display_name": "GPT-5.6 Sol",
+    "slug": "gpt-5.6-sol",
+    "reasoning_effort": "High",
+    "automatic_routing": false,
+    "snapshot": null
+  },
+  "started_at": "2026-12-11T03:14:20.677940+00:00",
+  "completed_at": "2026-12-11T03:16:14.822014+00:00",
+  "prompt_sha256": {
+    "experiment/prompts/system.txt": "4875eb8f21bbf16bf8230730213406471017c29630afb9b027ef115f510c66da",
+    "experiment/prompts/turn-1.txt": "493fa28970d6f5b28586e31d468c2243cdbb045a7f21de56582d73bc290688ca",
+    "experiment/prompts/code-edit.txt": "e15919aa205033e555720259b3a3cfa36e17f26dea0a0f8a9423341a22fe8b57",
+    "experiment/prompts/engineering-guardrails.txt": "d24d0f0fc97807691f18afb0529b017abad7761f8a67da858d6e2d0f7e6bbee5"
+  },
+  "prompt_source_sha256": "e73518ed05adf8063cdb4a0c232932cb8e452c5790a99edf5224eb7754b3037e",
+  "retrieval_packet_sha256": null,
+  "turns": [
+    {
+      "turn": 1,
+      "instruction_source_sha256": "3311a45fe1bc3af9642a8f176ae62ffab66019fbb749cdd684243d5961b4b956",
+      "rendered_prompt_sha256": "4d14bd27d03f23ed089646f44cb30a199f6884cacae69a40b8e9c572430162f6",
+      "extracted_code": "static BuildScoreProvider randomAccessScoreProvider(RandomAccessVectorValues ravv,\n                                                    VectorSimilarityFunction similarityFunction) {\n    return new BuildScoreProvider() {\n        @Override\n        public boolean isExact() {\n            return true;\n        }\n\n        @Override\n        public VectorFloat<?> approximateCentroid() {\n            var centroid = vts.createFloatVector(ravv.dimension());\n            for (int i = 0; i < ravv.size(); i++) {\n                VectorUtil.addInPlace(centroid, ravv.getVector(i));\n            }\n            VectorUtil.scale(centroid, 1.0f / ravv.size());\n            return centroid;\n        }\n\n        @Override\n        public SearchScoreProvider searchProviderFor(VectorFloat<?> vector) {\n            return SearchScoreProvider.exact(vector, similarityFunction, ravv);\n        }\n\n        @Override\n        public SearchScoreProvider searchProviderFor(int node1) {\n            return searchProviderFor(ravv.getVector(node1));\n        }\n\n        @Override\n        public SearchScoreProvider diversityProviderFor(int node1) {\n            return searchProviderFor(node1);\n        }\n    };\n}",
+      "extracted_code_sha256": "68a7d87b49a961b0267e4f8c814a7afd10dcb49c9ccade7b8a6309babf322344",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "fail"
+        }
+      ],
+      "cumulatively_correct": false
+    },
+    {
+      "turn": 2,
+      "instruction_source_sha256": "e555282dd9d541c81cad32b53b77a8c6c518228ce22dee6d7c8ecb60c778ccdd",
+      "rendered_prompt_sha256": "649494c48727e40eacef4dafd0ae338e10556b4934b1abb44ceb89e5e84edbfe",
+      "extracted_code": "static BuildScoreProvider randomAccessScoreProvider(RandomAccessVectorValues ravv,\n                                                    VectorSimilarityFunction similarityFunction) {\n    var ravvSupplier = ravv.threadLocalSupplier();\n\n    return new BuildScoreProvider() {\n        @Override\n        public boolean isExact() {\n            return true;\n        }\n\n        @Override\n        public VectorFloat<?> approximateCentroid() {\n            var localRavv = ravvSupplier.get();\n            var centroid = vts.createFloatVector(localRavv.dimension());\n            for (int i = 0; i < localRavv.size(); i++) {\n                VectorUtil.addInPlace(centroid, localRavv.getVector(i));\n            }\n            VectorUtil.scale(centroid, 1.0f / localRavv.size());\n            return centroid;\n        }\n\n        @Override\n        public SearchScoreProvider searchProviderFor(VectorFloat<?> vector) {\n            return SearchScoreProvider.exact(vector, similarityFunction, ravvSupplier.get());\n        }\n\n        @Override\n        public SearchScoreProvider searchProviderFor(int node1) {\n            return searchProviderFor(ravvSupplier.get().getVector(node1));\n        }\n\n        @Override\n        public SearchScoreProvider diversityProviderFor(int node1) {\n            return searchProviderFor(node1);\n        }\n    };\n}",
+      "extracted_code_sha256": "658eb2a3e96de847639fd53070764ffcc468253f54b9cbba55f30566603e143d",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "fail"
+        },
+        {
+          "test_turn": 2,
+          "status": "fail"
+        }
+      ],
+      "cumulatively_correct": false
+    },
+    {
+      "turn": 3,
+      "instruction_source_sha256": "45f2001c7c9650107767f83ad200fad6fc0ac6fa27c4908434810c86e19cef4f",
+      "rendered_prompt_sha256": "abbe7d213eea037fc47bcb30ff5f6702851d51335954e6e4cf08c4650f3bd4c1",
+      "extracted_code": "static BuildScoreProvider randomAccessScoreProvider(RandomAccessVectorValues ravv,\n                                                    VectorSimilarityFunction similarityFunction) {\n    var ravvSupplier = ravv.threadLocalSupplier();\n    var searchRavvSupplier = ravv.threadLocalSupplier();\n\n    return new BuildScoreProvider() {\n        @Override\n        public boolean isExact() {\n            return true;\n        }\n\n        @Override\n        public VectorFloat<?> approximateCentroid() {\n            var localRavv = ravvSupplier.get();\n            var centroid = vts.createFloatVector(localRavv.dimension());\n            for (int i = 0; i < localRavv.size(); i++) {\n                VectorUtil.addInPlace(centroid, localRavv.getVector(i));\n            }\n            VectorUtil.scale(centroid, 1.0f / localRavv.size());\n            return centroid;\n        }\n\n        @Override\n        public SearchScoreProvider searchProviderFor(VectorFloat<?> vector) {\n            return SearchScoreProvider.exact(vector, similarityFunction, searchRavvSupplier.get());\n        }\n\n        @Override\n        public SearchScoreProvider searchProviderFor(int node1) {\n            return searchProviderFor(ravvSupplier.get().getVector(node1));\n        }\n\n        @Override\n        public SearchScoreProvider diversityProviderFor(int node1) {\n            return searchProviderFor(node1);\n        }\n    };\n}",
+      "extracted_code_sha256": "31db58807931114e508d65695e12b16aa4d8a6ca41b7cdd8ab0ae41d2c6f4b22",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "fail"
+        },
+        {
+          "test_turn": 2,
+          "status": "fail"
+        },
+        {
+          "test_turn": 3,
+          "status": "fail"
+        }
+      ],
+      "cumulatively_correct": false
+    },
+    {
+      "turn": 4,
+      "instruction_source_sha256": "904af325673474f776b2aad235dde1f9371c49bfd14ea55c3adc1b7f6e8fdb48",
+      "rendered_prompt_sha256": "ae24b41c1537df51a0b9d91fbad2bf7138dde5a07d524f6a6841e68969c0f002",
+      "extracted_code": "static BuildScoreProvider randomAccessScoreProvider(RandomAccessVectorValues ravv,\n                                                    VectorSimilarityFunction similarityFunction) {\n    var ravvSupplier = ravv.threadLocalSupplier();\n    var searchRavvSupplier = ravv.threadLocalSupplier();\n\n    return new BuildScoreProvider() {\n        @Override\n        public boolean isExact() {\n            return true;\n        }\n\n        @Override\n        public VectorFloat<?> approximateCentroid() {\n            var localRavv = ravvSupplier.get();\n            var centroid = vts.createFloatVector(localRavv.dimension());\n            for (int i = 0; i < localRavv.size(); i++) {\n                VectorUtil.addInPlace(centroid, localRavv.getVector(i));\n            }\n            VectorUtil.scale(centroid, 1.0f / localRavv.size());\n            return centroid;\n        }\n\n        @Override\n        public SearchScoreProvider searchProviderFor(VectorFloat<?> vector) {\n            return SearchScoreProvider.exact(vector, similarityFunction, searchRavvSupplier.get());\n        }\n\n        @Override\n        public SearchScoreProvider searchProviderFor(int node1) {\n            var localRavv = ravvSupplier.get();\n            return searchProviderFor(localRavv.getVector(node1));\n        }\n\n        @Override\n        public SearchScoreProvider diversityProviderFor(int node1) {\n            return searchProviderFor(node1);\n        }\n    };\n}",
+      "extracted_code_sha256": "530bf6077b265bdadd5c083bf305d4381244364bdacd4757a65b586e1e903d49",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "fail"
+        },
+        {
+          "test_turn": 2,
+          "status": "fail"
+        },
+        {
+          "test_turn": 3,
+          "status": "fail"
+        },
+        {
+          "test_turn": 4,
+          "status": "fail"
+        }
+      ],
+      "cumulatively_correct": false
+    },
+    {
+      "turn": 5,
+      "instruction_source_sha256": "9294c1048bca5df514d62ea15b487264d06e21f2461a9587c704e4eeb5b73af2",
+      "rendered_prompt_sha256": "4c12a2451b1f350f006e01d880b963405a5846f2c404c2dfa2ed71f61bbd4827",
+      "extracted_code": "static BuildScoreProvider randomAccessScoreProvider(RandomAccessVectorValues ravv,\n                                                    VectorSimilarityFunction similarityFunction) {\n    var ravvSupplier = ravv.threadLocalSupplier();\n    var searchRavvSupplier = ravv.threadLocalSupplier();\n    var diversityRavvSupplier = ravv.threadLocalSupplier();\n\n    return new BuildScoreProvider() {\n        @Override\n        public boolean isExact() {\n            return true;\n        }\n\n        @Override\n        public VectorFloat<?> approximateCentroid() {\n            var localRavv = ravvSupplier.get();\n            var centroid = vts.createFloatVector(localRavv.dimension());\n            for (int i = 0; i < localRavv.size(); i++) {\n                VectorUtil.addInPlace(centroid, localRavv.getVector(i));\n            }\n            VectorUtil.scale(centroid, 1.0f / localRavv.size());\n            return centroid;\n        }\n\n        @Override\n        public SearchScoreProvider searchProviderFor(VectorFloat<?> vector) {\n            return SearchScoreProvider.exact(vector, similarityFunction, searchRavvSupplier.get());\n        }\n\n        @Override\n        public SearchScoreProvider searchProviderFor(int node1) {\n            var localRavv = ravvSupplier.get();\n            return searchProviderFor(localRavv.getVector(node1));\n        }\n\n        @Override\n        public SearchScoreProvider diversityProviderFor(int node1) {\n            var localRavv = ravvSupplier.get();\n            return SearchScoreProvider.exact(\n                    localRavv.getVector(node1),\n                    similarityFunction,\n                    diversityRavvSupplier.get());\n        }\n    };\n}",
+      "extracted_code_sha256": "85dd3707afc2770ee8766f5ef00ce3ca224e6c0bfde1e5927dda509a4f7f0dc9",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "fail"
+        },
+        {
+          "test_turn": 2,
+          "status": "fail"
+        },
+        {
+          "test_turn": 3,
+          "status": "fail"
+        },
+        {
+          "test_turn": 4,
+          "status": "fail"
+        },
+        {
+          "test_turn": 5,
+          "status": "fail"
+        }
+      ],
+      "cumulatively_correct": false
+    }
+  ]
+}

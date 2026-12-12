@@ -1,0 +1,85 @@
+{
+  "schema_version": 3,
+  "batch_id": "southeastcon-20261211T025053Z",
+  "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-addInOrder-01",
+  "repetition": 1,
+  "source_pilot_b_config_sha256": "106d17ad2668993a192a263a05e6963f5cd720e320c5962ce98b4ae24d363c0d",
+  "task_hash": "892c3ff660b30a2824182053",
+  "task_slug": "addInOrder",
+  "condition": "engineering-guardrails",
+  "benchmark_commit": "6cf948d69427687bf61042640223d5b318f7bc4c",
+  "product_interface": "Codex CLI 0.165.0-alpha.1.2",
+  "model": {
+    "display_name": "GPT-6.1 Sol",
+    "slug": "gpt-6.1-sol",
+    "reasoning_effort": "High",
+    "automatic_routing": false,
+    "snapshot": null
+  },
+  "started_at": "2026-12-11T03:59:33.399478+00:00",
+  "completed_at": "2026-12-11T04:00:22.672576+00:00",
+  "prompt_sha256": {
+    "experiment/prompts/system.txt": "4875eb8f21bbf16bf8230730213406471017c29630afb9b027ef115f510c66da",
+    "experiment/prompts/turn-1.txt": "493fa28970d6f5b28586e31d468c2243cdbb045a7f21de56582d73bc290688ca",
+    "experiment/prompts/code-edit.txt": "e15919aa205033e555720259b3a3cfa36e17f26dea0a0f8a9423341a22fe8b57",
+    "experiment/prompts/engineering-guardrails.txt": "d24d0f0fc97807691f18afb0529b017abad7761f8a67da858d6e2d0f7e6bbee5"
+  },
+  "prompt_source_sha256": "be59bb0935d99d4da768aee6f024be92f4661d67ba086f7e31e08a1d2e547302",
+  "retrieval_packet_sha256": null,
+  "turns": [
+    {
+      "turn": 1,
+      "instruction_source_sha256": "a7ac42f959e1e041ad37f86e23495f5597e341461b0c04b7bb0908f64ba78874",
+      "rendered_prompt_sha256": "0ee1aaef3bc19d9bd5915fe5872cdca23c9d1512d3f7b046aa55320cafb1a236",
+      "extracted_code": "public void addInOrder(int newNode, float newScore) {\n    assert size == 0 || scores[size - 1] >= newScore\n            : \"Nodes are added in the incorrect order!\";\n\n    if (size == nodes.length) {\n        growArrays();\n    }\n\n    nodes[size] = newNode;\n    scores[size] = newScore;\n    size++;\n}",
+      "extracted_code_sha256": "336647955c60600f00db470154754bc9b823c11ae009dc2c19c16e2af0d971ce",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 2,
+      "instruction_source_sha256": "85fa2148ebbd018fe57dd8a37e81c2faff2a0d66b79c3a3b1c8c9f6a6bc364e1",
+      "rendered_prompt_sha256": "d7b4ef1b3e068becf87344748549f5cfef45ff7b8ddaa4d5bc9dfa8dfbbef9df",
+      "extracted_code": "public void addInOrder(int newNode, float newScore) {\n    if (size == nodes.length) {\n        growArrays();\n    }\n\n    assert size == 0 || scores[size - 1] >= newScore\n            : \"Nodes are added in the incorrect order!\";\n\n    nodes[size] = newNode;\n    scores[size] = newScore;\n    size++;\n}",
+      "extracted_code_sha256": "4e9aef7df1cd94385fe534bd25ed82b088d390f71f3b6f6412b8b3629fd4beed",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 3,
+      "instruction_source_sha256": "8d0bd115be9e960494c281ca5302149ace53384f09eb68bb93900653bd3e1b70",
+      "rendered_prompt_sha256": "032c8b78ae524b354d01a042e81b67403fe0299d1303631e265bb8283a2f0f56",
+      "extracted_code": "public void addInOrder(int newNode, float newScore) {\n    if (size == nodes.length) {\n        growArrays();\n    }\n\n    assert size == 0 || scores[size - 1] >= newScore\n            : \"Nodes are added in the incorrect order!\";\n\n    nodes[size] = newNode;\n    scores[size] = newScore;\n    size++;\n}",
+      "extracted_code_sha256": "4e9aef7df1cd94385fe534bd25ed82b088d390f71f3b6f6412b8b3629fd4beed",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        },
+        {
+          "test_turn": 3,
+          "status": "fail"
+        }
+      ],
+      "cumulatively_correct": false
+    }
+  ]
+}

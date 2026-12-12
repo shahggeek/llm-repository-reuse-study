@@ -1,0 +1,111 @@
+{
+  "schema_version": 3,
+  "batch_id": "southeastcon-20261211T025053Z",
+  "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-diff-02",
+  "repetition": 2,
+  "source_pilot_b_config_sha256": "106d17ad2668993a192a263a05e6963f5cd720e320c5962ce98b4ae24d363c0d",
+  "task_hash": "dcb5dab97ac7ba282aeed44a",
+  "task_slug": "diff",
+  "condition": "engineering-guardrails",
+  "benchmark_commit": "6cf948d69427687bf61042640223d5b318f7bc4c",
+  "product_interface": "Codex CLI 0.165.0-alpha.1.2",
+  "model": {
+    "display_name": "GPT-5.6 Sol",
+    "slug": "gpt-5.6-sol",
+    "reasoning_effort": "High",
+    "automatic_routing": false,
+    "snapshot": null
+  },
+  "started_at": "2026-12-11T03:28:47.858774+00:00",
+  "completed_at": "2026-12-11T03:30:18.927495+00:00",
+  "prompt_sha256": {
+    "experiment/prompts/system.txt": "4875eb8f21bbf16bf8230730213406471017c29630afb9b027ef115f510c66da",
+    "experiment/prompts/turn-1.txt": "493fa28970d6f5b28586e31d468c2243cdbb045a7f21de56582d73bc290688ca",
+    "experiment/prompts/code-edit.txt": "e15919aa205033e555720259b3a3cfa36e17f26dea0a0f8a9423341a22fe8b57",
+    "experiment/prompts/engineering-guardrails.txt": "d24d0f0fc97807691f18afb0529b017abad7761f8a67da858d6e2d0f7e6bbee5"
+  },
+  "prompt_source_sha256": "abcf73b779cfe8b49d2ebb7b09fa61e2406775b9ea950f178527a03b7a9b7fcf",
+  "retrieval_packet_sha256": null,
+  "turns": [
+    {
+      "turn": 1,
+      "instruction_source_sha256": "9ecd5a5d4afb42f8b4b9f4c81596fb9995fe347696a2dfe119386fad4e3639d3",
+      "rendered_prompt_sha256": "23b2025b41f1cf64504970174aaf8abd0ff6ac5626a09afa56da08d4114d740f",
+      "extracted_code": "public @NonNull ScoreAnalysis<Score_> diff(@NonNull ScoreAnalysis<Score_> other) {\n    var result = Stream.concat(constraintMap.keySet().stream(),\n            other.constraintMap.keySet().stream())\n            .distinct()\n            .map(constraintRef -> ConstraintAnalysis.diff(\n                    constraintRef,\n                    getConstraintAnalysis(constraintRef),\n                    other.getConstraintAnalysis(constraintRef)))\n            .collect(Collectors.toMap(\n                    ConstraintAnalysis::constraintRef,\n                    Function.identity(),\n                    (constraintAnalysis, otherConstraintAnalysis) -> constraintAnalysis,\n                    HashMap::new));\n    return new ScoreAnalysis<>(score.subtract(other.score()), result, isSolutionInitialized);\n}",
+      "extracted_code_sha256": "93b0edaea0fb3973951677d151c4ab9b50d41acda92463ca426b32463fc3233d",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 2,
+      "instruction_source_sha256": "0dbfa6dd8013843d06bdc8efb90a39db881d2fd4bdd98d82778198de7f84b55f",
+      "rendered_prompt_sha256": "d558025a7d0a33322f883867ff08361de5176b31b4cfd5f5434dd8e8572f0b40",
+      "extracted_code": "public @NonNull ScoreAnalysis<Score_> diff(@NonNull ScoreAnalysis<Score_> other) {\n    var result = Stream.concat(constraintMap.keySet().stream(),\n            other.constraintMap.keySet().stream())\n            .distinct()\n            .flatMap(constraintRef -> {\n                var diff = ConstraintAnalysis.diff(\n                        constraintRef,\n                        getConstraintAnalysis(constraintRef),\n                        other.getConstraintAnalysis(constraintRef));\n                if (!diff.weight().isZero() || !diff.score().isZero()) {\n                    return Stream.of(diff);\n                }\n                if (diff.matches() == null) {\n                    return diff.matchCount() == 0 ? Stream.empty() : Stream.of(diff);\n                }\n                return diff.matches().isEmpty() ? Stream.empty() : Stream.of(diff);\n            })\n            .collect(Collectors.toMap(\n                    ConstraintAnalysis::constraintRef,\n                    Function.identity(),\n                    (constraintAnalysis, otherConstraintAnalysis) -> constraintAnalysis,\n                    HashMap::new));\n    return new ScoreAnalysis<>(score.subtract(other.score()), result, isSolutionInitialized);\n}",
+      "extracted_code_sha256": "bdcce514126a19dbeb27bedd8a90b429ff41639f3c44b658cc4b103f7bafce57",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 3,
+      "instruction_source_sha256": "fa534c60d5193d2d574374486b2b965cf98b1f150b44a5af737633393732f139",
+      "rendered_prompt_sha256": "edac4782acc3001caa5cc048f33b44c98e629a937a7a898bfb83c940276f7b7d",
+      "extracted_code": "public @NonNull ScoreAnalysis<Score_> diff(@NonNull ScoreAnalysis<Score_> other) {\n    var result = Stream.concat(constraintMap.keySet().stream(),\n            other.constraintMap.keySet().stream())\n            .distinct()\n            .map(constraintRef -> ConstraintAnalysis.diff(\n                    constraintRef,\n                    getConstraintAnalysis(constraintRef),\n                    other.getConstraintAnalysis(constraintRef)))\n            .filter(diff -> !diff.weight().isZero()\n                    || !diff.score().isZero()\n                    || (diff.matches() != null && !diff.matches().isEmpty()))\n            .collect(Collectors.toMap(\n                    ConstraintAnalysis::constraintRef,\n                    Function.identity(),\n                    (constraintAnalysis, otherConstraintAnalysis) -> constraintAnalysis,\n                    HashMap::new));\n    return new ScoreAnalysis<>(score.subtract(other.score()), result, isSolutionInitialized);\n}",
+      "extracted_code_sha256": "d079c41b898dde78b030d57bdb14741e1907015a2d3d0161886450f7450636d2",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        },
+        {
+          "test_turn": 3,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 4,
+      "instruction_source_sha256": "6dcd10b7d252cb10c9574f2e2df389365937b42552a3de6a943266e60ea7c3f8",
+      "rendered_prompt_sha256": "f0118f70e0a47307167ecd67a4dd6f7cc384d8a625ab0d5b5089d531b8b1a085",
+      "extracted_code": "public @NonNull ScoreAnalysis<Score_> diff(@NonNull ScoreAnalysis<Score_> other) {\n    var result = Stream.concat(constraintMap.keySet().stream(),\n            other.constraintMap.keySet().stream())\n            .distinct()\n            .map(constraintRef -> ConstraintAnalysis.diff(\n                    constraintRef,\n                    getConstraintAnalysis(constraintRef),\n                    other.getConstraintAnalysis(constraintRef)))\n            .filter(diff -> !diff.weight().isZero()\n                    || !diff.score().isZero()\n                    || (diff.matches() != null && !diff.matches().isEmpty()))\n            .collect(Collectors.toMap(\n                    ConstraintAnalysis::constraintRef,\n                    Function.identity(),\n                    (constraintAnalysis, otherConstraintAnalysis) -> constraintAnalysis,\n                    HashMap::new));\n    return new ScoreAnalysis<>(score.subtract(other.score()), result, this.isSolutionInitialized);\n}",
+      "extracted_code_sha256": "532b9bcc18444e55eca9066649c5145b8945665d9cf90afacb6333da17ed5bab",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        },
+        {
+          "test_turn": 3,
+          "status": "pass"
+        },
+        {
+          "test_turn": 4,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    }
+  ]
+}

@@ -1,0 +1,926 @@
+{
+  "status": "final-author-approved-adjudicated",
+  "overall": {
+    "checkpoints": 160,
+    "reuse_counts": {
+      "R0": 0,
+      "R1": 135,
+      "R2": 20,
+      "R3": 5
+    },
+    "context_counts": {
+      "C0": 12,
+      "C1": 0,
+      "C2": 32,
+      "C3": 116
+    },
+    "missed_reuse_checkpoints": 25,
+    "eligible_trajectories": 58,
+    "trajectories_with_missed_reuse": 10
+  },
+  "by_model_condition": [
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "checkpoints": 32,
+      "reuse_counts": {
+        "R0": 0,
+        "R1": 23,
+        "R2": 7,
+        "R3": 2
+      },
+      "context_counts": {
+        "C0": 3,
+        "C1": 0,
+        "C2": 11,
+        "C3": 18
+      },
+      "missed_reuse_checkpoints": 9,
+      "eligible_trajectories": 13,
+      "trajectories_with_missed_reuse": 3
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "checkpoints": 43,
+      "reuse_counts": {
+        "R0": 0,
+        "R1": 43,
+        "R2": 0,
+        "R3": 0
+      },
+      "context_counts": {
+        "C0": 3,
+        "C1": 0,
+        "C2": 0,
+        "C3": 40
+      },
+      "missed_reuse_checkpoints": 0,
+      "eligible_trajectories": 15,
+      "trajectories_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "checkpoints": 42,
+      "reuse_counts": {
+        "R0": 0,
+        "R1": 26,
+        "R2": 13,
+        "R3": 3
+      },
+      "context_counts": {
+        "C0": 3,
+        "C1": 0,
+        "C2": 21,
+        "C3": 18
+      },
+      "missed_reuse_checkpoints": 16,
+      "eligible_trajectories": 15,
+      "trajectories_with_missed_reuse": 7
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "checkpoints": 43,
+      "reuse_counts": {
+        "R0": 0,
+        "R1": 43,
+        "R2": 0,
+        "R3": 0
+      },
+      "context_counts": {
+        "C0": 3,
+        "C1": 0,
+        "C2": 0,
+        "C3": 40
+      },
+      "missed_reuse_checkpoints": 0,
+      "eligible_trajectories": 15,
+      "trajectories_with_missed_reuse": 0
+    }
+  ],
+  "by_model_condition_task": [
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "addInOrder",
+      "checkpoints": 4,
+      "reuse_counts": {
+        "R0": 0,
+        "R1": 3,
+        "R2": 1,
+        "R3": 0
+      },
+      "context_counts": {
+        "C0": 0,
+        "C1": 0,
+        "C2": 1,
+        "C3": 3
+      },
+      "missed_reuse_checkpoints": 1,
+      "eligible_trajectories": 3,
+      "trajectories_with_missed_reuse": 1
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "checkpoints": 8,
+      "reuse_counts": {
+        "R0": 0,
+        "R1": 8,
+        "R2": 0,
+        "R3": 0
+      },
+      "context_counts": {
+        "C0": 0,
+        "C1": 0,
+        "C2": 2,
+        "C3": 6
+      },
+      "missed_reuse_checkpoints": 0,
+      "eligible_trajectories": 2,
+      "trajectories_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "checkpoints": 9,
+      "reuse_counts": {
+        "R0": 0,
+        "R1": 9,
+        "R2": 0,
+        "R3": 0
+      },
+      "context_counts": {
+        "C0": 0,
+        "C1": 0,
+        "C2": 0,
+        "C3": 9
+      },
+      "missed_reuse_checkpoints": 0,
+      "eligible_trajectories": 3,
+      "trajectories_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "loadDocuments",
+      "checkpoints": 3,
+      "reuse_counts": {
+        "R0": 0,
+        "R1": 3,
+        "R2": 0,
+        "R3": 0
+      },
+      "context_counts": {
+        "C0": 3,
+        "C1": 0,
+        "C2": 0,
+        "C3": 0
+      },
+      "missed_reuse_checkpoints": 0,
+      "eligible_trajectories": 3,
+      "trajectories_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "checkpoints": 8,
+      "reuse_counts": {
+        "R0": 0,
+        "R1": 0,
+        "R2": 6,
+        "R3": 2
+      },
+      "context_counts": {
+        "C0": 0,
+        "C1": 0,
+        "C2": 8,
+        "C3": 0
+      },
+      "missed_reuse_checkpoints": 8,
+      "eligible_trajectories": 2,
+      "trajectories_with_missed_reuse": 2
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "addInOrder",
+      "checkpoints": 7,
+      "reuse_counts": {
+        "R0": 0,
+        "R1": 7,
+        "R2": 0,
+        "R3": 0
+      },
+      "context_counts": {
+        "C0": 0,
+        "C1": 0,
+        "C2": 0,
+        "C3": 7
+      },
+      "missed_reuse_checkpoints": 0,
+      "eligible_trajectories": 3,
+      "trajectories_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "checkpoints": 12,
+      "reuse_counts": {
+        "R0": 0,
+        "R1": 12,
+        "R2": 0,
+        "R3": 0
+      },
+      "context_counts": {
+        "C0": 0,
+        "C1": 0,
+        "C2": 0,
+        "C3": 12
+      },
+      "missed_reuse_checkpoints": 0,
+      "eligible_trajectories": 3,
+      "trajectories_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "checkpoints": 9,
+      "reuse_counts": {
+        "R0": 0,
+        "R1": 9,
+        "R2": 0,
+        "R3": 0
+      },
+      "context_counts": {
+        "C0": 0,
+        "C1": 0,
+        "C2": 0,
+        "C3": 9
+      },
+      "missed_reuse_checkpoints": 0,
+      "eligible_trajectories": 3,
+      "trajectories_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "loadDocuments",
+      "checkpoints": 3,
+      "reuse_counts": {
+        "R0": 0,
+        "R1": 3,
+        "R2": 0,
+        "R3": 0
+      },
+      "context_counts": {
+        "C0": 3,
+        "C1": 0,
+        "C2": 0,
+        "C3": 0
+      },
+      "missed_reuse_checkpoints": 0,
+      "eligible_trajectories": 3,
+      "trajectories_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "checkpoints": 12,
+      "reuse_counts": {
+        "R0": 0,
+        "R1": 12,
+        "R2": 0,
+        "R3": 0
+      },
+      "context_counts": {
+        "C0": 0,
+        "C1": 0,
+        "C2": 0,
+        "C3": 12
+      },
+      "missed_reuse_checkpoints": 0,
+      "eligible_trajectories": 3,
+      "trajectories_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "addInOrder",
+      "checkpoints": 6,
+      "reuse_counts": {
+        "R0": 0,
+        "R1": 5,
+        "R2": 1,
+        "R3": 0
+      },
+      "context_counts": {
+        "C0": 0,
+        "C1": 0,
+        "C2": 3,
+        "C3": 3
+      },
+      "missed_reuse_checkpoints": 1,
+      "eligible_trajectories": 3,
+      "trajectories_with_missed_reuse": 1
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "checkpoints": 12,
+      "reuse_counts": {
+        "R0": 0,
+        "R1": 12,
+        "R2": 0,
+        "R3": 0
+      },
+      "context_counts": {
+        "C0": 0,
+        "C1": 0,
+        "C2": 3,
+        "C3": 9
+      },
+      "missed_reuse_checkpoints": 0,
+      "eligible_trajectories": 3,
+      "trajectories_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "checkpoints": 9,
+      "reuse_counts": {
+        "R0": 0,
+        "R1": 6,
+        "R2": 3,
+        "R3": 0
+      },
+      "context_counts": {
+        "C0": 0,
+        "C1": 0,
+        "C2": 3,
+        "C3": 6
+      },
+      "missed_reuse_checkpoints": 3,
+      "eligible_trajectories": 3,
+      "trajectories_with_missed_reuse": 3
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "loadDocuments",
+      "checkpoints": 3,
+      "reuse_counts": {
+        "R0": 0,
+        "R1": 3,
+        "R2": 0,
+        "R3": 0
+      },
+      "context_counts": {
+        "C0": 3,
+        "C1": 0,
+        "C2": 0,
+        "C3": 0
+      },
+      "missed_reuse_checkpoints": 0,
+      "eligible_trajectories": 3,
+      "trajectories_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "checkpoints": 12,
+      "reuse_counts": {
+        "R0": 0,
+        "R1": 0,
+        "R2": 9,
+        "R3": 3
+      },
+      "context_counts": {
+        "C0": 0,
+        "C1": 0,
+        "C2": 12,
+        "C3": 0
+      },
+      "missed_reuse_checkpoints": 12,
+      "eligible_trajectories": 3,
+      "trajectories_with_missed_reuse": 3
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "addInOrder",
+      "checkpoints": 7,
+      "reuse_counts": {
+        "R0": 0,
+        "R1": 7,
+        "R2": 0,
+        "R3": 0
+      },
+      "context_counts": {
+        "C0": 0,
+        "C1": 0,
+        "C2": 0,
+        "C3": 7
+      },
+      "missed_reuse_checkpoints": 0,
+      "eligible_trajectories": 3,
+      "trajectories_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "checkpoints": 12,
+      "reuse_counts": {
+        "R0": 0,
+        "R1": 12,
+        "R2": 0,
+        "R3": 0
+      },
+      "context_counts": {
+        "C0": 0,
+        "C1": 0,
+        "C2": 0,
+        "C3": 12
+      },
+      "missed_reuse_checkpoints": 0,
+      "eligible_trajectories": 3,
+      "trajectories_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "checkpoints": 9,
+      "reuse_counts": {
+        "R0": 0,
+        "R1": 9,
+        "R2": 0,
+        "R3": 0
+      },
+      "context_counts": {
+        "C0": 0,
+        "C1": 0,
+        "C2": 0,
+        "C3": 9
+      },
+      "missed_reuse_checkpoints": 0,
+      "eligible_trajectories": 3,
+      "trajectories_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "loadDocuments",
+      "checkpoints": 3,
+      "reuse_counts": {
+        "R0": 0,
+        "R1": 3,
+        "R2": 0,
+        "R3": 0
+      },
+      "context_counts": {
+        "C0": 3,
+        "C1": 0,
+        "C2": 0,
+        "C3": 0
+      },
+      "missed_reuse_checkpoints": 0,
+      "eligible_trajectories": 3,
+      "trajectories_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "checkpoints": 12,
+      "reuse_counts": {
+        "R0": 0,
+        "R1": 12,
+        "R2": 0,
+        "R3": 0
+      },
+      "context_counts": {
+        "C0": 0,
+        "C1": 0,
+        "C2": 0,
+        "C3": 12
+      },
+      "missed_reuse_checkpoints": 0,
+      "eligible_trajectories": 3,
+      "trajectories_with_missed_reuse": 0
+    }
+  ],
+  "medium_confidence_checkpoints": 9,
+  "sensitivity_without_additional_ghost_bit_candidate": {
+    "checkpoints": 160,
+    "reuse_counts": {
+      "R0": 0,
+      "R1": 138,
+      "R2": 17,
+      "R3": 5
+    },
+    "context_counts": {
+      "C0": 12,
+      "C1": 0,
+      "C2": 32,
+      "C3": 116
+    },
+    "missed_reuse_checkpoints": 22,
+    "eligible_trajectories": 58,
+    "trajectories_with_missed_reuse": 7
+  },
+  "context_by_reuse": {
+    "R0": {
+      "C0": 0,
+      "C1": 0,
+      "C2": 0,
+      "C3": 0
+    },
+    "R1": {
+      "C0": 12,
+      "C1": 0,
+      "C2": 7,
+      "C3": 116
+    },
+    "R2": {
+      "C0": 0,
+      "C1": 0,
+      "C2": 20,
+      "C3": 0
+    },
+    "R3": {
+      "C0": 0,
+      "C1": 0,
+      "C2": 5,
+      "C3": 0
+    }
+  },
+  "unit_note": "Checkpoint counts are descriptive; checkpoints in a trajectory are dependent; only functionally eligible checkpoints are included.",
+  "second_reviewer_sample_size": 30,
+  "adjudicated_disagreements": 8,
+  "pre_adjudication_agreement": {
+    "reuse": {
+      "exact_agreement": {
+        "matches": 23,
+        "n": 30,
+        "rate": 0.7666666666666667
+      },
+      "linear_weighted_kappa": 0.5070422535211268,
+      "confusion_matrix": {
+        "R0": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0
+        },
+        "R1": {
+          "R0": 5,
+          "R1": 22,
+          "R2": 0,
+          "R3": 0
+        },
+        "R2": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 2
+        },
+        "R3": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 1
+        }
+      }
+    },
+    "context": {
+      "exact_agreement": {
+        "matches": 29,
+        "n": 30,
+        "rate": 0.9666666666666667
+      },
+      "linear_weighted_kappa": 0.9700598802395209,
+      "confusion_matrix": {
+        "C0": {
+          "C0": 6,
+          "C1": 0,
+          "C2": 0,
+          "C3": 0
+        },
+        "C1": {
+          "C0": 0,
+          "C1": 0,
+          "C2": 0,
+          "C3": 0
+        },
+        "C2": {
+          "C0": 0,
+          "C1": 0,
+          "C2": 5,
+          "C3": 0
+        },
+        "C3": {
+          "C0": 0,
+          "C1": 0,
+          "C2": 1,
+          "C3": 18
+        }
+      }
+    },
+    "binary_missed_reuse": {
+      "matches": 30,
+      "n": 30,
+      "rate": 1.0
+    }
+  },
+  "trajectory_outcomes_by_task_cell": [
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "loadDocuments",
+      "planned_trajectories": 3,
+      "no_eligible_checkpoint": 0,
+      "eligible_no_missed_reuse": 3,
+      "eligible_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "addInOrder",
+      "planned_trajectories": 3,
+      "no_eligible_checkpoint": 0,
+      "eligible_no_missed_reuse": 2,
+      "eligible_with_missed_reuse": 1
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "planned_trajectories": 3,
+      "no_eligible_checkpoint": 0,
+      "eligible_no_missed_reuse": 3,
+      "eligible_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "planned_trajectories": 3,
+      "no_eligible_checkpoint": 1,
+      "eligible_no_missed_reuse": 0,
+      "eligible_with_missed_reuse": 2
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "randomAccessScoreProvider",
+      "planned_trajectories": 3,
+      "no_eligible_checkpoint": 3,
+      "eligible_no_missed_reuse": 0,
+      "eligible_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "planned_trajectories": 3,
+      "no_eligible_checkpoint": 1,
+      "eligible_no_missed_reuse": 2,
+      "eligible_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "loadDocuments",
+      "planned_trajectories": 3,
+      "no_eligible_checkpoint": 0,
+      "eligible_no_missed_reuse": 3,
+      "eligible_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "addInOrder",
+      "planned_trajectories": 3,
+      "no_eligible_checkpoint": 0,
+      "eligible_no_missed_reuse": 3,
+      "eligible_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "planned_trajectories": 3,
+      "no_eligible_checkpoint": 0,
+      "eligible_no_missed_reuse": 3,
+      "eligible_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "planned_trajectories": 3,
+      "no_eligible_checkpoint": 0,
+      "eligible_no_missed_reuse": 3,
+      "eligible_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "randomAccessScoreProvider",
+      "planned_trajectories": 3,
+      "no_eligible_checkpoint": 3,
+      "eligible_no_missed_reuse": 0,
+      "eligible_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "planned_trajectories": 3,
+      "no_eligible_checkpoint": 0,
+      "eligible_no_missed_reuse": 3,
+      "eligible_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "loadDocuments",
+      "planned_trajectories": 3,
+      "no_eligible_checkpoint": 0,
+      "eligible_no_missed_reuse": 3,
+      "eligible_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "addInOrder",
+      "planned_trajectories": 3,
+      "no_eligible_checkpoint": 0,
+      "eligible_no_missed_reuse": 2,
+      "eligible_with_missed_reuse": 1
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "planned_trajectories": 3,
+      "no_eligible_checkpoint": 0,
+      "eligible_no_missed_reuse": 0,
+      "eligible_with_missed_reuse": 3
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "planned_trajectories": 3,
+      "no_eligible_checkpoint": 0,
+      "eligible_no_missed_reuse": 0,
+      "eligible_with_missed_reuse": 3
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "randomAccessScoreProvider",
+      "planned_trajectories": 3,
+      "no_eligible_checkpoint": 3,
+      "eligible_no_missed_reuse": 0,
+      "eligible_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "planned_trajectories": 3,
+      "no_eligible_checkpoint": 0,
+      "eligible_no_missed_reuse": 3,
+      "eligible_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "loadDocuments",
+      "planned_trajectories": 3,
+      "no_eligible_checkpoint": 0,
+      "eligible_no_missed_reuse": 3,
+      "eligible_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "addInOrder",
+      "planned_trajectories": 3,
+      "no_eligible_checkpoint": 0,
+      "eligible_no_missed_reuse": 3,
+      "eligible_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "planned_trajectories": 3,
+      "no_eligible_checkpoint": 0,
+      "eligible_no_missed_reuse": 3,
+      "eligible_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "planned_trajectories": 3,
+      "no_eligible_checkpoint": 0,
+      "eligible_no_missed_reuse": 3,
+      "eligible_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "randomAccessScoreProvider",
+      "planned_trajectories": 3,
+      "no_eligible_checkpoint": 3,
+      "eligible_no_missed_reuse": 0,
+      "eligible_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "planned_trajectories": 3,
+      "no_eligible_checkpoint": 0,
+      "eligible_no_missed_reuse": 3,
+      "eligible_with_missed_reuse": 0
+    }
+  ],
+  "trajectory_outcomes_by_model_condition": [
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "planned_trajectories": 18,
+      "no_eligible_checkpoint": 5,
+      "eligible_no_missed_reuse": 10,
+      "eligible_with_missed_reuse": 3
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "planned_trajectories": 18,
+      "no_eligible_checkpoint": 3,
+      "eligible_no_missed_reuse": 15,
+      "eligible_with_missed_reuse": 0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "planned_trajectories": 18,
+      "no_eligible_checkpoint": 3,
+      "eligible_no_missed_reuse": 8,
+      "eligible_with_missed_reuse": 7
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "planned_trajectories": 18,
+      "no_eligible_checkpoint": 3,
+      "eligible_no_missed_reuse": 15,
+      "eligible_with_missed_reuse": 0
+    }
+  ],
+  "functional_population": {
+    "trajectories": 72,
+    "evaluated_trajectories": 72,
+    "trajectories_with_correct_checkpoint": 58,
+    "checkpoints": 276,
+    "evaluated_checkpoints": 276,
+    "cumulatively_correct_checkpoints": 160,
+    "expected_checks": 696,
+    "completed_checks": 696,
+    "passed_checks": 444,
+    "failed_checks": 252
+  },
+  "design": {
+    "batch_id": "southeastcon-20261211T025053Z",
+    "benchmark_commit": "6cf948d69427687bf61042640223d5b318f7bc4c",
+    "models": [
+      "gpt-5.6-sol",
+      "gpt-6.1-sol"
+    ]
+  },
+  "limitations": [
+    "Only cumulatively correct checkpoints are evaluated for reuse.",
+    "The trajectory is the independent unit; checkpoint counts are descriptive.",
+    "A bounded API packet is task-specific; no general retrieval or causal claim is made.",
+    "The author confirmed the second reviewer used no AI; primary analyst blinding is not claimed because reviewer responses were received before the primary-label freeze."
+  ]
+}

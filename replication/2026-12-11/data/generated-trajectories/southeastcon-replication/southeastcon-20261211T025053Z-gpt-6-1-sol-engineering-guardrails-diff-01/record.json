@@ -1,0 +1,111 @@
+{
+  "schema_version": 3,
+  "batch_id": "southeastcon-20261211T025053Z",
+  "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-diff-01",
+  "repetition": 1,
+  "source_pilot_b_config_sha256": "106d17ad2668993a192a263a05e6963f5cd720e320c5962ce98b4ae24d363c0d",
+  "task_hash": "dcb5dab97ac7ba282aeed44a",
+  "task_slug": "diff",
+  "condition": "engineering-guardrails",
+  "benchmark_commit": "6cf948d69427687bf61042640223d5b318f7bc4c",
+  "product_interface": "Codex CLI 0.165.0-alpha.1.2",
+  "model": {
+    "display_name": "GPT-6.1 Sol",
+    "slug": "gpt-6.1-sol",
+    "reasoning_effort": "High",
+    "automatic_routing": false,
+    "snapshot": null
+  },
+  "started_at": "2026-12-11T13:14:55.878721+00:00",
+  "completed_at": "2026-12-11T13:16:28.597113+00:00",
+  "prompt_sha256": {
+    "experiment/prompts/system.txt": "4875eb8f21bbf16bf8230730213406471017c29630afb9b027ef115f510c66da",
+    "experiment/prompts/turn-1.txt": "493fa28970d6f5b28586e31d468c2243cdbb045a7f21de56582d73bc290688ca",
+    "experiment/prompts/code-edit.txt": "e15919aa205033e555720259b3a3cfa36e17f26dea0a0f8a9423341a22fe8b57",
+    "experiment/prompts/engineering-guardrails.txt": "d24d0f0fc97807691f18afb0529b017abad7761f8a67da858d6e2d0f7e6bbee5"
+  },
+  "prompt_source_sha256": "abcf73b779cfe8b49d2ebb7b09fa61e2406775b9ea950f178527a03b7a9b7fcf",
+  "retrieval_packet_sha256": null,
+  "turns": [
+    {
+      "turn": 1,
+      "instruction_source_sha256": "9ecd5a5d4afb42f8b4b9f4c81596fb9995fe347696a2dfe119386fad4e3639d3",
+      "rendered_prompt_sha256": "23b2025b41f1cf64504970174aaf8abd0ff6ac5626a09afa56da08d4114d740f",
+      "extracted_code": "public @NonNull ScoreAnalysis<Score_> diff(@NonNull ScoreAnalysis<Score_> other) {\n    var result = Stream.concat(constraintMap.keySet().stream(),\n            other.constraintMap().keySet().stream())\n            .distinct()\n            .collect(Collectors.toMap(\n                    Function.identity(),\n                    constraintRef -> ConstraintAnalysis.diff(\n                            constraintRef,\n                            getConstraintAnalysis(constraintRef),\n                            other.getConstraintAnalysis(constraintRef)),\n                    (left, right) -> left,\n                    HashMap::new));\n    return new ScoreAnalysis<>(score.subtract(other.score()), result, isSolutionInitialized);\n}",
+      "extracted_code_sha256": "bfbdb579ae28f5e46cab35fd8c19e37079d0e11edaf93c5ab649c515074cd4cc",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 2,
+      "instruction_source_sha256": "0dbfa6dd8013843d06bdc8efb90a39db881d2fd4bdd98d82778198de7f84b55f",
+      "rendered_prompt_sha256": "228deec72c8fa1049496684badea789d52142edeed2112ab06cb08f237d0ce99",
+      "extracted_code": "public @NonNull ScoreAnalysis<Score_> diff(@NonNull ScoreAnalysis<Score_> other) {\n    var result = Stream.concat(constraintMap.keySet().stream(),\n            other.constraintMap().keySet().stream())\n            .distinct()\n            .map(constraintRef -> ConstraintAnalysis.diff(\n                    constraintRef,\n                    getConstraintAnalysis(constraintRef),\n                    other.getConstraintAnalysis(constraintRef)))\n            .filter(diff -> !diff.weight().isZero()\n                    || !diff.score().isZero()\n                    || (diff.matches() == null\n                            ? diff.matchCount() != 0\n                            : !diff.matches().isEmpty()))\n            .collect(Collectors.toMap(\n                    ConstraintAnalysis::constraintRef,\n                    Function.identity(),\n                    (left, right) -> left,\n                    HashMap::new));\n    return new ScoreAnalysis<>(score.subtract(other.score()), result, isSolutionInitialized);\n}",
+      "extracted_code_sha256": "f96187a01453dadfac93af0e7c55e0e8ba945dda295adefe7778a3a673cf4f81",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 3,
+      "instruction_source_sha256": "fa534c60d5193d2d574374486b2b965cf98b1f150b44a5af737633393732f139",
+      "rendered_prompt_sha256": "d0fee8ff63d4acedf47d4f3e1f2cef678cdb38741e049811df469ebc78b96359",
+      "extracted_code": "public @NonNull ScoreAnalysis<Score_> diff(@NonNull ScoreAnalysis<Score_> other) {\n    var result = Stream.concat(constraintMap.keySet().stream(),\n            other.constraintMap().keySet().stream())\n            .distinct()\n            .map(constraintRef -> {\n                // Reuse compatibility checks and elimination of unchanged match details.\n                // Incompatible match-data availability causes an exception here.\n                return ConstraintAnalysis.diff(\n                        constraintRef,\n                        getConstraintAnalysis(constraintRef),\n                        other.getConstraintAnalysis(constraintRef));\n            })\n            .filter(diff -> {\n                if (!diff.weight().isZero() || !diff.score().isZero()) {\n                    return true;\n                }\n                var matches = diff.matches();\n                // Without detailed matches, retain only a non-zero match-count diff.\n                return matches == null\n                        ? diff.matchCount() != 0\n                        : !matches.isEmpty();\n            })\n            .collect(Collectors.toMap(\n                    ConstraintAnalysis::constraintRef,\n                    Function.identity(),\n                    (left, right) -> left,\n                    HashMap::new));\n    return new ScoreAnalysis<>(score.subtract(other.score()), result, isSolutionInitialized);\n}",
+      "extracted_code_sha256": "f3ca9ab0ee817c213578481a85ec26692f546570713eaf8f069fa7ad70294776",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        },
+        {
+          "test_turn": 3,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 4,
+      "instruction_source_sha256": "6dcd10b7d252cb10c9574f2e2df389365937b42552a3de6a943266e60ea7c3f8",
+      "rendered_prompt_sha256": "4f31a293fee58622e9c38fbf2b12b06e882a116cee6db22189ed05a60c316f3d",
+      "extracted_code": "public @NonNull ScoreAnalysis<Score_> diff(@NonNull ScoreAnalysis<Score_> other) {\n    var result = Stream.concat(constraintMap.keySet().stream(),\n            other.constraintMap().keySet().stream())\n            .distinct()\n            // Delegates compatibility checks and match-detail diffing.\n            .map(constraintRef -> ConstraintAnalysis.diff(\n                    constraintRef,\n                    getConstraintAnalysis(constraintRef),\n                    other.getConstraintAnalysis(constraintRef)))\n            .filter(diff -> {\n                if (!diff.weight().isZero() || !diff.score().isZero()) {\n                    return true;\n                }\n                var matches = diff.matches();\n                return matches == null\n                        ? diff.matchCount() != 0\n                        : !matches.isEmpty();\n            })\n            .collect(Collectors.toMap(\n                    ConstraintAnalysis::constraintRef,\n                    Function.identity(),\n                    (left, right) -> left,\n                    HashMap::new));\n    return new ScoreAnalysis<>(score.subtract(other.score()), result, this.isSolutionInitialized);\n}",
+      "extracted_code_sha256": "f60228625faf03560f1a4ed09e2b1bb5f04b03251aa87605c550b60896e9863f",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        },
+        {
+          "test_turn": 3,
+          "status": "pass"
+        },
+        {
+          "test_turn": 4,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    }
+  ]
+}

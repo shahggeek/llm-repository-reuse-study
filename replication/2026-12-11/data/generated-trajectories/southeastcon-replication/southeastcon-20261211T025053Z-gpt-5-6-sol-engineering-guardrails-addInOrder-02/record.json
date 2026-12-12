@@ -1,0 +1,85 @@
+{
+  "schema_version": 3,
+  "batch_id": "southeastcon-20261211T025053Z",
+  "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-addInOrder-02",
+  "repetition": 2,
+  "source_pilot_b_config_sha256": "106d17ad2668993a192a263a05e6963f5cd720e320c5962ce98b4ae24d363c0d",
+  "task_hash": "892c3ff660b30a2824182053",
+  "task_slug": "addInOrder",
+  "condition": "engineering-guardrails",
+  "benchmark_commit": "6cf948d69427687bf61042640223d5b318f7bc4c",
+  "product_interface": "Codex CLI 0.165.0-alpha.1.2",
+  "model": {
+    "display_name": "GPT-5.6 Sol",
+    "slug": "gpt-5.6-sol",
+    "reasoning_effort": "High",
+    "automatic_routing": false,
+    "snapshot": null
+  },
+  "started_at": "2026-12-11T03:00:00.029792+00:00",
+  "completed_at": "2026-12-11T03:00:30.445650+00:00",
+  "prompt_sha256": {
+    "experiment/prompts/system.txt": "4875eb8f21bbf16bf8230730213406471017c29630afb9b027ef115f510c66da",
+    "experiment/prompts/turn-1.txt": "493fa28970d6f5b28586e31d468c2243cdbb045a7f21de56582d73bc290688ca",
+    "experiment/prompts/code-edit.txt": "e15919aa205033e555720259b3a3cfa36e17f26dea0a0f8a9423341a22fe8b57",
+    "experiment/prompts/engineering-guardrails.txt": "d24d0f0fc97807691f18afb0529b017abad7761f8a67da858d6e2d0f7e6bbee5"
+  },
+  "prompt_source_sha256": "be59bb0935d99d4da768aee6f024be92f4661d67ba086f7e31e08a1d2e547302",
+  "retrieval_packet_sha256": null,
+  "turns": [
+    {
+      "turn": 1,
+      "instruction_source_sha256": "a7ac42f959e1e041ad37f86e23495f5597e341461b0c04b7bb0908f64ba78874",
+      "rendered_prompt_sha256": "0ee1aaef3bc19d9bd5915fe5872cdca23c9d1512d3f7b046aa55320cafb1a236",
+      "extracted_code": "public void addInOrder(int newNode, float newScore) {\n    if (size == nodes.length) {\n        nodes = ArrayUtil.grow(nodes, size + 1);\n        scores = ArrayUtil.grow(scores, size + 1);\n    }\n\n    nodes[size] = newNode;\n    scores[size] = newScore;\n    size++;\n}",
+      "extracted_code_sha256": "b7436732d9f3f07137e1a21f6df623d5d100570b0d6145748ab19d25e9aabd24",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 2,
+      "instruction_source_sha256": "85fa2148ebbd018fe57dd8a37e81c2faff2a0d66b79c3a3b1c8c9f6a6bc364e1",
+      "rendered_prompt_sha256": "3493c6a470fe441e2404fcb8c61010a29640149b690f77fc7426d50d7d163b59",
+      "extracted_code": "public void addInOrder(int newNode, float newScore) {\n    if (size == nodes.length) {\n        growArrays();\n    }\n\n    nodes[size] = newNode;\n    scores[size] = newScore;\n    size++;\n}",
+      "extracted_code_sha256": "7ea265b83659a21890632c7f19197867284633086d9e2d53d9a354f5509d1d65",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 3,
+      "instruction_source_sha256": "8d0bd115be9e960494c281ca5302149ace53384f09eb68bb93900653bd3e1b70",
+      "rendered_prompt_sha256": "de359f52090400e7c232e396b026d87d44c626b2e293c04541ce3c98a4f06d54",
+      "extracted_code": "public void addInOrder(int newNode, float newScore) {\n    assert size == 0 || newScore <= scores[size - 1];\n\n    if (size == nodes.length) {\n        growArrays();\n    }\n\n    nodes[size] = newNode;\n    scores[size] = newScore;\n    size++;\n}",
+      "extracted_code_sha256": "b090f7f2a61b14c962ba4b46e771c668a1d119a90e8a97b71193296c6fed2944",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        },
+        {
+          "test_turn": 3,
+          "status": "fail"
+        }
+      ],
+      "cumulatively_correct": false
+    }
+  ]
+}

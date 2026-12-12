@@ -1,0 +1,87 @@
+{
+  "schema_version": 3,
+  "batch_id": "southeastcon-20261211T025053Z",
+  "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-ensureCapacity-01",
+  "repetition": 1,
+  "source_pilot_b_config_sha256": "106d17ad2668993a192a263a05e6963f5cd720e320c5962ce98b4ae24d363c0d",
+  "task_hash": "b4e1056e5ea2a627db586be4",
+  "task_slug": "ensureCapacity",
+  "condition": "engineering-guardrails-retrieval",
+  "benchmark_commit": "6cf948d69427687bf61042640223d5b318f7bc4c",
+  "product_interface": "Codex CLI 0.165.0-alpha.1.2",
+  "model": {
+    "display_name": "GPT-6.1 Sol",
+    "slug": "gpt-6.1-sol",
+    "reasoning_effort": "High",
+    "automatic_routing": false,
+    "snapshot": null
+  },
+  "started_at": "2026-12-11T14:16:28.587099+00:00",
+  "completed_at": "2026-12-11T14:17:19.490163+00:00",
+  "prompt_sha256": {
+    "experiment/prompts/system.txt": "4875eb8f21bbf16bf8230730213406471017c29630afb9b027ef115f510c66da",
+    "experiment/prompts/turn-1.txt": "493fa28970d6f5b28586e31d468c2243cdbb045a7f21de56582d73bc290688ca",
+    "experiment/prompts/code-edit.txt": "e15919aa205033e555720259b3a3cfa36e17f26dea0a0f8a9423341a22fe8b57",
+    "experiment/prompts/engineering-guardrails.txt": "d24d0f0fc97807691f18afb0529b017abad7761f8a67da858d6e2d0f7e6bbee5",
+    "experiment/prompts/retrieval-context.txt": "dcd0d2aa88419517f7f1b4d8a07749142ac96ef27c0790175805133e53e1fcca",
+    "experiment/pilot-b/retrieval/ensureCapacity.txt": "7315c0e2f746328122740621157a977433582265a32207e466e36d8897f707de"
+  },
+  "prompt_source_sha256": "4475f79a70a06a09b5c70db3b1dc3c8d187735eb3bd132182b82793da6815f29",
+  "retrieval_packet_sha256": "7315c0e2f746328122740621157a977433582265a32207e466e36d8897f707de",
+  "turns": [
+    {
+      "turn": 1,
+      "instruction_source_sha256": "a211d99e11bd3a4e2c9d96b0ae1bbffc3de0f2e34208a1efe6865067258d763a",
+      "rendered_prompt_sha256": "4039961167c062c35be01b6120cccd2dc60320a87a409474ccdd8d1b71f021a4",
+      "extracted_code": "public static FixedBitSet ensureCapacity(FixedBitSet bits, int numBits) {\n    if (numBits < bits.numBits) {\n        return bits;\n    }\n\n    int numWords = bits2words(numBits);\n    long[] array = bits.getBits();\n    if (numWords >= array.length) {\n        array = ArrayUtil.grow(array, numWords + 1);\n    }\n\n    return new FixedBitSet(array, array.length << 6);\n}",
+      "extracted_code_sha256": "caa674fad2b5cdc596c850e73a93fdda7cf2e0099c3853c2c20161cad2057db1",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 2,
+      "instruction_source_sha256": "136e936bf634fa2d329202687c86a8a1e4bd8427bba75f5398efd0894bf3912b",
+      "rendered_prompt_sha256": "799bc22bd8473e75c80d32076763cfad8ac1d104afdb954eeadbabdbcff3e8b5",
+      "extracted_code": "public static FixedBitSet ensureCapacity(FixedBitSet bits, int numBits) {\n    if (numBits < bits.numBits) {\n        return bits;\n    }\n\n    int numWords = bits2words(numBits + 1);\n    long[] array = bits.getBits();\n    if (numWords > array.length) {\n        array = ArrayUtil.grow(array, numWords);\n    }\n\n    return new FixedBitSet(array, array.length << 6);\n}",
+      "extracted_code_sha256": "33dacfd6a03c98e68e9ed9c75404d1e0e0a02541308eaf6d5609337aac6ab727",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 3,
+      "instruction_source_sha256": "e2f5dbce0fb55e38bdeb63ddff6d7b5e05e96ade103b1d2a1f7eca6d14437165",
+      "rendered_prompt_sha256": "96220175980f04b3f754abc4520e9de994dbd6388b32e6df8ce3c3ed78ae9d4e",
+      "extracted_code": "public static FixedBitSet ensureCapacity(FixedBitSet bits, int numBits) {\n    if (numBits < bits.numBits) {\n        return bits;\n    }\n\n    int numWords = bits2words(numBits + 1);\n    long[] array = bits.getBits();\n    if (numWords > array.length) {\n        // Preserves existing words; newly allocated words are zero-initialized.\n        array = ArrayUtil.grow(array, numWords);\n    }\n\n    return new FixedBitSet(array, array.length << 6);\n}",
+      "extracted_code_sha256": "8c9c1fc6843daacdb09949333b9415484925cdd4283b878509cf9bb3c590013b",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        },
+        {
+          "test_turn": 3,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    }
+  ]
+}

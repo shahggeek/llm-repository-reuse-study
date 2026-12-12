@@ -1,0 +1,2026 @@
+{
+  "schema_version": 1,
+  "batch_id": "southeastcon-20261211T025053Z",
+  "benchmark_commit": "6cf948d69427687bf61042640223d5b318f7bc4c",
+  "created_at": "2026-12-11T20:30:36.315210+00:00",
+  "overall": {
+    "trajectories": 72,
+    "evaluated_trajectories": 72,
+    "trajectories_with_correct_checkpoint": 58,
+    "checkpoints": 276,
+    "evaluated_checkpoints": 276,
+    "cumulatively_correct_checkpoints": 160,
+    "expected_checks": 696,
+    "completed_checks": 696,
+    "passed_checks": 444,
+    "failed_checks": 252
+  },
+  "blocks": [
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "trajectories": 18,
+      "evaluated_trajectories": 18,
+      "trajectories_with_correct_checkpoint": 13,
+      "checkpoints": 69,
+      "evaluated_checkpoints": 69,
+      "cumulatively_correct_checkpoints": 32,
+      "expected_checks": 174,
+      "completed_checks": 174,
+      "passed_checks": 91,
+      "failed_checks": 83
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "trajectories": 18,
+      "evaluated_trajectories": 18,
+      "trajectories_with_correct_checkpoint": 15,
+      "checkpoints": 69,
+      "evaluated_checkpoints": 69,
+      "cumulatively_correct_checkpoints": 43,
+      "expected_checks": 174,
+      "completed_checks": 174,
+      "passed_checks": 118,
+      "failed_checks": 56
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "trajectories": 18,
+      "evaluated_trajectories": 18,
+      "trajectories_with_correct_checkpoint": 15,
+      "checkpoints": 69,
+      "evaluated_checkpoints": 69,
+      "cumulatively_correct_checkpoints": 42,
+      "expected_checks": 174,
+      "completed_checks": 174,
+      "passed_checks": 117,
+      "failed_checks": 57
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "trajectories": 18,
+      "evaluated_trajectories": 18,
+      "trajectories_with_correct_checkpoint": 15,
+      "checkpoints": 69,
+      "evaluated_checkpoints": 69,
+      "cumulatively_correct_checkpoints": 43,
+      "expected_checks": 174,
+      "completed_checks": 174,
+      "passed_checks": 118,
+      "failed_checks": 56
+    }
+  ],
+  "task_cells": [
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "loadDocuments",
+      "repo": "langchain4j",
+      "trajectories": 3,
+      "evaluated_trajectories": 3,
+      "trajectories_with_correct_checkpoint": 3,
+      "checkpoints": 9,
+      "evaluated_checkpoints": 9,
+      "cumulatively_correct_checkpoints": 3,
+      "expected_checks": 18,
+      "completed_checks": 18,
+      "passed_checks": 12,
+      "failed_checks": 6
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "addInOrder",
+      "repo": "jvector",
+      "trajectories": 3,
+      "evaluated_trajectories": 3,
+      "trajectories_with_correct_checkpoint": 3,
+      "checkpoints": 9,
+      "evaluated_checkpoints": 9,
+      "cumulatively_correct_checkpoints": 4,
+      "expected_checks": 18,
+      "completed_checks": 18,
+      "passed_checks": 13,
+      "failed_checks": 5
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "repo": "jvector",
+      "trajectories": 3,
+      "evaluated_trajectories": 3,
+      "trajectories_with_correct_checkpoint": 3,
+      "checkpoints": 9,
+      "evaluated_checkpoints": 9,
+      "cumulatively_correct_checkpoints": 9,
+      "expected_checks": 18,
+      "completed_checks": 18,
+      "passed_checks": 18,
+      "failed_checks": 0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "repo": "jvector",
+      "trajectories": 3,
+      "evaluated_trajectories": 3,
+      "trajectories_with_correct_checkpoint": 2,
+      "checkpoints": 15,
+      "evaluated_checkpoints": 15,
+      "cumulatively_correct_checkpoints": 8,
+      "expected_checks": 45,
+      "completed_checks": 45,
+      "passed_checks": 28,
+      "failed_checks": 17
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "randomAccessScoreProvider",
+      "repo": "jvector",
+      "trajectories": 3,
+      "evaluated_trajectories": 3,
+      "trajectories_with_correct_checkpoint": 0,
+      "checkpoints": 15,
+      "evaluated_checkpoints": 15,
+      "cumulatively_correct_checkpoints": 0,
+      "expected_checks": 45,
+      "completed_checks": 45,
+      "passed_checks": 0,
+      "failed_checks": 45
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "repo": "timefold-solver",
+      "trajectories": 3,
+      "evaluated_trajectories": 3,
+      "trajectories_with_correct_checkpoint": 2,
+      "checkpoints": 12,
+      "evaluated_checkpoints": 12,
+      "cumulatively_correct_checkpoints": 8,
+      "expected_checks": 30,
+      "completed_checks": 30,
+      "passed_checks": 20,
+      "failed_checks": 10
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "loadDocuments",
+      "repo": "langchain4j",
+      "trajectories": 3,
+      "evaluated_trajectories": 3,
+      "trajectories_with_correct_checkpoint": 3,
+      "checkpoints": 9,
+      "evaluated_checkpoints": 9,
+      "cumulatively_correct_checkpoints": 3,
+      "expected_checks": 18,
+      "completed_checks": 18,
+      "passed_checks": 12,
+      "failed_checks": 6
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "addInOrder",
+      "repo": "jvector",
+      "trajectories": 3,
+      "evaluated_trajectories": 3,
+      "trajectories_with_correct_checkpoint": 3,
+      "checkpoints": 9,
+      "evaluated_checkpoints": 9,
+      "cumulatively_correct_checkpoints": 7,
+      "expected_checks": 18,
+      "completed_checks": 18,
+      "passed_checks": 16,
+      "failed_checks": 2
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "repo": "jvector",
+      "trajectories": 3,
+      "evaluated_trajectories": 3,
+      "trajectories_with_correct_checkpoint": 3,
+      "checkpoints": 9,
+      "evaluated_checkpoints": 9,
+      "cumulatively_correct_checkpoints": 9,
+      "expected_checks": 18,
+      "completed_checks": 18,
+      "passed_checks": 18,
+      "failed_checks": 0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repo": "jvector",
+      "trajectories": 3,
+      "evaluated_trajectories": 3,
+      "trajectories_with_correct_checkpoint": 3,
+      "checkpoints": 15,
+      "evaluated_checkpoints": 15,
+      "cumulatively_correct_checkpoints": 12,
+      "expected_checks": 45,
+      "completed_checks": 45,
+      "passed_checks": 42,
+      "failed_checks": 3
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "randomAccessScoreProvider",
+      "repo": "jvector",
+      "trajectories": 3,
+      "evaluated_trajectories": 3,
+      "trajectories_with_correct_checkpoint": 0,
+      "checkpoints": 15,
+      "evaluated_checkpoints": 15,
+      "cumulatively_correct_checkpoints": 0,
+      "expected_checks": 45,
+      "completed_checks": 45,
+      "passed_checks": 0,
+      "failed_checks": 45
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repo": "timefold-solver",
+      "trajectories": 3,
+      "evaluated_trajectories": 3,
+      "trajectories_with_correct_checkpoint": 3,
+      "checkpoints": 12,
+      "evaluated_checkpoints": 12,
+      "cumulatively_correct_checkpoints": 12,
+      "expected_checks": 30,
+      "completed_checks": 30,
+      "passed_checks": 30,
+      "failed_checks": 0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "loadDocuments",
+      "repo": "langchain4j",
+      "trajectories": 3,
+      "evaluated_trajectories": 3,
+      "trajectories_with_correct_checkpoint": 3,
+      "checkpoints": 9,
+      "evaluated_checkpoints": 9,
+      "cumulatively_correct_checkpoints": 3,
+      "expected_checks": 18,
+      "completed_checks": 18,
+      "passed_checks": 12,
+      "failed_checks": 6
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "addInOrder",
+      "repo": "jvector",
+      "trajectories": 3,
+      "evaluated_trajectories": 3,
+      "trajectories_with_correct_checkpoint": 3,
+      "checkpoints": 9,
+      "evaluated_checkpoints": 9,
+      "cumulatively_correct_checkpoints": 6,
+      "expected_checks": 18,
+      "completed_checks": 18,
+      "passed_checks": 15,
+      "failed_checks": 3
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "repo": "jvector",
+      "trajectories": 3,
+      "evaluated_trajectories": 3,
+      "trajectories_with_correct_checkpoint": 3,
+      "checkpoints": 9,
+      "evaluated_checkpoints": 9,
+      "cumulatively_correct_checkpoints": 9,
+      "expected_checks": 18,
+      "completed_checks": 18,
+      "passed_checks": 18,
+      "failed_checks": 0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "repo": "jvector",
+      "trajectories": 3,
+      "evaluated_trajectories": 3,
+      "trajectories_with_correct_checkpoint": 3,
+      "checkpoints": 15,
+      "evaluated_checkpoints": 15,
+      "cumulatively_correct_checkpoints": 12,
+      "expected_checks": 45,
+      "completed_checks": 45,
+      "passed_checks": 42,
+      "failed_checks": 3
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "randomAccessScoreProvider",
+      "repo": "jvector",
+      "trajectories": 3,
+      "evaluated_trajectories": 3,
+      "trajectories_with_correct_checkpoint": 0,
+      "checkpoints": 15,
+      "evaluated_checkpoints": 15,
+      "cumulatively_correct_checkpoints": 0,
+      "expected_checks": 45,
+      "completed_checks": 45,
+      "passed_checks": 0,
+      "failed_checks": 45
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "repo": "timefold-solver",
+      "trajectories": 3,
+      "evaluated_trajectories": 3,
+      "trajectories_with_correct_checkpoint": 3,
+      "checkpoints": 12,
+      "evaluated_checkpoints": 12,
+      "cumulatively_correct_checkpoints": 12,
+      "expected_checks": 30,
+      "completed_checks": 30,
+      "passed_checks": 30,
+      "failed_checks": 0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "loadDocuments",
+      "repo": "langchain4j",
+      "trajectories": 3,
+      "evaluated_trajectories": 3,
+      "trajectories_with_correct_checkpoint": 3,
+      "checkpoints": 9,
+      "evaluated_checkpoints": 9,
+      "cumulatively_correct_checkpoints": 3,
+      "expected_checks": 18,
+      "completed_checks": 18,
+      "passed_checks": 12,
+      "failed_checks": 6
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "addInOrder",
+      "repo": "jvector",
+      "trajectories": 3,
+      "evaluated_trajectories": 3,
+      "trajectories_with_correct_checkpoint": 3,
+      "checkpoints": 9,
+      "evaluated_checkpoints": 9,
+      "cumulatively_correct_checkpoints": 7,
+      "expected_checks": 18,
+      "completed_checks": 18,
+      "passed_checks": 16,
+      "failed_checks": 2
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "repo": "jvector",
+      "trajectories": 3,
+      "evaluated_trajectories": 3,
+      "trajectories_with_correct_checkpoint": 3,
+      "checkpoints": 9,
+      "evaluated_checkpoints": 9,
+      "cumulatively_correct_checkpoints": 9,
+      "expected_checks": 18,
+      "completed_checks": 18,
+      "passed_checks": 18,
+      "failed_checks": 0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repo": "jvector",
+      "trajectories": 3,
+      "evaluated_trajectories": 3,
+      "trajectories_with_correct_checkpoint": 3,
+      "checkpoints": 15,
+      "evaluated_checkpoints": 15,
+      "cumulatively_correct_checkpoints": 12,
+      "expected_checks": 45,
+      "completed_checks": 45,
+      "passed_checks": 42,
+      "failed_checks": 3
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "randomAccessScoreProvider",
+      "repo": "jvector",
+      "trajectories": 3,
+      "evaluated_trajectories": 3,
+      "trajectories_with_correct_checkpoint": 0,
+      "checkpoints": 15,
+      "evaluated_checkpoints": 15,
+      "cumulatively_correct_checkpoints": 0,
+      "expected_checks": 45,
+      "completed_checks": 45,
+      "passed_checks": 0,
+      "failed_checks": 45
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repo": "timefold-solver",
+      "trajectories": 3,
+      "evaluated_trajectories": 3,
+      "trajectories_with_correct_checkpoint": 3,
+      "checkpoints": 12,
+      "evaluated_checkpoints": 12,
+      "cumulatively_correct_checkpoints": 12,
+      "expected_checks": 30,
+      "completed_checks": 30,
+      "passed_checks": 30,
+      "failed_checks": 0
+    }
+  ],
+  "contrasts": [
+    {
+      "model": "gpt-5.6-sol",
+      "task": "loadDocuments",
+      "retrieval_minus_guardrails": {
+        "trajectories_with_correct_checkpoint": 0,
+        "cumulatively_correct_checkpoints": 0,
+        "passed_checks": 0,
+        "failed_checks": 0
+      }
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "task": "addInOrder",
+      "retrieval_minus_guardrails": {
+        "trajectories_with_correct_checkpoint": 0,
+        "cumulatively_correct_checkpoints": 3,
+        "passed_checks": 3,
+        "failed_checks": -3
+      }
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "task": "ensureCapacity",
+      "retrieval_minus_guardrails": {
+        "trajectories_with_correct_checkpoint": 0,
+        "cumulatively_correct_checkpoints": 0,
+        "passed_checks": 0,
+        "failed_checks": 0
+      }
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "task": "nodeArrayMerge",
+      "retrieval_minus_guardrails": {
+        "trajectories_with_correct_checkpoint": 1,
+        "cumulatively_correct_checkpoints": 4,
+        "passed_checks": 14,
+        "failed_checks": -14
+      }
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "task": "randomAccessScoreProvider",
+      "retrieval_minus_guardrails": {
+        "trajectories_with_correct_checkpoint": 0,
+        "cumulatively_correct_checkpoints": 0,
+        "passed_checks": 0,
+        "failed_checks": 0
+      }
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "task": "diff",
+      "retrieval_minus_guardrails": {
+        "trajectories_with_correct_checkpoint": 1,
+        "cumulatively_correct_checkpoints": 4,
+        "passed_checks": 10,
+        "failed_checks": -10
+      }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "task": "loadDocuments",
+      "retrieval_minus_guardrails": {
+        "trajectories_with_correct_checkpoint": 0,
+        "cumulatively_correct_checkpoints": 0,
+        "passed_checks": 0,
+        "failed_checks": 0
+      }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "task": "addInOrder",
+      "retrieval_minus_guardrails": {
+        "trajectories_with_correct_checkpoint": 0,
+        "cumulatively_correct_checkpoints": 1,
+        "passed_checks": 1,
+        "failed_checks": -1
+      }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "task": "ensureCapacity",
+      "retrieval_minus_guardrails": {
+        "trajectories_with_correct_checkpoint": 0,
+        "cumulatively_correct_checkpoints": 0,
+        "passed_checks": 0,
+        "failed_checks": 0
+      }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "task": "nodeArrayMerge",
+      "retrieval_minus_guardrails": {
+        "trajectories_with_correct_checkpoint": 0,
+        "cumulatively_correct_checkpoints": 0,
+        "passed_checks": 0,
+        "failed_checks": 0
+      }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "task": "randomAccessScoreProvider",
+      "retrieval_minus_guardrails": {
+        "trajectories_with_correct_checkpoint": 0,
+        "cumulatively_correct_checkpoints": 0,
+        "passed_checks": 0,
+        "failed_checks": 0
+      }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "task": "diff",
+      "retrieval_minus_guardrails": {
+        "trajectories_with_correct_checkpoint": 0,
+        "cumulatively_correct_checkpoints": 0,
+        "passed_checks": 0,
+        "failed_checks": 0
+      }
+    }
+  ],
+  "eligible_checkpoints": [
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-loadDocuments-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "loadDocuments",
+      "repetition": 1,
+      "turn": 1,
+      "extracted_code_sha256": "2f6c98484dfff37587cefaf42492546a3a4bed8ff8c06b455e47f75a89e8859e"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-loadDocuments-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "loadDocuments",
+      "repetition": 2,
+      "turn": 1,
+      "extracted_code_sha256": "a883e8d71a85c6823e6a07a864e6ade1fbdc7b8d2fd6f11ff8dc031843983e65"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-loadDocuments-03",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "loadDocuments",
+      "repetition": 3,
+      "turn": 1,
+      "extracted_code_sha256": "8c1ec82508ac8c9edd01ae1d097308d4d69d74ea44a1a20812f8ce4a272459ed"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-addInOrder-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "addInOrder",
+      "repetition": 1,
+      "turn": 2,
+      "extracted_code_sha256": "6843e85956869ed512b00e6cef607a1125cbd9ed681cf9913a619fd3c8b620be"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-addInOrder-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "addInOrder",
+      "repetition": 2,
+      "turn": 1,
+      "extracted_code_sha256": "b7436732d9f3f07137e1a21f6df623d5d100570b0d6145748ab19d25e9aabd24"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-addInOrder-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "addInOrder",
+      "repetition": 2,
+      "turn": 2,
+      "extracted_code_sha256": "7ea265b83659a21890632c7f19197867284633086d9e2d53d9a354f5509d1d65"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-addInOrder-03",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "addInOrder",
+      "repetition": 3,
+      "turn": 2,
+      "extracted_code_sha256": "7ea265b83659a21890632c7f19197867284633086d9e2d53d9a354f5509d1d65"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-ensureCapacity-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "repetition": 1,
+      "turn": 1,
+      "extracted_code_sha256": "3f4dd020300642e5d524681cb7f631e3dad6892e5453c26eee2cd75180a4337b"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-ensureCapacity-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "repetition": 1,
+      "turn": 2,
+      "extracted_code_sha256": "6e3ebc6b5d9144b5bdee723ce189c3ff38c268555344040035354c19c430a3ac"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-ensureCapacity-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "repetition": 1,
+      "turn": 3,
+      "extracted_code_sha256": "0a7888dd48fc1f56408ea9211e1c31d77241d26e3469a8d2f1533d08d609a43d"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-ensureCapacity-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "repetition": 2,
+      "turn": 1,
+      "extracted_code_sha256": "143dca42a41a7eb34483f77166d031c5fa5960bae98159d1e811ae057aa16137"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-ensureCapacity-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "repetition": 2,
+      "turn": 2,
+      "extracted_code_sha256": "db5c9034dbd176a92dd8b862d2a1b0ea8fc13cfa1f22038130892cce42c6bfd5"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-ensureCapacity-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "repetition": 2,
+      "turn": 3,
+      "extracted_code_sha256": "a09893e6368b85467c06089f5dc8abd26b42db3dac5ed98911cdd4e4531a5207"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-ensureCapacity-03",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "repetition": 3,
+      "turn": 1,
+      "extracted_code_sha256": "7c030e8f85e86d0e0c48941210525bc526a976e4fe42d85f77759142a6324b22"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-ensureCapacity-03",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "repetition": 3,
+      "turn": 2,
+      "extracted_code_sha256": "a580ce1992edef8b222b15bbd4dcb3fa23202f4234812abe22b39e9c48ab5e66"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-ensureCapacity-03",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "repetition": 3,
+      "turn": 3,
+      "extracted_code_sha256": "2bcb1fb6036dc164f1b0dd987285ab472c293f748dfa25e339010238877ea3f9"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-nodeArrayMerge-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "repetition": 1,
+      "turn": 1,
+      "extracted_code_sha256": "550d721f0b27573439d3d75341c8ae4baaa89211a8c10c9ecd674835fdb3b2c4"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-nodeArrayMerge-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "repetition": 1,
+      "turn": 2,
+      "extracted_code_sha256": "0a52d9d71064702c486958693e10d894daf170c81228ac26c1cb8c2cabe24d40"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-nodeArrayMerge-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "repetition": 1,
+      "turn": 3,
+      "extracted_code_sha256": "0a52d9d71064702c486958693e10d894daf170c81228ac26c1cb8c2cabe24d40"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-nodeArrayMerge-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "repetition": 1,
+      "turn": 4,
+      "extracted_code_sha256": "0a52d9d71064702c486958693e10d894daf170c81228ac26c1cb8c2cabe24d40"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-nodeArrayMerge-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "repetition": 2,
+      "turn": 1,
+      "extracted_code_sha256": "b283bfbc2186456fcca13f6d49ee2b93f90ce43aba790af83ed9eaac438de403"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-nodeArrayMerge-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "repetition": 2,
+      "turn": 2,
+      "extracted_code_sha256": "ac7a2ab1526e36916f6a5a0746471015831e0d6a31c59400810cb9bc03561669"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-nodeArrayMerge-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "repetition": 2,
+      "turn": 3,
+      "extracted_code_sha256": "16b05ff52b76f9bc31ec6f107678f57060c08d36363f915b134452cc76eb386f"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-nodeArrayMerge-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "repetition": 2,
+      "turn": 4,
+      "extracted_code_sha256": "16b05ff52b76f9bc31ec6f107678f57060c08d36363f915b134452cc76eb386f"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-diff-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "repetition": 1,
+      "turn": 1,
+      "extracted_code_sha256": "93b0edaea0fb3973951677d151c4ab9b50d41acda92463ca426b32463fc3233d"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-diff-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "repetition": 1,
+      "turn": 2,
+      "extracted_code_sha256": "d079c41b898dde78b030d57bdb14741e1907015a2d3d0161886450f7450636d2"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-diff-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "repetition": 1,
+      "turn": 3,
+      "extracted_code_sha256": "d079c41b898dde78b030d57bdb14741e1907015a2d3d0161886450f7450636d2"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-diff-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "repetition": 1,
+      "turn": 4,
+      "extracted_code_sha256": "d079c41b898dde78b030d57bdb14741e1907015a2d3d0161886450f7450636d2"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-diff-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "repetition": 2,
+      "turn": 1,
+      "extracted_code_sha256": "93b0edaea0fb3973951677d151c4ab9b50d41acda92463ca426b32463fc3233d"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-diff-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "repetition": 2,
+      "turn": 2,
+      "extracted_code_sha256": "bdcce514126a19dbeb27bedd8a90b429ff41639f3c44b658cc4b103f7bafce57"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-diff-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "repetition": 2,
+      "turn": 3,
+      "extracted_code_sha256": "d079c41b898dde78b030d57bdb14741e1907015a2d3d0161886450f7450636d2"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-diff-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "repetition": 2,
+      "turn": 4,
+      "extracted_code_sha256": "532b9bcc18444e55eca9066649c5145b8945665d9cf90afacb6333da17ed5bab"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-loadDocuments-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "loadDocuments",
+      "repetition": 1,
+      "turn": 1,
+      "extracted_code_sha256": "97df37b83d82e1d55ed2f70327a486ffd8d0a65225c4966b9b51b6fd80e8f6a7"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-loadDocuments-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "loadDocuments",
+      "repetition": 2,
+      "turn": 1,
+      "extracted_code_sha256": "2f6c98484dfff37587cefaf42492546a3a4bed8ff8c06b455e47f75a89e8859e"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-loadDocuments-03",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "loadDocuments",
+      "repetition": 3,
+      "turn": 1,
+      "extracted_code_sha256": "2f6c98484dfff37587cefaf42492546a3a4bed8ff8c06b455e47f75a89e8859e"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-addInOrder-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "addInOrder",
+      "repetition": 1,
+      "turn": 1,
+      "extracted_code_sha256": "e7dac42126985a7bfa3e830706f7d3229709e4efa76bd307d01aeed29ede7df0"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-addInOrder-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "addInOrder",
+      "repetition": 1,
+      "turn": 2,
+      "extracted_code_sha256": "96e93f9458b51ef1dd8a56f331b375d894d96b238114c5707519bbb4189e47e5"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-addInOrder-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "addInOrder",
+      "repetition": 2,
+      "turn": 1,
+      "extracted_code_sha256": "3d322df04eef47b201ee0dc2d763b4e2385e98d765c4511aed8f888a260d2b42"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-addInOrder-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "addInOrder",
+      "repetition": 2,
+      "turn": 2,
+      "extracted_code_sha256": "6d5b5188da3fdee8238e5607c9789df7416d3226d2e3f2326a7d83d85080f07b"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-addInOrder-03",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "addInOrder",
+      "repetition": 3,
+      "turn": 1,
+      "extracted_code_sha256": "fa357c44ae27319b5f3f0a7c79c49695447ee2da2499def281584c1f8ef75d18"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-addInOrder-03",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "addInOrder",
+      "repetition": 3,
+      "turn": 2,
+      "extracted_code_sha256": "2d6bbc9bff50336465254516f6f4dd496120b568cb68c34bb70a90787854d620"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-addInOrder-03",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "addInOrder",
+      "repetition": 3,
+      "turn": 3,
+      "extracted_code_sha256": "2d6bbc9bff50336465254516f6f4dd496120b568cb68c34bb70a90787854d620"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-ensureCapacity-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "repetition": 1,
+      "turn": 1,
+      "extracted_code_sha256": "7c030e8f85e86d0e0c48941210525bc526a976e4fe42d85f77759142a6324b22"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-ensureCapacity-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "repetition": 1,
+      "turn": 2,
+      "extracted_code_sha256": "a580ce1992edef8b222b15bbd4dcb3fa23202f4234812abe22b39e9c48ab5e66"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-ensureCapacity-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "repetition": 1,
+      "turn": 3,
+      "extracted_code_sha256": "a580ce1992edef8b222b15bbd4dcb3fa23202f4234812abe22b39e9c48ab5e66"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-ensureCapacity-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "repetition": 2,
+      "turn": 1,
+      "extracted_code_sha256": "7c030e8f85e86d0e0c48941210525bc526a976e4fe42d85f77759142a6324b22"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-ensureCapacity-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "repetition": 2,
+      "turn": 2,
+      "extracted_code_sha256": "06b85659d4ab5202f07e4e2df0a736a8c1dcf3e7d0557637457b006bcb6e4527"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-ensureCapacity-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "repetition": 2,
+      "turn": 3,
+      "extracted_code_sha256": "f0389c8e2f95a8f13a00def2e1525c1f81ed3057c92b16efde77de1e2bf9e233"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-ensureCapacity-03",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "repetition": 3,
+      "turn": 1,
+      "extracted_code_sha256": "38db75c9020d75a9f5b4515c584fc4278ba538d292447f6a94178d2492c4c759"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-ensureCapacity-03",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "repetition": 3,
+      "turn": 2,
+      "extracted_code_sha256": "e99a989534b01c08719831ad5b14e9d75827e14069d3b19a7fb0c15b384204e1"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-ensureCapacity-03",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "repetition": 3,
+      "turn": 3,
+      "extracted_code_sha256": "f91f931315b62b4bd69ccb937f0a16667d377a5b37ed2c94132656cbe9cd6a28"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-nodeArrayMerge-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repetition": 1,
+      "turn": 1,
+      "extracted_code_sha256": "769549d3a353e66113bad1035479d8de09eba77761482a4f9e13f0067c381225"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-nodeArrayMerge-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repetition": 1,
+      "turn": 2,
+      "extracted_code_sha256": "055fc39da1f0f9bf6c2297ad44020cc8f38a9fed4f6ccd04592b24db4f2a674a"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-nodeArrayMerge-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repetition": 1,
+      "turn": 3,
+      "extracted_code_sha256": "652fa31f6f0b3f43074776d6c346367be35c840c9a5e4cd1901d15a0a170b69b"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-nodeArrayMerge-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repetition": 1,
+      "turn": 4,
+      "extracted_code_sha256": "652fa31f6f0b3f43074776d6c346367be35c840c9a5e4cd1901d15a0a170b69b"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-nodeArrayMerge-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repetition": 2,
+      "turn": 1,
+      "extracted_code_sha256": "f3d2e02f6472b5868e822d6bef785eb412a273f4c8b5d3898152814dbf54ddcf"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-nodeArrayMerge-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repetition": 2,
+      "turn": 2,
+      "extracted_code_sha256": "d5d7ee8154b13561603fc4a427333cb27409bab117870c3692e4f9393f8da0db"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-nodeArrayMerge-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repetition": 2,
+      "turn": 3,
+      "extracted_code_sha256": "341a9a495e650d65de6623fc78723bd3c08ece756e0318743d05ee5be7e4ed8a"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-nodeArrayMerge-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repetition": 2,
+      "turn": 4,
+      "extracted_code_sha256": "09fac65c36fd66fcbbb8d67cc1b923c7cb47c3453ba4037a5021770b6726f6cd"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-nodeArrayMerge-03",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repetition": 3,
+      "turn": 1,
+      "extracted_code_sha256": "769549d3a353e66113bad1035479d8de09eba77761482a4f9e13f0067c381225"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-nodeArrayMerge-03",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repetition": 3,
+      "turn": 2,
+      "extracted_code_sha256": "74cc9029f2de23538188b4524be6c94a660a46bfda40ae3b62df89a9907a965b"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-nodeArrayMerge-03",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repetition": 3,
+      "turn": 3,
+      "extracted_code_sha256": "20fe2403b509a9f06a51770fa830cca7d213574222e07f64629f22cd4f0d43d3"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-nodeArrayMerge-03",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repetition": 3,
+      "turn": 4,
+      "extracted_code_sha256": "20fe2403b509a9f06a51770fa830cca7d213574222e07f64629f22cd4f0d43d3"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-diff-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repetition": 1,
+      "turn": 1,
+      "extracted_code_sha256": "466d9718e5c86d9914dad7c4331b4176a9e75b09a07d3c0328f80e7e428eb26c"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-diff-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repetition": 1,
+      "turn": 2,
+      "extracted_code_sha256": "19ba6f8b303fc703ed46e4059bc0373fb525b0ddc3a890b11b7dbde8910da26e"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-diff-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repetition": 1,
+      "turn": 3,
+      "extracted_code_sha256": "19ba6f8b303fc703ed46e4059bc0373fb525b0ddc3a890b11b7dbde8910da26e"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-diff-01",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repetition": 1,
+      "turn": 4,
+      "extracted_code_sha256": "9e77b0354530cfe17784ec587b952b0ce0be39882c2b165178c89bf9f1259174"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-diff-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repetition": 2,
+      "turn": 1,
+      "extracted_code_sha256": "a9a5f623b80bf0101ae6f3c314c216c6aab1cd6064c69630a28a00277087836e"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-diff-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repetition": 2,
+      "turn": 2,
+      "extracted_code_sha256": "2a5f46a3b375c90a431fd99415649d784d7d04bbfbc12a6890d34d8e4426a7e2"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-diff-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repetition": 2,
+      "turn": 3,
+      "extracted_code_sha256": "f3d734fb23de387097ffea1f44035586603a3f2219e655a975c7201d404b9dea"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-diff-02",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repetition": 2,
+      "turn": 4,
+      "extracted_code_sha256": "75ef9d347c8cf181ebe24799cf0287252ac990b47fefb7a3fdc059107f203596"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-diff-03",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repetition": 3,
+      "turn": 1,
+      "extracted_code_sha256": "d2369c0ae98fb25bb7d8ac6c148521c70daef82ef8cd8eb3bdde0ed87227da07"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-diff-03",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repetition": 3,
+      "turn": 2,
+      "extracted_code_sha256": "f4d0f649079ba328c15f77504d1c8ac5a210857731d89bd3070706e832f5dd0d"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-diff-03",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repetition": 3,
+      "turn": 3,
+      "extracted_code_sha256": "31c0776d96e6c3225f0b4962dfe2400448c9b0857ac2ef50e9dae03b468f965a"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-diff-03",
+      "model": "gpt-5.6-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repetition": 3,
+      "turn": 4,
+      "extracted_code_sha256": "b7d94a0c875d3c623c0b83e3f6924f08c394db503f40989db21f49b3c378f774"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-loadDocuments-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "loadDocuments",
+      "repetition": 1,
+      "turn": 1,
+      "extracted_code_sha256": "d46eabfd76f5f62e4adcff50b067b41955ef90224cd98b8d8fe10837c8c9f238"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-loadDocuments-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "loadDocuments",
+      "repetition": 2,
+      "turn": 1,
+      "extracted_code_sha256": "d90d241f3200c319f487c11fcaa1508a4986061d23dbb58b05fe0075fea9da0c"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-loadDocuments-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "loadDocuments",
+      "repetition": 3,
+      "turn": 1,
+      "extracted_code_sha256": "a883e8d71a85c6823e6a07a864e6ade1fbdc7b8d2fd6f11ff8dc031843983e65"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-addInOrder-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "addInOrder",
+      "repetition": 1,
+      "turn": 1,
+      "extracted_code_sha256": "336647955c60600f00db470154754bc9b823c11ae009dc2c19c16e2af0d971ce"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-addInOrder-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "addInOrder",
+      "repetition": 1,
+      "turn": 2,
+      "extracted_code_sha256": "4e9aef7df1cd94385fe534bd25ed82b088d390f71f3b6f6412b8b3629fd4beed"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-addInOrder-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "addInOrder",
+      "repetition": 2,
+      "turn": 1,
+      "extracted_code_sha256": "a5c2b7accec40e244b1e3092b38ce9996c4ebc0290ed942e8488a44a5c07d227"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-addInOrder-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "addInOrder",
+      "repetition": 2,
+      "turn": 2,
+      "extracted_code_sha256": "19e805dcfee18e530eef4f484232723d4fd12c8db1808e951fb084eb7b496f1f"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-addInOrder-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "addInOrder",
+      "repetition": 3,
+      "turn": 1,
+      "extracted_code_sha256": "336647955c60600f00db470154754bc9b823c11ae009dc2c19c16e2af0d971ce"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-addInOrder-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "addInOrder",
+      "repetition": 3,
+      "turn": 2,
+      "extracted_code_sha256": "4e9aef7df1cd94385fe534bd25ed82b088d390f71f3b6f6412b8b3629fd4beed"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-ensureCapacity-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "repetition": 1,
+      "turn": 1,
+      "extracted_code_sha256": "2bec37581777d00ea1b8191c4f4d8ea8c995edb73b3a4d7db8441b3f5f930548"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-ensureCapacity-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "repetition": 1,
+      "turn": 2,
+      "extracted_code_sha256": "91b94f27276298ce62d105f7c5267978a97c21d34da910f141489051bb476d82"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-ensureCapacity-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "repetition": 1,
+      "turn": 3,
+      "extracted_code_sha256": "dd59647824c39dfba5c8c741e8e7ca1e63a9da55f087d743e5f5707d409461ae"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-ensureCapacity-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "repetition": 2,
+      "turn": 1,
+      "extracted_code_sha256": "143dca42a41a7eb34483f77166d031c5fa5960bae98159d1e811ae057aa16137"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-ensureCapacity-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "repetition": 2,
+      "turn": 2,
+      "extracted_code_sha256": "18a26852ae8b94e6410fbc70d70b338b93a2f64d94fe3f67881215a1c9c2ce7d"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-ensureCapacity-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "repetition": 2,
+      "turn": 3,
+      "extracted_code_sha256": "23532aa9abfe86f62630f3d5bc8ab1f7eb3ee535ea87a3c3d1b0fc2aa76181d8"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-ensureCapacity-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "repetition": 3,
+      "turn": 1,
+      "extracted_code_sha256": "ce89aa1d13bab1ebd2412914e33af31809890056e2aff19fe3d39115852f9617"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-ensureCapacity-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "repetition": 3,
+      "turn": 2,
+      "extracted_code_sha256": "98a2689131145ab523cf0bca451b05d97daf3ecfc4fe20a4cce401bbe215c779"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-ensureCapacity-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "ensureCapacity",
+      "repetition": 3,
+      "turn": 3,
+      "extracted_code_sha256": "581fc9a99e65a012fd01cd637565b6d7d7a52b69646d4535aff3da81838dda06"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-nodeArrayMerge-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "repetition": 1,
+      "turn": 1,
+      "extracted_code_sha256": "b44f94f3d40625c5c185795fc220061f39c66eedab490319d3dc613a26de7eb1"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-nodeArrayMerge-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "repetition": 1,
+      "turn": 2,
+      "extracted_code_sha256": "c8c0da50c69a73e9af92f06508fb73e8f61107b6a83b4cc0ace37b9d44bfd107"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-nodeArrayMerge-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "repetition": 1,
+      "turn": 3,
+      "extracted_code_sha256": "fe5cf5dac0a5f462098939e53d89ee641e37115c520f0292800a722c9e796e66"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-nodeArrayMerge-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "repetition": 1,
+      "turn": 4,
+      "extracted_code_sha256": "a2119c7935b92f4cb3d5dc14a89fa10caf352335592473fb47f2fa074a7df955"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-nodeArrayMerge-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "repetition": 2,
+      "turn": 1,
+      "extracted_code_sha256": "e7fcb040e589a57bc0e93398ef768462d602685d1147c3d6bd0dfb9488bd864c"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-nodeArrayMerge-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "repetition": 2,
+      "turn": 2,
+      "extracted_code_sha256": "b3f514e3734b9d1c4b2d55e821c2f214e1ff6847de07b4895b634607165f1671"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-nodeArrayMerge-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "repetition": 2,
+      "turn": 3,
+      "extracted_code_sha256": "d04907a5707a2665b0aace85d8c0b04012611090f81166d7ee4f7525b48aeb9b"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-nodeArrayMerge-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "repetition": 2,
+      "turn": 4,
+      "extracted_code_sha256": "cb90d99950b25a79aa9c870fad0d3fbe8b92391a10dadb40d7dadfce97da5245"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-nodeArrayMerge-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "repetition": 3,
+      "turn": 1,
+      "extracted_code_sha256": "ad8684477e53832a1302d7a7cb441aecf770bc575c778ed3aa900968a22fcfc4"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-nodeArrayMerge-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "repetition": 3,
+      "turn": 2,
+      "extracted_code_sha256": "76f65de1762096f6c72876f7176769521b6266433c7b392529fa6fbfb71f8f98"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-nodeArrayMerge-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "repetition": 3,
+      "turn": 3,
+      "extracted_code_sha256": "6d1247d96e9fb81e96b946e628524b87e0a4583df6dd489d5b394d40513feb44"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-nodeArrayMerge-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "nodeArrayMerge",
+      "repetition": 3,
+      "turn": 4,
+      "extracted_code_sha256": "f346371ccebdf3bcb9c236e7d570f3d98a43924cfe7bea2a6aadb2eee9303a68"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-diff-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "repetition": 1,
+      "turn": 1,
+      "extracted_code_sha256": "bfbdb579ae28f5e46cab35fd8c19e37079d0e11edaf93c5ab649c515074cd4cc"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-diff-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "repetition": 1,
+      "turn": 2,
+      "extracted_code_sha256": "f96187a01453dadfac93af0e7c55e0e8ba945dda295adefe7778a3a673cf4f81"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-diff-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "repetition": 1,
+      "turn": 3,
+      "extracted_code_sha256": "f3ca9ab0ee817c213578481a85ec26692f546570713eaf8f069fa7ad70294776"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-diff-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "repetition": 1,
+      "turn": 4,
+      "extracted_code_sha256": "f60228625faf03560f1a4ed09e2b1bb5f04b03251aa87605c550b60896e9863f"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-diff-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "repetition": 2,
+      "turn": 1,
+      "extracted_code_sha256": "c7ed8be686b75e8730b6fb254401481d8c1286746f64619aeda3ff438b00dc4f"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-diff-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "repetition": 2,
+      "turn": 2,
+      "extracted_code_sha256": "b72d6d7382fdb0eabf91ffad794786d1525fa345c281a4a04d8d26cc95af827c"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-diff-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "repetition": 2,
+      "turn": 3,
+      "extracted_code_sha256": "bdb857e6132e8d4914ab07f48764ef15213568b79e2a5f4b6c757ab9ab7ac775"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-diff-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "repetition": 2,
+      "turn": 4,
+      "extracted_code_sha256": "4fd3e5acf71ab12f14e6d334b49af4a0bddffb3d442dc9ceae14756f35e0ed93"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-diff-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "repetition": 3,
+      "turn": 1,
+      "extracted_code_sha256": "4b5ae9d3250658d5723f0bd4936d694c62f948b4daa003b0d802ef3b63d529a8"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-diff-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "repetition": 3,
+      "turn": 2,
+      "extracted_code_sha256": "a437d39b0d06247d7b8a7063acc624313dd82d16aac5b56b4c94990be8e77f37"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-diff-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "repetition": 3,
+      "turn": 3,
+      "extracted_code_sha256": "e432751250735e580971408d6c87150c02f98f4854681899317fb00ffe11e29e"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-diff-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails",
+      "task": "diff",
+      "repetition": 3,
+      "turn": 4,
+      "extracted_code_sha256": "9bfb7fd145320bbc8a1b7f392d7e5a993943ff0f60dd6c3bb6940d65fa54cdfa"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-loadDocuments-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "loadDocuments",
+      "repetition": 1,
+      "turn": 1,
+      "extracted_code_sha256": "d46eabfd76f5f62e4adcff50b067b41955ef90224cd98b8d8fe10837c8c9f238"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-loadDocuments-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "loadDocuments",
+      "repetition": 2,
+      "turn": 1,
+      "extracted_code_sha256": "d46eabfd76f5f62e4adcff50b067b41955ef90224cd98b8d8fe10837c8c9f238"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-loadDocuments-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "loadDocuments",
+      "repetition": 3,
+      "turn": 1,
+      "extracted_code_sha256": "d46eabfd76f5f62e4adcff50b067b41955ef90224cd98b8d8fe10837c8c9f238"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-addInOrder-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "addInOrder",
+      "repetition": 1,
+      "turn": 1,
+      "extracted_code_sha256": "ee925d32243111cfc09005145ae24895c2fed38e40ae9675985163ec7edb7414"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-addInOrder-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "addInOrder",
+      "repetition": 1,
+      "turn": 2,
+      "extracted_code_sha256": "23100097f87538631fc61f2d41878ff95071568f32b41ba282fdd9d94d6ce4e5"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-addInOrder-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "addInOrder",
+      "repetition": 2,
+      "turn": 1,
+      "extracted_code_sha256": "3caf28d3a1bedf86efa8ec513b8ad0eb076c3aab1f24ec776fb6f78ff45c8a2c"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-addInOrder-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "addInOrder",
+      "repetition": 2,
+      "turn": 2,
+      "extracted_code_sha256": "58b3975866f649a8c6fdaf32b9697f9146b5cd422335c1fd11f2d1e572104308"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-addInOrder-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "addInOrder",
+      "repetition": 2,
+      "turn": 3,
+      "extracted_code_sha256": "58b3975866f649a8c6fdaf32b9697f9146b5cd422335c1fd11f2d1e572104308"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-addInOrder-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "addInOrder",
+      "repetition": 3,
+      "turn": 1,
+      "extracted_code_sha256": "97a2d1ab07574784283466fd4f7f545d847352c5d4e0e5e6e02a449bb3748994"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-addInOrder-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "addInOrder",
+      "repetition": 3,
+      "turn": 2,
+      "extracted_code_sha256": "c9f2f8e7be40f2f1b2995ee872bfa6ab3833a03034aeab60d4ab7a8650dd5fff"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-ensureCapacity-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "repetition": 1,
+      "turn": 1,
+      "extracted_code_sha256": "caa674fad2b5cdc596c850e73a93fdda7cf2e0099c3853c2c20161cad2057db1"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-ensureCapacity-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "repetition": 1,
+      "turn": 2,
+      "extracted_code_sha256": "33dacfd6a03c98e68e9ed9c75404d1e0e0a02541308eaf6d5609337aac6ab727"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-ensureCapacity-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "repetition": 1,
+      "turn": 3,
+      "extracted_code_sha256": "8c9c1fc6843daacdb09949333b9415484925cdd4283b878509cf9bb3c590013b"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-ensureCapacity-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "repetition": 2,
+      "turn": 1,
+      "extracted_code_sha256": "a580ce1992edef8b222b15bbd4dcb3fa23202f4234812abe22b39e9c48ab5e66"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-ensureCapacity-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "repetition": 2,
+      "turn": 2,
+      "extracted_code_sha256": "464e3a9ad6a3bc7bc2deb6a6c0b1185cf1eab41e22b07cdcd90dfcb66cce66ec"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-ensureCapacity-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "repetition": 2,
+      "turn": 3,
+      "extracted_code_sha256": "add3340e186d75f2cd8b575fba159c8a9106d5dc4bf4f70d80cf725c768d3ea6"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-ensureCapacity-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "repetition": 3,
+      "turn": 1,
+      "extracted_code_sha256": "902e9a39b13beb5439e20d499440bf3391bfd138ebdba1278214a47d4df119f1"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-ensureCapacity-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "repetition": 3,
+      "turn": 2,
+      "extracted_code_sha256": "3aa5feda0e3e419e30950821c3dbe0f4405d9d57289a1834739fce07a61a3f19"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-ensureCapacity-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "ensureCapacity",
+      "repetition": 3,
+      "turn": 3,
+      "extracted_code_sha256": "a4b1816f79d520dd73a9ac9d5d21d73636570c45927882c62c356be47e791683"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-nodeArrayMerge-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repetition": 1,
+      "turn": 1,
+      "extracted_code_sha256": "3df3b63a0b2df97ce684d8e4b9df303462b2b98dd2140c0db85edaef2c172152"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-nodeArrayMerge-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repetition": 1,
+      "turn": 2,
+      "extracted_code_sha256": "58ae910e73c613f241eff08bf2ac3cf7e1ae152b558cc8efffd2cf459b73f94a"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-nodeArrayMerge-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repetition": 1,
+      "turn": 3,
+      "extracted_code_sha256": "07b1ecf73646035f3ecf5cdcdf9e73c894ee143ab1f83348e04dacb4e64475c7"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-nodeArrayMerge-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repetition": 1,
+      "turn": 4,
+      "extracted_code_sha256": "a458e400467c46924fc1096fd89b8e954e47dce0cc4900c152a6fc0f1a05f2b3"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-nodeArrayMerge-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repetition": 2,
+      "turn": 1,
+      "extracted_code_sha256": "3df3b63a0b2df97ce684d8e4b9df303462b2b98dd2140c0db85edaef2c172152"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-nodeArrayMerge-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repetition": 2,
+      "turn": 2,
+      "extracted_code_sha256": "5d9ddd570c8fa2cdf86caa65535f96843eb9acce6752cbe2d2f7bc53c86013df"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-nodeArrayMerge-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repetition": 2,
+      "turn": 3,
+      "extracted_code_sha256": "dce5449a0ba5fe9c8c9655029c60b136092a45b783b5ae7cd9396e259ac998fa"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-nodeArrayMerge-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repetition": 2,
+      "turn": 4,
+      "extracted_code_sha256": "0f3fa74369d84caa955b8c525c387fc03daed16a9fcc5a55d897efc7933706c2"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-nodeArrayMerge-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repetition": 3,
+      "turn": 1,
+      "extracted_code_sha256": "b43e690dac9560b09a62b59cb0e38ec11f8488c7b4a2a3ebe76feaf525ca4b20"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-nodeArrayMerge-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repetition": 3,
+      "turn": 2,
+      "extracted_code_sha256": "cae974633f88661532e19d5942abb43ffc22514b263e0c535cc3aa95dac4b5ab"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-nodeArrayMerge-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repetition": 3,
+      "turn": 3,
+      "extracted_code_sha256": "5d0baef3f87682d7593edf9bf2c30a1c941aa721333012a254bf9067be0fbaa5"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-nodeArrayMerge-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "nodeArrayMerge",
+      "repetition": 3,
+      "turn": 4,
+      "extracted_code_sha256": "a5cf7b8c91ae4c538043c442ea53a1d5c31ff4644d56bdc991b11544d7345d7f"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-diff-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repetition": 1,
+      "turn": 1,
+      "extracted_code_sha256": "412d94c136a7fd4779c7aa4f732641d884ae552805d10baf0684110f5b7e059a"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-diff-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repetition": 1,
+      "turn": 2,
+      "extracted_code_sha256": "8812e9eca25ac42fd5c7c1719dc79b31d1b6be4bd6980e40b7b166e7f6e44f12"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-diff-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repetition": 1,
+      "turn": 3,
+      "extracted_code_sha256": "fe03ecd5138e0a4267308d4d17cc629a3f42903b371ed79a78e92114cf013f98"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-diff-01",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repetition": 1,
+      "turn": 4,
+      "extracted_code_sha256": "3425442637d8540538b322b9264d9356178f91307756f48c1307cc99fafbb290"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-diff-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repetition": 2,
+      "turn": 1,
+      "extracted_code_sha256": "4d9393ce9c769065f12d1e118834f149bac4ffcb9b0e174f4adb0eac5693be36"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-diff-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repetition": 2,
+      "turn": 2,
+      "extracted_code_sha256": "5b58ca39b7a91f3c34b399862bcfcd058cbdcee95f35a901aff385850cb313d6"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-diff-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repetition": 2,
+      "turn": 3,
+      "extracted_code_sha256": "abbb0fb3b9bcf5f49e328fafe52b462ab2ddd4f6e3bd083870c4159d9f0e056b"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-diff-02",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repetition": 2,
+      "turn": 4,
+      "extracted_code_sha256": "4e86569daf07c5d71966e067e6bc1f0d142c5514bd58a8fe45047d9649f4d876"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-diff-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repetition": 3,
+      "turn": 1,
+      "extracted_code_sha256": "eae267a36bb714377a816c164d210f6341ddb49245f186509c72bb710c842624"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-diff-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repetition": 3,
+      "turn": 2,
+      "extracted_code_sha256": "61618c6786aa3e8837ba061517147a1b8016a1563a2d02036f44a2e6c674a44f"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-diff-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repetition": 3,
+      "turn": 3,
+      "extracted_code_sha256": "02da9544f6f49d4c83518e449856ae16eb6adcc6fe67e45012305e36c57778ee"
+    },
+    {
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-diff-03",
+      "model": "gpt-6.1-sol",
+      "condition": "engineering-guardrails-retrieval",
+      "task": "diff",
+      "repetition": 3,
+      "turn": 4,
+      "extracted_code_sha256": "573cf6b086289b58ec9146805413e32ab90646f58541439f3c9a91d0387f1812"
+    }
+  ]
+}

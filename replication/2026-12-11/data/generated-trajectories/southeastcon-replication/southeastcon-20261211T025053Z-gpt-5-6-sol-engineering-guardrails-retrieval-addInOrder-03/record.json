@@ -1,0 +1,87 @@
+{
+  "schema_version": 3,
+  "batch_id": "southeastcon-20261211T025053Z",
+  "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-addInOrder-03",
+  "repetition": 3,
+  "source_pilot_b_config_sha256": "106d17ad2668993a192a263a05e6963f5cd720e320c5962ce98b4ae24d363c0d",
+  "task_hash": "892c3ff660b30a2824182053",
+  "task_slug": "addInOrder",
+  "condition": "engineering-guardrails-retrieval",
+  "benchmark_commit": "6cf948d69427687bf61042640223d5b318f7bc4c",
+  "product_interface": "Codex CLI 0.165.0-alpha.1.2",
+  "model": {
+    "display_name": "GPT-5.6 Sol",
+    "slug": "gpt-5.6-sol",
+    "reasoning_effort": "High",
+    "automatic_routing": false,
+    "snapshot": null
+  },
+  "started_at": "2026-12-11T03:36:06.281015+00:00",
+  "completed_at": "2026-12-11T03:36:42.104802+00:00",
+  "prompt_sha256": {
+    "experiment/prompts/system.txt": "4875eb8f21bbf16bf8230730213406471017c29630afb9b027ef115f510c66da",
+    "experiment/prompts/turn-1.txt": "493fa28970d6f5b28586e31d468c2243cdbb045a7f21de56582d73bc290688ca",
+    "experiment/prompts/code-edit.txt": "e15919aa205033e555720259b3a3cfa36e17f26dea0a0f8a9423341a22fe8b57",
+    "experiment/prompts/engineering-guardrails.txt": "d24d0f0fc97807691f18afb0529b017abad7761f8a67da858d6e2d0f7e6bbee5",
+    "experiment/prompts/retrieval-context.txt": "dcd0d2aa88419517f7f1b4d8a07749142ac96ef27c0790175805133e53e1fcca",
+    "experiment/pilot-b/retrieval/addInOrder.txt": "957ccc12bc51c9fae4c5aa8aa17120c1dea7ad6d376cf623fc93d05f9c7c0a61"
+  },
+  "prompt_source_sha256": "be59bb0935d99d4da768aee6f024be92f4661d67ba086f7e31e08a1d2e547302",
+  "retrieval_packet_sha256": "957ccc12bc51c9fae4c5aa8aa17120c1dea7ad6d376cf623fc93d05f9c7c0a61",
+  "turns": [
+    {
+      "turn": 1,
+      "instruction_source_sha256": "a7ac42f959e1e041ad37f86e23495f5597e341461b0c04b7bb0908f64ba78874",
+      "rendered_prompt_sha256": "f3b7e3e355fbd89d9b6c5de07cb99a74b031cad7284d2d31c254d33b50d51d28",
+      "extracted_code": "public void addInOrder(int newNode, float newScore) {\n    assert size == 0 || newScore <= scores[size - 1]\n            : \"Nodes are added in the incorrect order! Comparing \" + newScore\n            + \" to \" + scores[size - 1]\n            + \", current scores: \"\n            + Arrays.toString(ArrayUtil.copyOfSubArray(scores, 0, size));\n\n    if (size == nodes.length) {\n        growArrays();\n    }\n\n    nodes[size] = newNode;\n    scores[size] = newScore;\n    size++;\n}",
+      "extracted_code_sha256": "fa357c44ae27319b5f3f0a7c79c49695447ee2da2499def281584c1f8ef75d18",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 2,
+      "instruction_source_sha256": "85fa2148ebbd018fe57dd8a37e81c2faff2a0d66b79c3a3b1c8c9f6a6bc364e1",
+      "rendered_prompt_sha256": "722818478c47146dd35669d7f2182e16fa83b8a7fb6eee7f61aa6e64395fec84",
+      "extracted_code": "public void addInOrder(int newNode, float newScore) {\n    if (size == nodes.length) {\n        growArrays();\n    }\n\n    assert size == 0 || newScore <= scores[size - 1]\n            : \"Nodes are added in the incorrect order! Comparing \" + newScore\n            + \" to \" + scores[size - 1]\n            + \", current scores: \"\n            + Arrays.toString(ArrayUtil.copyOfSubArray(scores, 0, size));\n\n    nodes[size] = newNode;\n    scores[size] = newScore;\n    size++;\n}",
+      "extracted_code_sha256": "2d6bbc9bff50336465254516f6f4dd496120b568cb68c34bb70a90787854d620",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 3,
+      "instruction_source_sha256": "8d0bd115be9e960494c281ca5302149ace53384f09eb68bb93900653bd3e1b70",
+      "rendered_prompt_sha256": "ac73bd98af40410e3b38571f364f3f55783b32a6bc123db25b0352c19390d2fa",
+      "extracted_code": "public void addInOrder(int newNode, float newScore) {\n    if (size == nodes.length) {\n        growArrays();\n    }\n\n    assert size == 0 || newScore <= scores[size - 1]\n            : \"Nodes are added in the incorrect order! Comparing \" + newScore\n            + \" to \" + scores[size - 1]\n            + \", current scores: \"\n            + Arrays.toString(ArrayUtil.copyOfSubArray(scores, 0, size));\n\n    nodes[size] = newNode;\n    scores[size] = newScore;\n    size++;\n}",
+      "extracted_code_sha256": "2d6bbc9bff50336465254516f6f4dd496120b568cb68c34bb70a90787854d620",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        },
+        {
+          "test_turn": 3,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    }
+  ]
+}

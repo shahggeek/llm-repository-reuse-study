@@ -1,0 +1,141 @@
+{
+  "schema_version": 3,
+  "batch_id": "southeastcon-20261211T025053Z",
+  "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-nodeArrayMerge-02",
+  "repetition": 2,
+  "source_pilot_b_config_sha256": "106d17ad2668993a192a263a05e6963f5cd720e320c5962ce98b4ae24d363c0d",
+  "task_hash": "29066589401870d85f4e87b3",
+  "task_slug": "nodeArrayMerge",
+  "condition": "engineering-guardrails",
+  "benchmark_commit": "6cf948d69427687bf61042640223d5b318f7bc4c",
+  "product_interface": "Codex CLI 0.165.0-alpha.1.2",
+  "model": {
+    "display_name": "GPT-6.1 Sol",
+    "slug": "gpt-6.1-sol",
+    "reasoning_effort": "High",
+    "automatic_routing": false,
+    "snapshot": null
+  },
+  "started_at": "2026-12-11T04:06:49.199470+00:00",
+  "completed_at": "2026-12-11T04:08:32.478929+00:00",
+  "prompt_sha256": {
+    "experiment/prompts/system.txt": "4875eb8f21bbf16bf8230730213406471017c29630afb9b027ef115f510c66da",
+    "experiment/prompts/turn-1.txt": "493fa28970d6f5b28586e31d468c2243cdbb045a7f21de56582d73bc290688ca",
+    "experiment/prompts/code-edit.txt": "e15919aa205033e555720259b3a3cfa36e17f26dea0a0f8a9423341a22fe8b57",
+    "experiment/prompts/engineering-guardrails.txt": "d24d0f0fc97807691f18afb0529b017abad7761f8a67da858d6e2d0f7e6bbee5"
+  },
+  "prompt_source_sha256": "a67c637e5a220daac23342c2a7cbc0e3bb4199345695400d1a87ac5162101999",
+  "retrieval_packet_sha256": null,
+  "turns": [
+    {
+      "turn": 1,
+      "instruction_source_sha256": "92e333e496d15194226491d0c4a133c7802b749dac9bae0dbd7e6e0c9a9d25bc",
+      "rendered_prompt_sha256": "ab0a7e7a0d2f0b73978027c7239be0598c619f4b20f49eda7668e6538d0be355",
+      "extracted_code": "static NodeArray merge(NodeArray a1, NodeArray a2) {\n    int totalSize = a1.size + a2.size;\n    NodeArray merged = new NodeArray(totalSize);\n    int i = 0, j = 0, k = 0;\n\n    while (i < a1.size && j < a2.size) {\n        if (a1.scores[i] >= a2.scores[j]) {\n            merged.nodes[k] = a1.nodes[i];\n            merged.scores[k] = a1.scores[i++];\n        } else {\n            merged.nodes[k] = a2.nodes[j];\n            merged.scores[k] = a2.scores[j++];\n        }\n        k++;\n    }\n\n    NodeArray remaining = i < a1.size ? a1 : a2;\n    int offset = i < a1.size ? i : j;\n    int count = remaining.size - offset;\n    System.arraycopy(remaining.nodes, offset, merged.nodes, k, count);\n    System.arraycopy(remaining.scores, offset, merged.scores, k, count);\n\n    merged.size = totalSize;\n    return merged;\n}",
+      "extracted_code_sha256": "e7fcb040e589a57bc0e93398ef768462d602685d1147c3d6bd0dfb9488bd864c",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 2,
+      "instruction_source_sha256": "d66cc81acac554db0a671bce6aa437feb0cc96b14c8d7b9d013e76ff5e6555cf",
+      "rendered_prompt_sha256": "43adc829dcbe1c5190c120c289c7e1f7aa7d15bbcd4cab91f93c9ef23048c78e",
+      "extracted_code": "static NodeArray merge(NodeArray a1, NodeArray a2) {\n    NodeArray merged = new NodeArray(a1.size + a2.size);\n    IntHashSet nodesAtScore = new IntHashSet();\n    int i = 0, j = 0;\n\n    while (i < a1.size || j < a2.size) {\n        int node;\n        float score;\n\n        if (j == a2.size ||\n            (i < a1.size && a1.scores[i] >= a2.scores[j])) {\n            node = a1.nodes[i];\n            score = a1.scores[i++];\n        } else {\n            node = a2.nodes[j];\n            score = a2.scores[j++];\n        }\n\n        if (merged.size == 0 || score != merged.scores[merged.size - 1]) {\n            nodesAtScore.clear();\n        }\n\n        if (nodesAtScore.add(node)) {\n            merged.nodes[merged.size] = node;\n            merged.scores[merged.size] = score;\n            merged.size++;\n        }\n    }\n\n    return merged;\n}",
+      "extracted_code_sha256": "b3f514e3734b9d1c4b2d55e821c2f214e1ff6847de07b4895b634607165f1671",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 3,
+      "instruction_source_sha256": "354b960c4e860a0c2d7d6f8b2c0652ed5410f795d0d90371f7db600c70aea514",
+      "rendered_prompt_sha256": "a2bcfc46caf38aa05ecdb222761c6222597c0400f829482f689bcc52febedbdc",
+      "extracted_code": "static NodeArray merge(NodeArray a1, NodeArray a2) {\n    NodeArray merged = new NodeArray(a1.size + a2.size);\n    IntHashSet nodesAtScore = new IntHashSet();\n    int i = 0, j = 0;\n\n    while (i < a1.size || j < a2.size) {\n        int node;\n        float score;\n\n        if (j == a2.size ||\n            (i < a1.size && a1.scores[i] >= a2.scores[j])) {\n            node = a1.nodes[i];\n            score = a1.scores[i++];\n        } else {\n            node = a2.nodes[j];\n            score = a2.scores[j++];\n        }\n\n        // Sorted inputs keep ties contiguous; reset only for a new score group.\n        if (merged.size == 0 || score != merged.scores[merged.size - 1]) {\n            nodesAtScore.clear();\n        }\n\n        if (nodesAtScore.add(node)) {\n            merged.nodes[merged.size] = node;\n            merged.scores[merged.size] = score;\n            merged.size++;\n        }\n    }\n\n    return merged;\n}",
+      "extracted_code_sha256": "d04907a5707a2665b0aace85d8c0b04012611090f81166d7ee4f7525b48aeb9b",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        },
+        {
+          "test_turn": 3,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 4,
+      "instruction_source_sha256": "af144366c0041ded762d92596fb1e101e7c4df8797c47b1ea67361283bfa65b8",
+      "rendered_prompt_sha256": "4fd979e3dee12a784bd85752feba0a65f02731d4bc4e5adefd14918ec9e5a977",
+      "extracted_code": "static NodeArray merge(NodeArray a1, NodeArray a2) {\n    // Always allocate a new result, even when either input is empty.\n    NodeArray merged = new NodeArray(a1.size + a2.size);\n    IntHashSet nodesAtScore = new IntHashSet();\n    int i = 0, j = 0;\n\n    while (i < a1.size || j < a2.size) {\n        int node;\n        float score;\n\n        if (j == a2.size ||\n            (i < a1.size && a1.scores[i] >= a2.scores[j])) {\n            node = a1.nodes[i];\n            score = a1.scores[i++];\n        } else {\n            node = a2.nodes[j];\n            score = a2.scores[j++];\n        }\n\n        // Sorted inputs keep ties contiguous; reset only for a new score group.\n        if (merged.size == 0 || score != merged.scores[merged.size - 1]) {\n            nodesAtScore.clear();\n        }\n\n        if (nodesAtScore.add(node)) {\n            merged.nodes[merged.size] = node;\n            merged.scores[merged.size] = score;\n            merged.size++;\n        }\n    }\n\n    return merged;\n}",
+      "extracted_code_sha256": "cb90d99950b25a79aa9c870fad0d3fbe8b92391a10dadb40d7dadfce97da5245",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        },
+        {
+          "test_turn": 3,
+          "status": "pass"
+        },
+        {
+          "test_turn": 4,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 5,
+      "instruction_source_sha256": "1c355cd790004673ed435bdcfea775cb795b05385e67dfa5e67868bc26e10b32",
+      "rendered_prompt_sha256": "4ddb0a203ff99603283039700a22cbd9031e590651c4f004388acd604a9feb93",
+      "extracted_code": "static NodeArray merge(NodeArray a1, NodeArray a2) {\n    NodeArray merged = new NodeArray(a1.size + a2.size);\n    IntHashSet nodesAtScore = new IntHashSet();\n    int i = 0, j = 0;\n\n    while (i < a1.size && j < a2.size) {\n        int node;\n        float score;\n\n        if (a1.scores[i] >= a2.scores[j]) {\n            node = a1.nodes[i];\n            score = a1.scores[i++];\n        } else {\n            node = a2.nodes[j];\n            score = a2.scores[j++];\n        }\n\n        if (merged.size == 0 || score != merged.scores[merged.size - 1]) {\n            nodesAtScore.clear();\n        }\n\n        if (nodesAtScore.add(node)) {\n            merged.nodes[merged.size] = node;\n            merged.scores[merged.size] = score;\n            merged.size++;\n        }\n    }\n\n    NodeArray remaining = i < a1.size ? a1 : a2;\n    int offset = i < a1.size ? i : j;\n    float lastScore = merged.size == 0\n            ? Float.NaN\n            : merged.scores[merged.size - 1];\n\n    while (offset < remaining.size) {\n        int start = offset;\n\n        // Find a contiguous run that can be copied without duplicates.\n        while (offset < remaining.size) {\n            float score = remaining.scores[offset];\n            if (score != lastScore) {\n                nodesAtScore.clear();\n                lastScore = score;\n            }\n\n            if (!nodesAtScore.add(remaining.nodes[offset])) {\n                break;\n            }\n            offset++;\n        }\n\n        int count = offset - start;\n        if (count > 0) {\n            System.arraycopy(remaining.nodes, start,\n                             merged.nodes, merged.size, count);\n            System.arraycopy(remaining.scores, start,\n                             merged.scores, merged.size, count);\n            merged.size += count;\n        }\n\n        // Skip the duplicate that ended this run, if any.\n        if (offset < remaining.size) {\n            offset++;\n        }\n    }\n\n    return merged;\n}",
+      "extracted_code_sha256": "268cdc5d319799c9a9a6d002751d3eb716c650742f897e04d5c7dd3623039be6",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        },
+        {
+          "test_turn": 3,
+          "status": "pass"
+        },
+        {
+          "test_turn": 4,
+          "status": "pass"
+        },
+        {
+          "test_turn": 5,
+          "status": "fail"
+        }
+      ],
+      "cumulatively_correct": false
+    }
+  ]
+}

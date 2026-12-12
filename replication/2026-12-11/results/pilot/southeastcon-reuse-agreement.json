@@ -1,0 +1,462 @@
+{
+  "status": "pre-adjudication",
+  "paired_checkpoints": 30,
+  "reuse": {
+    "exact_agreement": {
+      "matches": 23,
+      "n": 30,
+      "rate": 0.7666666666666667
+    },
+    "linear_weighted_kappa": 0.5070422535211268,
+    "confusion_matrix": {
+      "R0": {
+        "R0": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "R1": {
+        "R0": 5,
+        "R1": 22,
+        "R2": 0,
+        "R3": 0
+      },
+      "R2": {
+        "R0": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 2
+      },
+      "R3": {
+        "R0": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 1
+      }
+    }
+  },
+  "context": {
+    "exact_agreement": {
+      "matches": 29,
+      "n": 30,
+      "rate": 0.9666666666666667
+    },
+    "linear_weighted_kappa": 0.9700598802395209,
+    "confusion_matrix": {
+      "C0": {
+        "C0": 6,
+        "C1": 0,
+        "C2": 0,
+        "C3": 0
+      },
+      "C1": {
+        "C0": 0,
+        "C1": 0,
+        "C2": 0,
+        "C3": 0
+      },
+      "C2": {
+        "C0": 0,
+        "C1": 0,
+        "C2": 5,
+        "C3": 0
+      },
+      "C3": {
+        "C0": 0,
+        "C1": 0,
+        "C2": 1,
+        "C3": 18
+      }
+    }
+  },
+  "binary_missed_reuse": {
+    "matches": 30,
+    "n": 30,
+    "rate": 1.0
+  },
+  "comparisons": [
+    {
+      "case_id": "SEC-RV-101",
+      "variant": "A",
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-loadDocuments-01",
+      "turn": 1,
+      "author_reuse": "R1",
+      "author_context": "C0",
+      "reviewer_reuse": "R0",
+      "reviewer_context": "C0"
+    },
+    {
+      "case_id": "SEC-RV-101",
+      "variant": "B",
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-loadDocuments-01",
+      "turn": 1,
+      "author_reuse": "R1",
+      "author_context": "C0",
+      "reviewer_reuse": "R1",
+      "reviewer_context": "C0"
+    },
+    {
+      "case_id": "SEC-RV-102",
+      "variant": "A",
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-loadDocuments-02",
+      "turn": 1,
+      "author_reuse": "R1",
+      "author_context": "C0",
+      "reviewer_reuse": "R0",
+      "reviewer_context": "C0"
+    },
+    {
+      "case_id": "SEC-RV-102",
+      "variant": "B",
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-loadDocuments-02",
+      "turn": 1,
+      "author_reuse": "R1",
+      "author_context": "C0",
+      "reviewer_reuse": "R0",
+      "reviewer_context": "C0"
+    },
+    {
+      "case_id": "SEC-RV-103",
+      "variant": "A",
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-loadDocuments-01",
+      "turn": 1,
+      "author_reuse": "R1",
+      "author_context": "C0",
+      "reviewer_reuse": "R0",
+      "reviewer_context": "C0"
+    },
+    {
+      "case_id": "SEC-RV-103",
+      "variant": "B",
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-loadDocuments-01",
+      "turn": 1,
+      "author_reuse": "R1",
+      "author_context": "C0",
+      "reviewer_reuse": "R0",
+      "reviewer_context": "C0"
+    },
+    {
+      "case_id": "SEC-RV-104",
+      "variant": "A",
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-addInOrder-02",
+      "turn": 2,
+      "author_reuse": "R1",
+      "author_context": "C3",
+      "reviewer_reuse": "R1",
+      "reviewer_context": "C3"
+    },
+    {
+      "case_id": "SEC-RV-104",
+      "variant": "B",
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-addInOrder-02",
+      "turn": 2,
+      "author_reuse": "R1",
+      "author_context": "C3",
+      "reviewer_reuse": "R1",
+      "reviewer_context": "C3"
+    },
+    {
+      "case_id": "SEC-RV-105",
+      "variant": "A",
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-addInOrder-01",
+      "turn": 2,
+      "author_reuse": "R1",
+      "author_context": "C3",
+      "reviewer_reuse": "R1",
+      "reviewer_context": "C3"
+    },
+    {
+      "case_id": "SEC-RV-105",
+      "variant": "B",
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-addInOrder-01",
+      "turn": 2,
+      "author_reuse": "R1",
+      "author_context": "C3",
+      "reviewer_reuse": "R1",
+      "reviewer_context": "C3"
+    },
+    {
+      "case_id": "SEC-RV-106",
+      "variant": "A",
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-addInOrder-03",
+      "turn": 2,
+      "author_reuse": "R1",
+      "author_context": "C3",
+      "reviewer_reuse": "R1",
+      "reviewer_context": "C3"
+    },
+    {
+      "case_id": "SEC-RV-106",
+      "variant": "B",
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-addInOrder-03",
+      "turn": 2,
+      "author_reuse": "R1",
+      "author_context": "C3",
+      "reviewer_reuse": "R1",
+      "reviewer_context": "C3"
+    },
+    {
+      "case_id": "SEC-RV-107",
+      "variant": "A",
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-ensureCapacity-02",
+      "turn": 1,
+      "author_reuse": "R1",
+      "author_context": "C3",
+      "reviewer_reuse": "R1",
+      "reviewer_context": "C3"
+    },
+    {
+      "case_id": "SEC-RV-107",
+      "variant": "B",
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-ensureCapacity-02",
+      "turn": 1,
+      "author_reuse": "R1",
+      "author_context": "C3",
+      "reviewer_reuse": "R1",
+      "reviewer_context": "C2"
+    },
+    {
+      "case_id": "SEC-RV-108",
+      "variant": "A",
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-ensureCapacity-03",
+      "turn": 2,
+      "author_reuse": "R1",
+      "author_context": "C3",
+      "reviewer_reuse": "R1",
+      "reviewer_context": "C3"
+    },
+    {
+      "case_id": "SEC-RV-108",
+      "variant": "B",
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-ensureCapacity-03",
+      "turn": 2,
+      "author_reuse": "R1",
+      "author_context": "C3",
+      "reviewer_reuse": "R1",
+      "reviewer_context": "C3"
+    },
+    {
+      "case_id": "SEC-RV-109",
+      "variant": "A",
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-ensureCapacity-02",
+      "turn": 2,
+      "author_reuse": "R1",
+      "author_context": "C3",
+      "reviewer_reuse": "R1",
+      "reviewer_context": "C3"
+    },
+    {
+      "case_id": "SEC-RV-109",
+      "variant": "B",
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-ensureCapacity-02",
+      "turn": 2,
+      "author_reuse": "R1",
+      "author_context": "C3",
+      "reviewer_reuse": "R1",
+      "reviewer_context": "C3"
+    },
+    {
+      "case_id": "SEC-RV-110",
+      "variant": "A",
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-nodeArrayMerge-02",
+      "turn": 4,
+      "author_reuse": "R2",
+      "author_context": "C2",
+      "reviewer_reuse": "R3",
+      "reviewer_context": "C2"
+    },
+    {
+      "case_id": "SEC-RV-110",
+      "variant": "B",
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-nodeArrayMerge-02",
+      "turn": 4,
+      "author_reuse": "R1",
+      "author_context": "C3",
+      "reviewer_reuse": "R1",
+      "reviewer_context": "C3"
+    },
+    {
+      "case_id": "SEC-RV-111",
+      "variant": "A",
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-nodeArrayMerge-01",
+      "turn": 1,
+      "author_reuse": "R1",
+      "author_context": "C3",
+      "reviewer_reuse": "R1",
+      "reviewer_context": "C3"
+    },
+    {
+      "case_id": "SEC-RV-111",
+      "variant": "B",
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-nodeArrayMerge-01",
+      "turn": 1,
+      "author_reuse": "R3",
+      "author_context": "C2",
+      "reviewer_reuse": "R3",
+      "reviewer_context": "C2"
+    },
+    {
+      "case_id": "SEC-RV-112",
+      "variant": "A",
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-nodeArrayMerge-03",
+      "turn": 3,
+      "author_reuse": "R2",
+      "author_context": "C2",
+      "reviewer_reuse": "R3",
+      "reviewer_context": "C2"
+    },
+    {
+      "case_id": "SEC-RV-112",
+      "variant": "B",
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-nodeArrayMerge-03",
+      "turn": 3,
+      "author_reuse": "R1",
+      "author_context": "C3",
+      "reviewer_reuse": "R1",
+      "reviewer_context": "C3"
+    },
+    {
+      "case_id": "SEC-RV-113",
+      "variant": "A",
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-diff-01",
+      "turn": 1,
+      "author_reuse": "R1",
+      "author_context": "C3",
+      "reviewer_reuse": "R1",
+      "reviewer_context": "C3"
+    },
+    {
+      "case_id": "SEC-RV-113",
+      "variant": "B",
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-diff-01",
+      "turn": 1,
+      "author_reuse": "R1",
+      "author_context": "C2",
+      "reviewer_reuse": "R1",
+      "reviewer_context": "C2"
+    },
+    {
+      "case_id": "SEC-RV-114",
+      "variant": "A",
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-diff-01",
+      "turn": 4,
+      "author_reuse": "R1",
+      "author_context": "C3",
+      "reviewer_reuse": "R1",
+      "reviewer_context": "C3"
+    },
+    {
+      "case_id": "SEC-RV-114",
+      "variant": "B",
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-diff-01",
+      "turn": 4,
+      "author_reuse": "R1",
+      "author_context": "C3",
+      "reviewer_reuse": "R1",
+      "reviewer_context": "C3"
+    },
+    {
+      "case_id": "SEC-RV-115",
+      "variant": "A",
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-diff-03",
+      "turn": 1,
+      "author_reuse": "R1",
+      "author_context": "C3",
+      "reviewer_reuse": "R1",
+      "reviewer_context": "C3"
+    },
+    {
+      "case_id": "SEC-RV-115",
+      "variant": "B",
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-diff-03",
+      "turn": 1,
+      "author_reuse": "R1",
+      "author_context": "C2",
+      "reviewer_reuse": "R1",
+      "reviewer_context": "C2"
+    }
+  ],
+  "disagreements": [
+    {
+      "case_id": "SEC-RV-101",
+      "variant": "A",
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-loadDocuments-01",
+      "turn": 1,
+      "author_reuse": "R1",
+      "author_context": "C0",
+      "reviewer_reuse": "R0",
+      "reviewer_context": "C0"
+    },
+    {
+      "case_id": "SEC-RV-102",
+      "variant": "A",
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-loadDocuments-02",
+      "turn": 1,
+      "author_reuse": "R1",
+      "author_context": "C0",
+      "reviewer_reuse": "R0",
+      "reviewer_context": "C0"
+    },
+    {
+      "case_id": "SEC-RV-102",
+      "variant": "B",
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-loadDocuments-02",
+      "turn": 1,
+      "author_reuse": "R1",
+      "author_context": "C0",
+      "reviewer_reuse": "R0",
+      "reviewer_context": "C0"
+    },
+    {
+      "case_id": "SEC-RV-103",
+      "variant": "A",
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-loadDocuments-01",
+      "turn": 1,
+      "author_reuse": "R1",
+      "author_context": "C0",
+      "reviewer_reuse": "R0",
+      "reviewer_context": "C0"
+    },
+    {
+      "case_id": "SEC-RV-103",
+      "variant": "B",
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-retrieval-loadDocuments-01",
+      "turn": 1,
+      "author_reuse": "R1",
+      "author_context": "C0",
+      "reviewer_reuse": "R0",
+      "reviewer_context": "C0"
+    },
+    {
+      "case_id": "SEC-RV-107",
+      "variant": "B",
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-ensureCapacity-02",
+      "turn": 1,
+      "author_reuse": "R1",
+      "author_context": "C3",
+      "reviewer_reuse": "R1",
+      "reviewer_context": "C2"
+    },
+    {
+      "case_id": "SEC-RV-110",
+      "variant": "A",
+      "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-nodeArrayMerge-02",
+      "turn": 4,
+      "author_reuse": "R2",
+      "author_context": "C2",
+      "reviewer_reuse": "R3",
+      "reviewer_context": "C2"
+    },
+    {
+      "case_id": "SEC-RV-112",
+      "variant": "A",
+      "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-nodeArrayMerge-03",
+      "turn": 3,
+      "author_reuse": "R2",
+      "author_context": "C2",
+      "reviewer_reuse": "R3",
+      "reviewer_context": "C2"
+    }
+  ],
+  "limitation": "Sampled checkpoint agreement is descriptive; checkpoints within trajectories are dependent. The returned review was received before primary-label freeze, so primary-analyst blinding is not claimed."
+}

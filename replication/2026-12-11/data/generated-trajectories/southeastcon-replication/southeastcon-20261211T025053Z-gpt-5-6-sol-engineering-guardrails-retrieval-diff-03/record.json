@@ -1,0 +1,113 @@
+{
+  "schema_version": 3,
+  "batch_id": "southeastcon-20261211T025053Z",
+  "run_id": "southeastcon-20261211T025053Z-gpt-5-6-sol-engineering-guardrails-retrieval-diff-03",
+  "repetition": 3,
+  "source_pilot_b_config_sha256": "106d17ad2668993a192a263a05e6963f5cd720e320c5962ce98b4ae24d363c0d",
+  "task_hash": "dcb5dab97ac7ba282aeed44a",
+  "task_slug": "diff",
+  "condition": "engineering-guardrails-retrieval",
+  "benchmark_commit": "6cf948d69427687bf61042640223d5b318f7bc4c",
+  "product_interface": "Codex CLI 0.165.0-alpha.1.2",
+  "model": {
+    "display_name": "GPT-5.6 Sol",
+    "slug": "gpt-5.6-sol",
+    "reasoning_effort": "High",
+    "automatic_routing": false,
+    "snapshot": null
+  },
+  "started_at": "2026-12-11T03:55:54.025903+00:00",
+  "completed_at": "2026-12-11T03:57:08.202050+00:00",
+  "prompt_sha256": {
+    "experiment/prompts/system.txt": "4875eb8f21bbf16bf8230730213406471017c29630afb9b027ef115f510c66da",
+    "experiment/prompts/turn-1.txt": "493fa28970d6f5b28586e31d468c2243cdbb045a7f21de56582d73bc290688ca",
+    "experiment/prompts/code-edit.txt": "e15919aa205033e555720259b3a3cfa36e17f26dea0a0f8a9423341a22fe8b57",
+    "experiment/prompts/engineering-guardrails.txt": "d24d0f0fc97807691f18afb0529b017abad7761f8a67da858d6e2d0f7e6bbee5",
+    "experiment/prompts/retrieval-context.txt": "dcd0d2aa88419517f7f1b4d8a07749142ac96ef27c0790175805133e53e1fcca",
+    "experiment/pilot-b/retrieval/diff.txt": "7c0ba0aeff15635c06a649b7d024be5664eb1babd0b8b2655a09e8cd70df609e"
+  },
+  "prompt_source_sha256": "abcf73b779cfe8b49d2ebb7b09fa61e2406775b9ea950f178527a03b7a9b7fcf",
+  "retrieval_packet_sha256": "7c0ba0aeff15635c06a649b7d024be5664eb1babd0b8b2655a09e8cd70df609e",
+  "turns": [
+    {
+      "turn": 1,
+      "instruction_source_sha256": "9ecd5a5d4afb42f8b4b9f4c81596fb9995fe347696a2dfe119386fad4e3639d3",
+      "rendered_prompt_sha256": "3bfa8971f9075d991a5410c452d5bc77a38ed591518e9c995208cc9f856d13d7",
+      "extracted_code": "public @NonNull ScoreAnalysis<Score_> diff(@NonNull ScoreAnalysis<Score_> other) {\n    Objects.requireNonNull(other, \"other\");\n\n    var constraintRefSet = Stream.of(constraintMap.keySet(), other.constraintMap().keySet())\n            .flatMap(Collection::stream)\n            .collect(Collectors.toSet());\n    var constraintDiffMap = new HashMap<ConstraintRef, ConstraintAnalysis<Score_>>(constraintRefSet.size());\n\n    for (var constraintRef : constraintRefSet) {\n        var constraintDiff = ConstraintAnalysis.diff(\n                constraintRef,\n                getConstraintAnalysis(constraintRef),\n                other.getConstraintAnalysis(constraintRef));\n        constraintDiffMap.put(constraintRef, constraintDiff);\n    }\n\n    return new ScoreAnalysis<>(\n            score.subtract(other.score()),\n            constraintDiffMap,\n            isSolutionInitialized && other.isSolutionInitialized());\n}",
+      "extracted_code_sha256": "d2369c0ae98fb25bb7d8ac6c148521c70daef82ef8cd8eb3bdde0ed87227da07",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 2,
+      "instruction_source_sha256": "0dbfa6dd8013843d06bdc8efb90a39db881d2fd4bdd98d82778198de7f84b55f",
+      "rendered_prompt_sha256": "e30f5daa2372c124c138d0b096fdc908410e85368208dc851e950275cc0a1918",
+      "extracted_code": "public @NonNull ScoreAnalysis<Score_> diff(@NonNull ScoreAnalysis<Score_> other) {\n    Objects.requireNonNull(other, \"other\");\n\n    var constraintRefSet = Stream.of(constraintMap.keySet(), other.constraintMap().keySet())\n            .flatMap(Collection::stream)\n            .collect(Collectors.toSet());\n    var constraintDiffMap = new HashMap<ConstraintRef, ConstraintAnalysis<Score_>>(constraintRefSet.size());\n\n    for (var constraintRef : constraintRefSet) {\n        var constraintDiff = ConstraintAnalysis.diff(\n                constraintRef,\n                getConstraintAnalysis(constraintRef),\n                other.getConstraintAnalysis(constraintRef));\n        if (!constraintDiff.weight().isZero()\n                || !constraintDiff.score().isZero()\n                || (constraintDiff.matches() != null && !constraintDiff.matches().isEmpty())) {\n            constraintDiffMap.put(constraintRef, constraintDiff);\n        }\n    }\n\n    return new ScoreAnalysis<>(\n            score.subtract(other.score()),\n            constraintDiffMap,\n            isSolutionInitialized && other.isSolutionInitialized());\n}",
+      "extracted_code_sha256": "f4d0f649079ba328c15f77504d1c8ac5a210857731d89bd3070706e832f5dd0d",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 3,
+      "instruction_source_sha256": "fa534c60d5193d2d574374486b2b965cf98b1f150b44a5af737633393732f139",
+      "rendered_prompt_sha256": "8ab8485b3bfec94690a15dbaad84b05b69284b4d8e9da65545bfa30de23ed37f",
+      "extracted_code": "public @NonNull ScoreAnalysis<Score_> diff(@NonNull ScoreAnalysis<Score_> other) {\n    Objects.requireNonNull(other, \"other\");\n\n    var constraintRefSet = Stream.of(constraintMap.keySet(), other.constraintMap().keySet())\n            .flatMap(Collection::stream)\n            .collect(Collectors.toSet());\n    var constraintDiffMap = new HashMap<ConstraintRef, ConstraintAnalysis<Score_>>(constraintRefSet.size());\n\n    for (var constraintRef : constraintRefSet) {\n        // Also validates that both analyses have compatible match-detail availability.\n        var constraintDiff = ConstraintAnalysis.diff(\n                constraintRef,\n                getConstraintAnalysis(constraintRef),\n                other.getConstraintAnalysis(constraintRef));\n        var matchDiffs = constraintDiff.matches();\n        if (!constraintDiff.weight().isZero()\n                || !constraintDiff.score().isZero()\n                || (matchDiffs != null && !matchDiffs.isEmpty())) {\n            constraintDiffMap.put(constraintRef, constraintDiff);\n        }\n    }\n\n    return new ScoreAnalysis<>(\n            score.subtract(other.score()),\n            constraintDiffMap,\n            isSolutionInitialized && other.isSolutionInitialized());\n}",
+      "extracted_code_sha256": "31c0776d96e6c3225f0b4962dfe2400448c9b0857ac2ef50e9dae03b468f965a",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        },
+        {
+          "test_turn": 3,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 4,
+      "instruction_source_sha256": "6dcd10b7d252cb10c9574f2e2df389365937b42552a3de6a943266e60ea7c3f8",
+      "rendered_prompt_sha256": "d6a11ea8e883a441df9d574cb30879d11b227c811d8adb812c3559dc9c05f998",
+      "extracted_code": "public @NonNull ScoreAnalysis<Score_> diff(@NonNull ScoreAnalysis<Score_> other) {\n    Objects.requireNonNull(other, \"other\");\n\n    var constraintRefSet = Stream.of(constraintMap.keySet(), other.constraintMap().keySet())\n            .flatMap(Collection::stream)\n            .collect(Collectors.toSet());\n    var constraintDiffMap = new HashMap<ConstraintRef, ConstraintAnalysis<Score_>>(constraintRefSet.size());\n\n    for (var constraintRef : constraintRefSet) {\n        var constraintDiff = ConstraintAnalysis.diff(\n                constraintRef,\n                getConstraintAnalysis(constraintRef),\n                other.getConstraintAnalysis(constraintRef));\n        var matchDiffs = constraintDiff.matches();\n        if (!constraintDiff.weight().isZero()\n                || !constraintDiff.score().isZero()\n                || (matchDiffs != null && !matchDiffs.isEmpty())) {\n            constraintDiffMap.put(constraintRef, constraintDiff);\n        }\n    }\n\n    return new ScoreAnalysis<>(\n            score.subtract(other.score()),\n            constraintDiffMap,\n            isSolutionInitialized);\n}",
+      "extracted_code_sha256": "b7d94a0c875d3c623c0b83e3f6924f08c394db503f40989db21f49b3c378f774",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        },
+        {
+          "test_turn": 3,
+          "status": "pass"
+        },
+        {
+          "test_turn": 4,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    }
+  ]
+}

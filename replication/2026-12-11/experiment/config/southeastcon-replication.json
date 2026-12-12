@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "status": "southeastcon-replication-frozen",
+  "batch_id": "southeastcon-20261211T025053Z",
+  "frozen_at": "2026-12-11T02:50:53Z",
+  "model_availability_amendment": {
+    "amended_at": "2026-12-11T03:25:34Z",
+    "reason": "The ChatGPT-backed Codex CLI rejected gpt-6.2-sol as unsupported before returning any response from that model.",
+    "original_second_model": "gpt-6.2-sol",
+    "replacement_second_model": "gpt-6.1-sol",
+    "selection_basis": "The replacement was listed as available in the same CLI model cache and was fixed before any second-model output existed. No prompt, task, condition, repetition, or analysis choice changed."
+  },
+  "study_role": "balanced multi-model replication of the Pilot B retrieval increment",
+  "source_pilot_b_config": {
+    "path": "experiment/config/pilot-b.json",
+    "sha256": "106d17ad2668993a192a263a05e6963f5cd720e320c5962ce98b4ae24d363c0d"
+  },
+  "benchmark_commit": "6cf948d69427687bf61042640223d5b318f7bc4c",
+  "models": [
+    {
+      "display_name": "GPT-5.6 Sol",
+      "slug": "gpt-5.6-sol",
+      "reasoning_effort": "High",
+      "automatic_routing": false
+    },
+    {
+      "display_name": "GPT-6.1 Sol",
+      "slug": "gpt-6.1-sol",
+      "reasoning_effort": "High",
+      "automatic_routing": false
+    }
+  ],
+  "conditions": [
+    "engineering-guardrails",
+    "engineering-guardrails-retrieval"
+  ],
+  "repetitions_per_model_task_condition": 3,
+  "planned_trajectories": 72,
+  "execution": {
+    "product_interface": "Codex CLI 0.165.0-alpha.1.2",
+    "sandbox": "read-only empty working directory",
+    "web_search": "disabled",
+    "fresh_session_per_trajectory": true,
+    "test_feedback_to_model": false,
+    "retries_after_model_contact": 0
+  },
+  "analysis": {
+    "primary_unit": "trajectory",
+    "turns_within_trajectory": "dependent",
+    "report_by": [
+      "model",
+      "task",
+      "condition"
+    ],
+    "checkpoint_independence_assumed": false
+  }
+}

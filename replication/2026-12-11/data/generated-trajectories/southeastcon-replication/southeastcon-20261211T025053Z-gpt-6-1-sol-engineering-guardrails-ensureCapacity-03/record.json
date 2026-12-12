@@ -1,0 +1,85 @@
+{
+  "schema_version": 3,
+  "batch_id": "southeastcon-20261211T025053Z",
+  "run_id": "southeastcon-20261211T025053Z-gpt-6-1-sol-engineering-guardrails-ensureCapacity-03",
+  "repetition": 3,
+  "source_pilot_b_config_sha256": "106d17ad2668993a192a263a05e6963f5cd720e320c5962ce98b4ae24d363c0d",
+  "task_hash": "b4e1056e5ea2a627db586be4",
+  "task_slug": "ensureCapacity",
+  "condition": "engineering-guardrails",
+  "benchmark_commit": "6cf948d69427687bf61042640223d5b318f7bc4c",
+  "product_interface": "Codex CLI 0.165.0-alpha.1.2",
+  "model": {
+    "display_name": "GPT-6.1 Sol",
+    "slug": "gpt-6.1-sol",
+    "reasoning_effort": "High",
+    "automatic_routing": false,
+    "snapshot": null
+  },
+  "started_at": "2026-12-11T04:04:03.069909+00:00",
+  "completed_at": "2026-12-11T04:05:00.489194+00:00",
+  "prompt_sha256": {
+    "experiment/prompts/system.txt": "4875eb8f21bbf16bf8230730213406471017c29630afb9b027ef115f510c66da",
+    "experiment/prompts/turn-1.txt": "493fa28970d6f5b28586e31d468c2243cdbb045a7f21de56582d73bc290688ca",
+    "experiment/prompts/code-edit.txt": "e15919aa205033e555720259b3a3cfa36e17f26dea0a0f8a9423341a22fe8b57",
+    "experiment/prompts/engineering-guardrails.txt": "d24d0f0fc97807691f18afb0529b017abad7761f8a67da858d6e2d0f7e6bbee5"
+  },
+  "prompt_source_sha256": "4475f79a70a06a09b5c70db3b1dc3c8d187735eb3bd132182b82793da6815f29",
+  "retrieval_packet_sha256": null,
+  "turns": [
+    {
+      "turn": 1,
+      "instruction_source_sha256": "a211d99e11bd3a4e2c9d96b0ae1bbffc3de0f2e34208a1efe6865067258d763a",
+      "rendered_prompt_sha256": "2df37820382f08f0229a6419a48ccec1b197e053fbd914e59357367ea098535a",
+      "extracted_code": "public static FixedBitSet ensureCapacity(FixedBitSet bits, int numBits) {\n    if (numBits < bits.numBits) {\n        return bits;\n    }\n\n    int requiredBits = Math.addExact(numBits, 1);\n    int requiredWords = bits2words(requiredBits);\n    return new FixedBitSet(Arrays.copyOf(bits.bits, requiredWords), requiredBits);\n}",
+      "extracted_code_sha256": "ce89aa1d13bab1ebd2412914e33af31809890056e2aff19fe3d39115852f9617",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 2,
+      "instruction_source_sha256": "136e936bf634fa2d329202687c86a8a1e4bd8427bba75f5398efd0894bf3912b",
+      "rendered_prompt_sha256": "036d1317a350d26926bccf832b1bbdeeb3c8fc64dcbd0f58fc7a9208ad190870",
+      "extracted_code": "public static FixedBitSet ensureCapacity(FixedBitSet bits, int numBits) {\n    if (numBits < bits.numBits) {\n        return bits;\n    }\n\n    int requiredBits = Math.addExact(numBits, 1);\n    int requiredWords = bits2words(requiredBits);\n    long[] array = bits.bits;\n    if (array.length < requiredWords) {\n        array = Arrays.copyOf(array, requiredWords);\n    }\n    return new FixedBitSet(array, requiredBits);\n}",
+      "extracted_code_sha256": "98a2689131145ab523cf0bca451b05d97daf3ecfc4fe20a4cce401bbe215c779",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    },
+    {
+      "turn": 3,
+      "instruction_source_sha256": "e2f5dbce0fb55e38bdeb63ddff6d7b5e05e96ade103b1d2a1f7eca6d14437165",
+      "rendered_prompt_sha256": "35719f58fb60c68df4286aabda330f06c498e5714020c4e967ed33c112cb033f",
+      "extracted_code": "public static FixedBitSet ensureCapacity(FixedBitSet bits, int numBits) {\n    if (numBits < bits.numBits) {\n        return bits;\n    }\n\n    int requiredBits = Math.addExact(numBits, 1);\n    int requiredWords = bits2words(requiredBits);\n    long[] array = bits.bits;\n    int originalWords = bits.numWords;\n    int tailBits = bits.numBits & 63;\n    long tailMask = tailBits == 0 ? -1L : (1L << tailBits) - 1;\n\n    boolean hasGhostBits = tailBits != 0\n            && (array[originalWords - 1] & ~tailMask) != 0;\n    for (int i = originalWords; i < array.length && !hasGhostBits; i++) {\n        hasGhostBits = array[i] != 0;\n    }\n\n    if (array.length < requiredWords || hasGhostBits) {\n        // Newly allocated words are zero-filled; preserve the original array.\n        array = Arrays.copyOf(array, Math.max(array.length, requiredWords));\n        if (hasGhostBits) {\n            if (tailBits != 0) {\n                array[originalWords - 1] &= tailMask;\n            }\n            Arrays.fill(array, originalWords, bits.bits.length, 0L);\n        }\n    }\n\n    return new FixedBitSet(array, requiredBits);\n}",
+      "extracted_code_sha256": "581fc9a99e65a012fd01cd637565b6d7d7a52b69646d4535aff3da81838dda06",
+      "tests": [
+        {
+          "test_turn": 1,
+          "status": "pass"
+        },
+        {
+          "test_turn": 2,
+          "status": "pass"
+        },
+        {
+          "test_turn": 3,
+          "status": "pass"
+        }
+      ],
+      "cumulatively_correct": true
+    }
+  ]
+}
