@@ -45,6 +45,7 @@ INCLUDE_FILES = (
     "docs/pilot-protocol.md",
     "docs/practitioner-ethics-record.md",
     "docs/prompt-context-audit.md",
+    "docs/public-release-history.md",
 )
 
 INCLUDE_ROOTS = (
@@ -619,6 +620,12 @@ def main() -> int:
         print(json.dumps({"status": "valid", "experiment_counts": counts}, indent=2))
         return 0
 
+    if (ROOT / "replication/2026-12-11/MANIFEST.json").is_file():
+        raise RuntimeError(
+            "The legacy archive builder covers only the exploratory collection. "
+            "Use public snapshot 69604769fe2142876fa08e3aa737e704f91f1c4a "
+            "to rebuild that archive, or make evidence-check to verify both collections."
+        )
     source_commit = require_clean_tree()
     entries = collect_entries()
     reject_private_or_secret_content(entries)

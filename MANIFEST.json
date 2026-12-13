@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "package_id": "saner-2027-public-evidence-candidate-2026-10-05",
-  "status": "privacy-filtered-public-evidence-candidate",
+  "status": "published-exploratory-evidence-with-current-public-tooling",
   "built_on": "2026-10-05",
   "source_repository": "private-working-repository",
   "source_commit": "4edede84445c9b2a9013303ade9a4a561b6c9a44",
@@ -395,7 +395,8 @@
     "archive_format": "deterministic tar.gz",
     "tar_entry_mtime": 0,
     "tar_uid_gid": 0,
-    "gzip_mtime": 0
+    "gzip_mtime": 0,
+    "current_repository_command": "make evidence-check"
   },
   "scope": {
     "included": [
@@ -420,19 +421,37 @@
       "Provider session identifiers are replaced by deterministic public pseudonyms.",
       "Some source evidence is Git-ignored in the private working repository; this manifest binds the exact packaged bytes.",
       "Functional retesting requires the separately obtained pinned SR-Eval commit and container environment.",
-      "The repository license applies only to study-authored material as defined in LICENSE_SCOPE.md."
+      "The repository license applies only to study-authored material as defined in LICENSE_SCOPE.md.",
+      "Current public version is pinned by Git commit; no DOI or permanent archive deposit is asserted."
     ]
   },
-  "release_blockers": [
-    "Upload the verified archive to a stable repository and add its DOI to the manuscript."
-  ],
-  "file_count": 790,
-  "total_uncompressed_bytes": 3988387,
+  "release_blockers": [],
+  "file_count": 794,
+  "total_uncompressed_bytes": 4006049,
   "files": [
     {
+      "path": ".github/workflows/verify.yml",
+      "bytes": 522,
+      "sha256": "f5a9b3acc971e87ee51f35022efefc9594219b3222c953e9149eb5399c47dd4e",
+      "prior_public_sha256": "38f3062328182e4c8f3534c4acbb833b8d36ca906c378431788c1da017839d20",
+      "release_transformation": "Documentation or public verification update (2026-12-13). Previous bytes remain in the cited public snapshot."
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 612,
+      "sha256": "ceead7ce683f1ca98732304be521891744597e37aa7109841bbee4392138772b"
+    },
+    {
       "path": "CITATION.cff",
-      "bytes": 597,
-      "sha256": "c6e2566814811c9f3b779c2e2df555d09f52e318251d0293c0b1e0bbd472fd38"
+      "bytes": 716,
+      "sha256": "6227bbf1c9f732d7cc68cfdee4618b4e81a8a691b76f9603aff41f85bb0d1c0e",
+      "prior_public_sha256": "c6e2566814811c9f3b779c2e2df555d09f52e318251d0293c0b1e0bbd472fd38",
+      "release_transformation": "Documentation or public verification update (2026-12-13). Previous bytes remain in the cited public snapshot."
+    },
+    {
+      "path": "EVIDENCE_PACKAGE_README.md",
+      "bytes": 1736,
+      "sha256": "2a26a06a6b158274052aeeb0fcb0017faad8c88c76a49de1608503420bb001c7"
     },
     {
       "path": "LICENSE",
@@ -445,9 +464,23 @@
       "sha256": "22d62e2c09c9d9285cbb1ffecbc91e4401710b27fecf1526e9c6477c1fc5296b"
     },
     {
+      "path": "Makefile",
+      "bytes": 1024,
+      "sha256": "b82461228ef6c65e393022a790b872b910196db095f2a9a6105af31c204549b5",
+      "prior_public_sha256": "d250d02ef0c19ec5b32c538bae4a0627ed7f6f0da6587dc1075b4159c508f9bd",
+      "release_transformation": "Documentation or public verification update (2026-12-13). Previous bytes remain in the cited public snapshot."
+    },
+    {
       "path": "NOTICE",
       "bytes": 476,
       "sha256": "f609f24bcbe11cd3a527f8ce44c837aeb35e7b9fd2e3eafc6f664964f60399d8"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6968,
+      "sha256": "d9ae500f0436a6fe2f653c99cfe783741ae0fd3dbd4b6774649e2f47408289c9",
+      "prior_public_sha256": "a7c8d91c014fd4726a4aff129a17b42edda61c6821aef33faaa4f1af29419bd8",
+      "release_transformation": "Documentation or public verification update (2026-12-13). Previous bytes remain in the cited public snapshot."
     },
     {
       "path": "THIRD_PARTY_LICENSES.md",
@@ -525,29 +558,11 @@
       "sha256": "498636aa0b975e2bc960ea267d97eabde86e54f2acbebcebcd372f2ef5dcbfcb"
     },
     {
-      "path": ".gitignore",
-      "bytes": 612,
-      "sha256": "ceead7ce683f1ca98732304be521891744597e37aa7109841bbee4392138772b"
-    },
-    {
-      "path": "Makefile",
-      "bytes": 894,
-      "sha256": "d250d02ef0c19ec5b32c538bae4a0627ed7f6f0da6587dc1075b4159c508f9bd"
-    },
-    {
-      "path": "README.md",
-      "bytes": 4541,
-      "sha256": "a7c8d91c014fd4726a4aff129a17b42edda61c6821aef33faaa4f1af29419bd8"
-    },
-    {
-      "path": ".github/workflows/verify.yml",
-      "bytes": 503,
-      "sha256": "38f3062328182e4c8f3534c4acbb833b8d36ca906c378431788c1da017839d20"
-    },
-    {
       "path": "artifacts/SUBMISSION_ARTIFACT_README.md",
-      "bytes": 4934,
-      "sha256": "a24895343af218fab76b4cff9fc1c941f3e424fb30ac2b8510682dd703d079f7"
+      "bytes": 5672,
+      "sha256": "e5b5945f4ae0076927d32b813e8a302ff2f620b5cd2824d87729b5992e5fe817",
+      "prior_public_sha256": "a24895343af218fab76b4cff9fc1c941f3e424fb30ac2b8510682dd703d079f7",
+      "release_transformation": "Documentation or public verification update (2026-12-13). Previous bytes remain in the cited public snapshot."
     },
     {
       "path": "data/generated-trajectories/README.md",
@@ -5520,13 +5535,17 @@
     },
     {
       "path": "docs/decisions.md",
-      "bytes": 36048,
-      "sha256": "0fa1105de980c2304d3b780d396d0683605195d124a54712ac3fcff29f6fb151"
+      "bytes": 36578,
+      "sha256": "289e794793762a335fde40e94a71b242c3a3b290377bb39d2aa973fb04a9f942",
+      "prior_public_sha256": "0fa1105de980c2304d3b780d396d0683605195d124a54712ac3fcff29f6fb151",
+      "release_transformation": "Documentation or public verification update (2026-12-13). Previous bytes remain in the cited public snapshot."
     },
     {
       "path": "docs/methodology.md",
-      "bytes": 8725,
-      "sha256": "4dc7fc81225d255a07c3232d26d4c0dc7195f4b4b4646f5cca63b489eeea3efe"
+      "bytes": 9630,
+      "sha256": "30c5a385e9b4a609c80f7ef1ebc9dee60c55113ef56e3bb0fe1b87633baa3059",
+      "prior_public_sha256": "4dc7fc81225d255a07c3232d26d4c0dc7195f4b4b4646f5cca63b489eeea3efe",
+      "release_transformation": "Documentation or public verification update (2026-12-13). Previous bytes remain in the cited public snapshot."
     },
     {
       "path": "docs/pilot-protocol.md",
@@ -5535,13 +5554,20 @@
     },
     {
       "path": "docs/practitioner-ethics-record.md",
-      "bytes": 6349,
-      "sha256": "2f01819f181d1ee7b01f7d17fd6dd2f462be4987a4a3029a077391d9bc29880c"
+      "bytes": 6763,
+      "sha256": "2191437cac4ee3a826bc4bf846cdf213ca7f46a9973880980c30a918c552b1f7",
+      "prior_public_sha256": "2f01819f181d1ee7b01f7d17fd6dd2f462be4987a4a3029a077391d9bc29880c",
+      "release_transformation": "Documentation or public verification update (2026-12-13). Previous bytes remain in the cited public snapshot."
     },
     {
       "path": "docs/prompt-context-audit.md",
       "bytes": 5251,
       "sha256": "6f3c9ec27dc025dbeddd1c32fe7f9de5baec9b98847bc3e4eae79338487c226d"
+    },
+    {
+      "path": "docs/public-release-history.md",
+      "bytes": 4293,
+      "sha256": "042749420bf2c72127d3a083207d5cc413b24123e91d8e59c71978def64b3e2d"
     },
     {
       "path": "environment/README.md",
@@ -5660,8 +5686,10 @@
     },
     {
       "path": "pyproject.toml",
-      "bytes": 559,
-      "sha256": "6e4030e1705dc4d8f42481f55fd3c221069cff5d4465bbb53e7c78e81a97107e"
+      "bytes": 588,
+      "sha256": "faeb3a731c8052a1ef4d27c85cf4f2edab502e8ae32ba4c4e03990606dab5936",
+      "prior_public_sha256": "6e4030e1705dc4d8f42481f55fd3c221069cff5d4465bbb53e7c78e81a97107e",
+      "release_transformation": "Documentation or public verification update (2026-12-13). Previous bytes remain in the cited public snapshot."
     },
     {
       "path": "results/pilot/README.md",
@@ -5910,8 +5938,10 @@
     },
     {
       "path": "scripts/build_submission_artifact.py",
-      "bytes": 24339,
-      "sha256": "9dc94621b3558776e0568546ccc9b3951e57743c38d658c92b92d4d96e86a3b4"
+      "bytes": 24729,
+      "sha256": "1aba55a163ae1896b84812d46736d3be62a626f5c625f58b0f0e11f36fef1ce2",
+      "prior_public_sha256": "9dc94621b3558776e0568546ccc9b3951e57743c38d658c92b92d4d96e86a3b4",
+      "release_transformation": "Documentation or public verification update (2026-12-13). Previous bytes remain in the cited public snapshot."
     },
     {
       "path": "scripts/calculate_pilot_b_reuse_agreement.py",
@@ -6017,6 +6047,11 @@
       "path": "scripts/summarize_reuse_full_review.py",
       "bytes": 9254,
       "sha256": "f640f264f93f143bb96f64a2c44d5c2dd771fb47aa3ed9a384f8b3e5c9583997"
+    },
+    {
+      "path": "scripts/verify_public_repository.py",
+      "bytes": 3760,
+      "sha256": "717ac8f0446f902d97b35c1b3e202540d4e824af59be1f15462bb72bb3081eac"
     },
     {
       "path": "tests/test_calculate_pilot_b_reuse_agreement.py",
@@ -6132,6 +6167,22 @@
       "path": "tests/test_summarize_pilot_c.py",
       "bytes": 1346,
       "sha256": "9098a3f155c7837f68077ef9cbb16f32f56934fafc5ae3b4315d5e6886f75113"
+    },
+    {
+      "path": "tests/test_verify_public_repository.py",
+      "bytes": 2172,
+      "sha256": "1d12b903c5ef7327c1fb06d5a96d50bb40c9034e76cf8f3ffc28479a07afcbf0"
     }
-  ]
+  ],
+  "manifest_updated_on": "2026-12-13",
+  "original_public_snapshot": "69604769fe2142876fa08e3aa737e704f91f1c4a",
+  "december_replication": {
+    "path": "replication/2026-12-11",
+    "manifest": "replication/2026-12-11/MANIFEST.json",
+    "public_snapshot": "6d2e327c70a13f0f44587963e529786ef0851de9",
+    "run_records": 72,
+    "checkpoints": 276,
+    "note": "Separate December collection; not included in historical experiment_counts or root file inventory."
+  },
+  "inventory_scope": "Tracked root paths excluding this manifest and the separately manifested December subtree. Original source_commit and built_on describe the historical archive; current edits have prior_public_sha256."
 }

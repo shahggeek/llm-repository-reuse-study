@@ -20,5 +20,6 @@ private-review-import = [
 
 [tool.study]
 python-tested = ["3.9", "3.12", "3.13"]
+ci-python = ["3.12", "3.13"]
 core-verification = "make check"
 full-evidence-verification = "make evidence-check"

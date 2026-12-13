@@ -633,3 +633,12 @@ institutional review or exemption determination was obtained before
 recruitment. State this directly in the paper; do not claim that the study was
 IRB-approved or IRB-exempt. Preserve a permanent ethics record and ask the
 SANER Industrial Track chairs whether additional disclosure is required.
+
+## 2026-12-13 — Public evidence navigation and verification audit
+
+The December replication is published separately from the exploratory evidence.
+The public release note at `docs/public-release-history.md` distinguishes the
+collections, explains filtered history and historical corrections, and clarifies
+that predeclared protocols were version-controlled rather than externally
+preregistered. Updated verification checks both released collections. No
+experimental records or classifications were changed by this maintenance.

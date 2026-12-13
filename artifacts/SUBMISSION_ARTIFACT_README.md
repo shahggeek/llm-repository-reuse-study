@@ -1,6 +1,9 @@
-# SANER 2027 reproducibility artifact
+# Historical exploratory evidence — reproduction guide
 
-This package preserves the public evidence for the repository-reuse pilot study. It
+This guide concerns the September–October exploratory evidence at public
+snapshot `69604769fe2142876fa08e3aa737e704f91f1c4a`. For the December
+experiment and current combined-repository verification, start with
+[the public overview](../README.md). The historical package
 covers Pilot A, the isolated Pilot A amendment, the Pilot B mechanism probe,
 the Pilot C boundary check, independent reuse review, and anonymous
 practitioner validation.
@@ -34,7 +37,9 @@ python3 scripts/pilot_b.py
 python3 scripts/pilot_c.py
 ```
 
-The archive's external `.sha256` file verifies the compressed package. The
+If a historical archive is built, its external `.sha256` file verifies the
+compressed package. For the current public Git repository, run
+`make evidence-check` from the root to verify both collections. The
 embedded `MANIFEST.json` records the size and SHA-256 digest of every packaged
 file. Tests that require the separately obtained SR-Eval checkout are reported
 as skipped in the self-contained package; after placing the pinned checkout at
@@ -62,17 +67,20 @@ to the public repository.
 
 ## Reproduce derived summaries
 
-The committed JSON and CSV files are the frozen paper-facing results. The main
-summary commands below regenerate those files byte-for-byte from the packaged
-evidence:
+The committed JSON and CSV files are the frozen paper-facing results. The primary historical summary commands below regenerate their outputs from
+the packaged evidence. Use a disposable copy to preserve the released files:
 
 ```bash
 python3 scripts/summarize_pilot_a.py
 python3 scripts/summarize_reuse_full_review.py
 python3 scripts/summarize_pilot_b.py
 python3 scripts/finalize_pilot_b_reuse.py
-python3 scripts/summarize_pilot_c.py
 ```
+
+Pilot C summary regeneration additionally requires SR-Eval checked out at its
+pinned revision under `.cache/SR-Eval`; without that checkout its validation
+stops before regenerating the summary. After obtaining it, run
+`python3 scripts/summarize_pilot_c.py`.
 
 Structural metrics use Tree-sitter Java and Lizard. Spreadsheet extraction uses
 the documented workbook tooling. Functional retesting requires Docker, the study's
@@ -109,6 +117,7 @@ redistributed.
 
 The Apache-2.0 license applies only to study-authored material as defined in
 `LICENSE_SCOPE.md`; see `THIRD_PARTY_LICENSES.md` for all exclusions and
-attribution. This remains a submission candidate until it is deposited at a
-stable public location. After deposit, add the permanent DOI to the
-manuscript's Data Availability section.
+attribution. The historical collection is publicly available at the specified immutable Git
+commit. The legacy archive-builder is retained for that historical release;
+its archive naming and metadata do not represent the current combined public
+repository. No DOI or permanent archive deposit is claimed.

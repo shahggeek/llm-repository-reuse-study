@@ -1,4 +1,14 @@
-# Methodology
+# Historical exploratory methodology
+
+This document describes the September–October exploratory study and preserves
+its original research questions and decisions. It is not the methodology of
+the December experiment. See the [December replication protocol](../replication/2026-12-11/docs/southeastcon-replication-protocol.md)
+and [public evidence overview](../README.md). In the December experiment, a
+trajectory (run) is the primary unit of analysis and checkpoints within a
+run are dependent. The December study asks whether correct code can miss
+reuse opportunities, how correctness and reuse differ with added API context,
+and how consistent the findings are across models, repetitions and reviewer
+assessments. The four exploratory questions below belong to the earlier study.
 
 ## Study objective
 
@@ -7,9 +17,10 @@ implements a sequence of progressively refined requirements. It treats
 functional correctness as an eligibility gate, not as evidence of structural
 quality.
 
-The unit of analysis is a `(trajectory, turn, condition, run)` checkpoint. A
-trajectory is one SR-Eval Java repository task. A checkpoint is the complete
-replacement method produced after a turn.
+The checkpoint is the observation unit in the original measurement tables.
+A trajectory is one run of an SR-Eval Java repository task. A checkpoint is the
+complete replacement method produced after a turn. Checkpoints are dependent
+within trajectories and are not independent experimental replicates.
 
 ## Research-question evolution
 
@@ -36,10 +47,10 @@ subsequent evolution steps?
 
 The frozen pilot decision was **NARROW**. Generic pooled structural overhead
 was weak, and the available runs were insufficient for a defensible downstream-
-effort analysis. The final paper therefore focuses on the stronger repository-
+effort analysis. The original exploratory paper therefore focuses on the stronger repository-
 reuse signal and adds the separately planned practitioner validation.
 
-### Final paper questions
+### Original exploratory paper questions
 
 **Paper RQ1 — Missed reuse and context.** Among functionally correct
 checkpoints, when does generated code miss repository-level reuse, and what

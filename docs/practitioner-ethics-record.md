@@ -1,6 +1,12 @@
 # Human-review ethics and consent record
 
-Status: paper-facing disclosure prepared; venue guidance pending.
+Historical record of the September–October review assessments. The original
+record was established on 2026-10-03 and updated on 2026-10-17. The December
+review is documented separately in the [replication evidence overview](../replication/2026-12-11/README.md),
+including consent and the blinding boundary. Any venue correspondence remains
+private; this historical record is not a claim of formal ethics approval.
+
+Original status: paper-facing disclosure prepared; venue guidance pending.
 
 Record date: 2026-10-03
 
@@ -19,8 +25,7 @@ institutional ethics-board review or exemption determination was obtained
 before recruitment. The author was not conducting the work through an
 institution that provided an applicable ethics-review body for this research.
 The paper must state this fact and must not describe the activity as IRB-
-approved or IRB-exempt. A venue-guidance inquiry is prepared in
-`docs/saner-industrial-ethics-inquiry-email.md`.
+approved or IRB-exempt. A historical venue-guidance inquiry was kept in the private research record.
 
 This record also covers the second blinded reuse reviewer who applied the
 author-directed reuse rubric to randomized implementation samples. The reviewer

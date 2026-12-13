@@ -1,17 +1,18 @@
 cff-version: 1.2.0
-message: "If you use this research artifact, please cite the accompanying paper and this repository."
+message: "If you use this research artifact, please cite this repository and the exact evidence snapshot used."
 title: "Repository-Reuse Study: Public Evidence"
 type: dataset
 authors:
   - family-names: Shah
     given-names: Gaurav V
     affiliation: Independent Researcher
-version: 0.1.0
-date-released: 2026-10-05
+version: 0.2.0
+date-released: 2026-12-13
+repository-code: https://github.com/shahggeek/llm-repository-reuse-study
 abstract: >-
-  Privacy- and license-filtered evidence for an exploratory study of
-  repository-level reuse in LLM-generated Java code under progressive
-  software evolution.
+  Privacy- and license-filtered public evidence for an exploratory study and
+  a separate repeated experiment on repository reuse in LLM-generated Java
+  code under progressive software evolution.
 keywords:
   - software evolution
   - code generation

@@ -1,7 +1,7 @@
 PYTHON ?= python3
 SR_EVAL_DIR ?= .cache/SR-Eval
 
-.PHONY: check evidence-check reconstruct-prompts summarize-pilot-a summarize-reuse-pilot-a summarize-pilot-b summarize-reuse-pilot-b summarize-pilot-c
+.PHONY: check evidence-check verify-published reconstruct-prompts summarize-pilot-a summarize-reuse-pilot-a summarize-pilot-b summarize-reuse-pilot-b summarize-pilot-c
 
 check:
 	$(PYTHON) -m unittest discover -s tests -v
@@ -11,6 +11,10 @@ check:
 
 evidence-check: check
 	$(PYTHON) scripts/build_submission_artifact.py --verify-inputs
+	$(PYTHON) scripts/verify_public_repository.py
+
+verify-published:
+	$(PYTHON) scripts/verify_public_repository.py
 
 reconstruct-prompts:
 	$(PYTHON) scripts/reconstruct_prompts.py --sr-eval "$(SR_EVAL_DIR)" --output reconstructed-prompts
