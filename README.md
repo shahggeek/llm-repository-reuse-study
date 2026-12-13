@@ -33,6 +33,10 @@ a trajectory (run). Successive checkpoints within a run are dependent.
   [reuse summary](replication/2026-12-11/results/pilot/southeastcon-reuse-final-summary.json),
   [agreement](replication/2026-12-11/results/pilot/southeastcon-reuse-agreement.json) and
   [repetition statistics](replication/2026-12-11/results/pilot/southeastcon-paper-repetition-statistics.json).
+- [Seeded reviewer sample verifier](replication/2026-12-11/scripts/verify_reviewer_sample.py)
+  and [score-provider diagnostic summary](replication/2026-12-11/results/pilot/southeastcon-score-provider-diagnostics.json)
+  provide additional public-safe checks; the latter is derived from archived
+  compiler diagnostics, not from a new execution.
 - [December manifest](replication/2026-12-11/MANIFEST.json) — file inventory and hashes.
 
 ### Historical evidence map
@@ -60,6 +64,8 @@ This runs the historical unit tests and protocol/inventory checks, verifies
 all published root-manifest entries against their actual bytes, and executes
 the December package verifier. The latter recomputes the functional totals,
 reuse and reviewer agreement, and repetition statistics from the curated records.
+It also reconstructs the selected review pairs and checks the diagnostic
+summary against the released code and first-turn test outcomes.
 
 For individual checks:
 

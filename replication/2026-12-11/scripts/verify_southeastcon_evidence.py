@@ -7,6 +7,7 @@ import math
 from pathlib import Path
 
 import summarize_southeastcon_paper as statistics
+from verify_reviewer_sample import verify as verify_reviewer_sample
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -28,6 +29,35 @@ def same_statistics(actual, expected):
         return len(actual) == len(expected) and all(
             same_statistics(a, b) for a, b in zip(actual, expected))
     return actual == expected
+
+
+def verify_score_provider_diagnostics(root=ROOT):
+    """Link the sanitized historical diagnosis to public code and test outcomes.
+
+    Compiler messages themselves remain private; this checks the derived rows,
+    not independently re-executed compiler diagnostics.
+    """
+    summary = json.loads((root / "results/pilot/southeastcon-score-provider-diagnostics.json").read_text())
+    records = summary["records"]
+    expected = {}
+    for path in (root / "data/generated-trajectories/southeastcon-replication").glob("*randomAccessScoreProvider*/record.json"):
+        record = json.loads(path.read_text())
+        first = record["turns"][0]
+        assert first["turn"] == 1 and len(first["tests"]) == 1
+        assert first["tests"][0] == {"test_turn": 1, "status": "fail"}
+        assert "SearchScoreProvider.exact(" in first["extracted_code"]
+        expected[record["run_id"]] = {
+            "run_id": record["run_id"], "model": record["model"]["slug"],
+            "condition": record["condition"], "repetition": record["repetition"],
+            "checkpoint": 1, "test_turn": 1, "status": "fail",
+            "diagnostic_class": "compilation", "compiler_marker": "cannot find symbol",
+            "unresolved_api_call": "SearchScoreProvider.exact",
+            "extracted_code_sha256": first["extracted_code_sha256"],
+        }
+    assert len(records) == len(expected) == 12
+    assert {r["run_id"]: r for r in records} == expected
+    assert summary["counts"] == {"first_turn_tests": 12, "failed": 12, "compilation": 12}
+    print("Verified 12 derived score-provider diagnostic rows against public generated code and first-turn failure records (compiler logs not rerun).")
 
 
 def main():
@@ -68,6 +98,8 @@ def main():
         expected = sum(abs(labels.index(p[k])-labels.index(q[w])) for p in pairs for q in pairs)/len(pairs)**2
         assert math.isclose(1-observed/expected, a[dim]["linear_weighted_kappa"])
     assert same_statistics(statistics.build(ROOT), load("results/pilot/southeastcon-paper-repetition-statistics.json")), "Repetition statistics mismatch"
+    verify_reviewer_sample(ROOT)
+    verify_score_provider_diagnostics(ROOT)
     print("Verified manifest, 72 run records, 276 checkpoint/test histories, 160 correct labels, 30 review comparisons and repetition statistics.")
 
 

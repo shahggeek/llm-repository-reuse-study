@@ -12,8 +12,11 @@ model-condition cell, so it remains in the functional results as an integration
 failure but contributes no reuse observation.
 
 The author will assign R0--R3 and C0--C3 labels to all 160 eligible checkpoints.
-The frozen population and blank fields are recorded in
-`results/pilot/southeastcon-reuse-primary-template.csv`.
+The frozen population and blank fields were recorded in
+`results/pilot/southeastcon-reuse-primary-template.csv` in the private
+research archive. The blank template is not redistributed. Reviewers can
+inspect the public eligible population in [the functional summary](../results/pilot/southeastcon-replication-functional-summary.json)
+and the [final reuse ratings](../results/pilot/southeastcon-reuse-final.json).
 
 ## Second-reviewer sample
 
@@ -29,10 +32,15 @@ The additional-pair allocation produces eight GPT-5.6 cases and seven GPT-6.1
 cases. Conditions are exactly balanced at 15 implementations each. Selection
 uses functional eligibility and seed `20261211`; it does not use reuse labels.
 
-The A/B order is also determined from the recorded seed. The concealed mapping
-is stored in `results/pilot/southeastcon-reuse-review-blind-key.json`. The
-reviewer package omits model, condition, repetition, run identity, and author
-labels.
+The A/B order is also determined from the recorded seed. The original
+concealed mapping (`results/pilot/southeastcon-reuse-review-blind-key.json`)
+and reviewer-facing materials remain in the private research archive. The
+released [agreement comparisons](../results/pilot/southeastcon-reuse-agreement.json)
+contain the recorded case-to-implementation assignments and pre-adjudication
+ratings. Run `python3 scripts/verify_reviewer_sample.py` from the replication
+folder to reconstruct the original sample and A/B assignments using functional
+eligibility alone. The original reviewer package omitted model, condition,
+repetition, run identity, and author labels.
 
 ## Blinding boundary
 

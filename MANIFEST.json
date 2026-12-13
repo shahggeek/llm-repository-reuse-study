@@ -426,8 +426,8 @@
     ]
   },
   "release_blockers": [],
-  "file_count": 794,
-  "total_uncompressed_bytes": 4007470,
+  "file_count": 795,
+  "total_uncompressed_bytes": 4010534,
   "files": [
     {
       "path": ".github/workflows/verify.yml",
@@ -477,10 +477,10 @@
     },
     {
       "path": "README.md",
-      "bytes": 7075,
-      "sha256": "fef09713daab9531e2161b43d4b3f3f90db220110b75b61c8edb5426d7e27017",
+      "bytes": 7558,
+      "sha256": "b2f25c0df32fcb5f6fd91dc9012be0949880b143ee4846e1dbc6c0edeeb9e750",
       "prior_public_sha256": "a7c8d91c014fd4726a4aff129a17b42edda61c6821aef33faaa4f1af29419bd8",
-      "release_transformation": "Public documentation or verifier compatibility maintenance (2026-12-13); the citation snapshot and experimental evidence are unchanged."
+      "release_transformation": "Public-only supplemental audit maintenance (2026-12-13); previous versions remain in the cited evidence snapshots."
     },
     {
       "path": "THIRD_PARTY_LICENSES.md",
@@ -5566,10 +5566,10 @@
     },
     {
       "path": "docs/public-release-history.md",
-      "bytes": 4718,
-      "sha256": "1d7d4e1750f2f20cb9c512e98190d26a7c0e612f4fa556b42efc6e3863d02c45",
+      "bytes": 5203,
+      "sha256": "17ce5ab1474449fd9d2e987e03fe3a48fc088a0f140c483087371048e6e3a5ab",
       "prior_public_sha256": "042749420bf2c72127d3a083207d5cc413b24123e91d8e59c71978def64b3e2d",
-      "release_transformation": "Public documentation or verifier compatibility maintenance (2026-12-13); the citation snapshot and experimental evidence are unchanged."
+      "release_transformation": "Public-only supplemental audit maintenance (2026-12-13); previous versions remain in the cited evidence snapshots."
     },
     {
       "path": "environment/README.md",
@@ -6114,6 +6114,11 @@
       "path": "tests/test_pilot_c.py",
       "bytes": 1288,
       "sha256": "6e38f8fff5f8651c2ed1235500725284a5403c4b24cfb9aa6c8b3237bdbf6f98"
+    },
+    {
+      "path": "tests/test_public_replication_review.py",
+      "sha256": "59967dc03bdb5942ca756106df174fad738df49e618042976169e62e0ed4a37e",
+      "bytes": 2096
     },
     {
       "path": "tests/test_reconstruct_prompts.py",

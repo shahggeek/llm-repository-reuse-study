@@ -20,9 +20,9 @@
     },
     {
       "path": "README.md",
-      "sha256": "9ed9daacd4bc49bc99489b783f4b72e78689b0ede08170e6cdbc43b90b3662fa",
+      "sha256": "3da08b28c4bd1e7e57e3bd2d33d563eeb6eea25023be2da730c0de390e9a2efa",
       "source_sha256": "01b4ed510e08f338351f6532b485e3d91aac7561113cb26792c670269032400c",
-      "release_transformation": "Public documentation or verifier compatibility maintenance (2026-12-13); the citation snapshot and experimental evidence are unchanged.",
+      "release_transformation": "Public-only supplemental audit maintenance (2026-12-13); previous versions remain in the cited evidence snapshots.",
       "prior_public_sha256": "8c7fcce13560a75cde2939fc72e920c15d6ff92d8245e368b31b1f8d9d601305"
     },
     {
@@ -402,8 +402,10 @@
     },
     {
       "path": "docs/southeastcon-reuse-review-protocol.md",
-      "sha256": "2a04c610911738e64a9fb839883cc5c68e3bd0e43d5aa08cf8b332b62c23fddc",
-      "source_sha256": "2a04c610911738e64a9fb839883cc5c68e3bd0e43d5aa08cf8b332b62c23fddc"
+      "sha256": "bc08ad2f2900d4d91f2699edf3d6295137578c0942053ded29443e6e79e238ac",
+      "source_sha256": "2a04c610911738e64a9fb839883cc5c68e3bd0e43d5aa08cf8b332b62c23fddc",
+      "prior_public_sha256": "2a04c610911738e64a9fb839883cc5c68e3bd0e43d5aa08cf8b332b62c23fddc",
+      "release_transformation": "Public-only supplemental audit maintenance (2026-12-13); previous versions remain in the cited evidence snapshots."
     },
     {
       "path": "experiment/config/pilot-a-amendment.json",
@@ -521,6 +523,11 @@
       "source_sha256": "98d776981bd9b110771b55577cd348326cb75b6e89106ecbf2aa57bfddc42011"
     },
     {
+      "path": "results/pilot/southeastcon-score-provider-diagnostics.json",
+      "sha256": "8bc8a064b415c14febd4feeec52961e86b5abbacd0c8a9eaad5ced9bde058ce7",
+      "release_transformation": "New public-safe audit aid (2026-12-13); not an original experimental observation."
+    },
+    {
       "path": "scripts/reconstruct_southeastcon_prompts.py",
       "sha256": "a11a16b199d6b105939de78cdc78beee6fbf247a74ff8e615f27e2d40594900b",
       "source_sha256": "a11a16b199d6b105939de78cdc78beee6fbf247a74ff8e615f27e2d40594900b"
@@ -536,11 +543,16 @@
       "source_sha256": "90695fb7b0c020b04a8fb03716c381039942c784c49d144aae2e136d8ac16de7"
     },
     {
+      "path": "scripts/verify_reviewer_sample.py",
+      "sha256": "92948927dec13ea13334f6136b3e70459da36b093ad03823fbf4c70feb7ecc18",
+      "release_transformation": "New public-safe audit aid (2026-12-13); not an original experimental observation."
+    },
+    {
       "path": "scripts/verify_southeastcon_evidence.py",
-      "sha256": "de540a3d4a6414b3838784e1be64e8fd370fbe4d7527ea0559b394bdb0c1d743",
+      "sha256": "918224fe4c05f8b543880a944d018b14060733d3e6b7f5ee889cb7def1451b95",
       "source_sha256": "c6d840e02deffd518922f9bfd9d7f0f843d9af494aa28d338d14dea059ae9fca",
       "prior_public_sha256": "c6d840e02deffd518922f9bfd9d7f0f843d9af494aa28d338d14dea059ae9fca",
-      "release_transformation": "Public documentation or verifier compatibility maintenance (2026-12-13); the citation snapshot and experimental evidence are unchanged."
+      "release_transformation": "Public-only supplemental audit maintenance (2026-12-13); previous versions remain in the cited evidence snapshots."
     }
   ],
   "privacy": "Strict file allowlist; no original prompts, logs, reviewer identity, workbook, manuscript or internal author context."

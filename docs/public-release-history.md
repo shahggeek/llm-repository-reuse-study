@@ -70,3 +70,11 @@ floating-point digit of derived standard deviations. The current verifier
 compares floating-point statistics within 1e-12 but preserves exact counts,
 labels, keys, and file hashes. The released statistics themselves were not
 changed.
+
+A further public-only audit added a sanitized summary of the 12 archived
+first-turn score-provider compiler errors and a deterministic sample verifier.
+The summary is derived from the private archived logs, not a new experiment;
+only public run IDs, code hashes, categorical diagnostics and API names are
+released. The sample verifier uses the already recorded seed and eligible
+functional records. The original cited December snapshot and all original
+observations remain unchanged.

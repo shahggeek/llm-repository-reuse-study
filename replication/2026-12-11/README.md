@@ -14,11 +14,21 @@ From this folder, run:
 
 This checks the manifest and recomputes the functional totals, reference
 filter, reuse totals, pre-adjudication reviewer agreement, and repetition
-statistics. The generated methods and per-test pass/fail histories are
+statistics. It additionally reconstructs the exact 15-pair reviewer sample
+and validates the sanitized score-provider diagnostic summary. The generated
+methods and per-test pass/fail histories are
 preserved. Numeric comparisons of derived floating-point statistics tolerate
 only rounding differences (relative and absolute tolerance 1e-12); counts,
 labels and file hashes remain exact. Raw provider event streams, private reviewer responses and
 identifiers, and verbose test logs are intentionally not included.
+
+The additional [diagnostic summary](results/pilot/southeastcon-score-provider-diagnostics.json)
+was derived on 2026-12-13 from archived compiler diagnostics. It records the
+12 first-turn `randomAccessScoreProvider` failures by run and ties them to
+public code hashes and test outcomes. It does not expose the original logs or
+claim that the compiler was rerun. The [sample verifier](scripts/verify_reviewer_sample.py)
+reproduces the deterministic selection and A/B ordering without using reuse
+labels. Both additions are public-safe audit aids, not new experimental runs.
 
 The benchmark instructions and rendered prompts are omitted because the
 benchmark source does not provide a redistribution license. With a separately
