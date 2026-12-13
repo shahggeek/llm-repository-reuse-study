@@ -15,7 +15,9 @@ From this folder, run:
 This checks the manifest and recomputes the functional totals, reference
 filter, reuse totals, pre-adjudication reviewer agreement, and repetition
 statistics. The generated methods and per-test pass/fail histories are
-preserved. Raw provider event streams, private reviewer responses and
+preserved. Numeric comparisons of derived floating-point statistics tolerate
+only rounding differences (relative and absolute tolerance 1e-12); counts,
+labels and file hashes remain exact. Raw provider event streams, private reviewer responses and
 identifiers, and verbose test logs are intentionally not included.
 
 The benchmark instructions and rendered prompts are omitted because the

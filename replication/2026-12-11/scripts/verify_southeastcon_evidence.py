@@ -15,6 +15,21 @@ def load(rel):
     return json.loads((ROOT/rel).read_text())
 
 
+def same_statistics(actual, expected):
+    """Compare exact categorical/integer data and tolerate floating roundoff only."""
+    if type(actual) is not type(expected):
+        return False
+    if isinstance(actual, float):
+        return math.isclose(actual, expected, rel_tol=1e-12, abs_tol=1e-12)
+    if isinstance(actual, dict):
+        return actual.keys() == expected.keys() and all(
+            same_statistics(actual[key], expected[key]) for key in actual)
+    if isinstance(actual, list):
+        return len(actual) == len(expected) and all(
+            same_statistics(a, b) for a, b in zip(actual, expected))
+    return actual == expected
+
+
 def main():
     manifest = load("MANIFEST.json")
     paths = {r["path"] for r in manifest["files"]}
@@ -52,7 +67,7 @@ def main():
         observed = sum(abs(labels.index(p[k])-labels.index(p[w])) for p in pairs)/len(pairs)
         expected = sum(abs(labels.index(p[k])-labels.index(q[w])) for p in pairs for q in pairs)/len(pairs)**2
         assert math.isclose(1-observed/expected, a[dim]["linear_weighted_kappa"])
-    assert statistics.build(ROOT) == load("results/pilot/southeastcon-paper-repetition-statistics.json")
+    assert same_statistics(statistics.build(ROOT), load("results/pilot/southeastcon-paper-repetition-statistics.json")), "Repetition statistics mismatch"
     print("Verified manifest, 72 run records, 276 checkpoint/test histories, 160 correct labels, 30 review comparisons and repetition statistics.")
 
 

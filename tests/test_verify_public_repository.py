@@ -1,10 +1,19 @@
 import hashlib
+import sys
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
 from scripts.verify_public_repository import verify_root_manifest
+
+
+REPLICATION_SCRIPTS = Path(__file__).resolve().parents[1] / "replication/2026-12-11/scripts"
+if REPLICATION_SCRIPTS.is_dir():
+    sys.path.insert(0, str(REPLICATION_SCRIPTS))
+    from verify_southeastcon_evidence import same_statistics
+else:
+    same_statistics = None
 
 
 class PublishedManifestTests(unittest.TestCase):
@@ -47,6 +56,16 @@ class PublishedManifestTests(unittest.TestCase):
         self.manifest([self.row, self.row])
         with self.assertRaisesRegex(ValueError, "Duplicate"):
             verify_root_manifest(self.root)
+
+    @unittest.skipIf(same_statistics is None, "requires December extension")
+    def test_statistics_roundoff_only(self):
+        self.assertTrue(same_statistics({"sd": 0.5773502691896257, "n": 3},
+                                        {"sd": 0.5773502691896258, "n": 3}))
+        self.assertFalse(same_statistics({"sd": 0.57735, "n": 3},
+                                         {"sd": 0.5773502691896258, "n": 3}))
+        self.assertFalse(same_statistics({"n": 3}, {"n": 4}))
+        self.assertFalse(same_statistics({"n": 3}, {"n": 3.0}))
+        self.assertFalse(same_statistics([1, 2], [1, 2, 3]))
 
     def test_path_escape(self):
         self.manifest([dict(self.row, path="../outside.txt")])

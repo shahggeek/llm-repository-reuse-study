@@ -20,9 +20,10 @@
     },
     {
       "path": "README.md",
-      "sha256": "8c7fcce13560a75cde2939fc72e920c15d6ff92d8245e368b31b1f8d9d601305",
+      "sha256": "9ed9daacd4bc49bc99489b783f4b72e78689b0ede08170e6cdbc43b90b3662fa",
       "source_sha256": "01b4ed510e08f338351f6532b485e3d91aac7561113cb26792c670269032400c",
-      "release_transformation": "Replaced draft release-candidate status with versioned evidence description."
+      "release_transformation": "Public documentation or verifier compatibility maintenance (2026-12-13); the citation snapshot and experimental evidence are unchanged.",
+      "prior_public_sha256": "8c7fcce13560a75cde2939fc72e920c15d6ff92d8245e368b31b1f8d9d601305"
     },
     {
       "path": "THIRD_PARTY_LICENSES.md",
@@ -536,8 +537,10 @@
     },
     {
       "path": "scripts/verify_southeastcon_evidence.py",
-      "sha256": "c6d840e02deffd518922f9bfd9d7f0f843d9af494aa28d338d14dea059ae9fca",
-      "source_sha256": "c6d840e02deffd518922f9bfd9d7f0f843d9af494aa28d338d14dea059ae9fca"
+      "sha256": "de540a3d4a6414b3838784e1be64e8fd370fbe4d7527ea0559b394bdb0c1d743",
+      "source_sha256": "c6d840e02deffd518922f9bfd9d7f0f843d9af494aa28d338d14dea059ae9fca",
+      "prior_public_sha256": "c6d840e02deffd518922f9bfd9d7f0f843d9af494aa28d338d14dea059ae9fca",
+      "release_transformation": "Public documentation or verifier compatibility maintenance (2026-12-13); the citation snapshot and experimental evidence are unchanged."
     }
   ],
   "privacy": "Strict file allowlist; no original prompts, logs, reviewer identity, workbook, manuscript or internal author context."

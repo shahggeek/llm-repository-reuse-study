@@ -56,10 +56,17 @@ immutable commit IDs. The current root manifest records the current root
 inventory, including documentation and verification updates. Its legacy
 source-commit field identifies the source used in the original evidence
 release; it is not a public commit locator. The December manifest separately
-binds the unchanged December subtree. A public Git commit provides a versioned
+binds the December subtree, including the later verifier-only compatibility
+update. The original December release remains unchanged at its cited commit. A public Git commit provides a versioned
 locator; no DOI or permanent archive deposit is claimed.
 
 The October archive-builder remains for historical reproduction. Use the
 original snapshot to reconstruct that archive; use the current top-level
 verification command for the combined repository. Historical archive checks
 and December offline checks do not repeat generation or Docker tests.
+
+A clean-clone check also found that Python versions can differ in the last
+floating-point digit of derived standard deviations. The current verifier
+compares floating-point statistics within 1e-12 but preserves exact counts,
+labels, keys, and file hashes. The released statistics themselves were not
+changed.

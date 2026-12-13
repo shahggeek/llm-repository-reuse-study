@@ -94,8 +94,10 @@ scope, chronology, and documented corrections.
 
 The current root `MANIFEST.json` inventories the historical evidence plus
 current navigation and verification tooling. The December subtree has its own
-manifest. The cited older snapshots are unchanged; this documentation update
+manifest. The cited older snapshots are unchanged; this maintenance update
 does not alter either collection's experimental observations or classifications.
+The December verifier tolerates only tiny cross-version floating-point
+roundoff when recomputing statistics.
 
 ## Privacy and licensing
 
